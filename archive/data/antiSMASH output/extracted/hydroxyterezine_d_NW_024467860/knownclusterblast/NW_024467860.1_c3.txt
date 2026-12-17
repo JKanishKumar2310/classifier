@@ -1,0 +1,360 @@
+ClusterBlast scores for NW_024467860.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ASPSYDRAFT_54961	898576	900351	-	threonine aspartase 1	
+ASPSYDRAFT_27675	901289	902841	+	actin-related protein 3	
+ASPSYDRAFT_143700	903012	904644	-	tRNA (uracil(54)-C(5))-methyltransferase	
+ASPSYDRAFT_27677	905037	906382	+	mitochondrial 37S ribosomal protein uS5m	
+ASPSYDRAFT_27678	906655	907194	-	DASH complex subunit DAD3 family protein	
+ASPSYDRAFT_145764	908824	910970	-	putative serine/threonine protein kinase (Nrc-2)	
+ASPSYDRAFT_27680	911664	913569	-	uncharacterized protein	
+ASPSYDRAFT_54968	913904	918715	-	uncharacterized protein	
+ASPSYDRAFT_144076	919279	920137	-	SDR family oxidoreductase	
+ASPSYDRAFT_40613	920584	921853	-	FAD-dependent oxidoreductase	
+ASPSYDRAFT_195254	922834	924157	-	Zn(II)2Cys6 transcription factor	
+ASPSYDRAFT_144554	925796	926820	-	uncharacterized protein	
+ASPSYDRAFT_144848	927313	932877	+	non-reducing polyketide synthase tpcC	
+ASPSYDRAFT_54975	933187	934719	+	uncharacterized protein	
+ASPSYDRAFT_27691	935023	936900	+	uncharacterized protein	
+ASPSYDRAFT_54977	936929	939433	-	uncharacterized protein	
+ASPSYDRAFT_54978	939836	940622	+	uncharacterized protein	
+ASPSYDRAFT_142966	941378	944104	+	putative MYB DNA binding protein (Tbf1)	
+ASPSYDRAFT_143365	944510	945432	+	putative TFIID and and SAGA complex TAF10 subunit	
+ASPSYDRAFT_85737	946001	946578	-	mitochondrial 37S ribosomal protein uS19m	
+ASPSYDRAFT_40629	948066	949601	-	FAD-dependent oxidoreductase	
+ASPSYDRAFT_40630	950055	951537	-	inositol polyphosphate multikinase	
+ASPSYDRAFT_54984	952660	954191	+	uncharacterized protein	
+ASPSYDRAFT_27699	954290	955349	-	quinone oxidoreductase family protein	
+ASPSYDRAFT_54986	957017	960094	+	uncharacterized protein	
+ASPSYDRAFT_606994	960567	961536	-	chitin deacetylase CDA4	
+
+
+Significant hits: 
+1. BGC0000101.5	emodin/monodictyphenone/shamixanthone
+2. BGC0002063.3	cryptosporioptide B/cryptosporioptide A/cryptosporioptide C
+3. BGC0001988.3	neosartorin
+4. BGC0002244.3	3'-methoxy-1,2-dehydropenicillide/pestalotiollide B/pestalotiollide C/1,2-dehydropenicillide/3-methoxy-1,2-dehydropenicillide/1,2-epoxy-3,4-didehydropenicillide
+5. BGC0002726.2	4-chloropinselin/pinselin/chloromonilinic acid B/chloromonilinic acid D/4-hydroxyvertixanthone
+6. BGC0001886.2	Secalonic acid B/Secalonic acid A/Secalonic acid C/Endocrocin/Clavorubin
+7. BGC0000121.3	Pestheic Acid/RES-1214-2
+8. BGC0002062.2	agnestin A/agnestin B
+9. BGC0002592.2	geodin
+10. BGC0001403.3	trypacidin
+11. BGC0002257.2	rufoschweinitzin
+12. BGC0001118.5	endocrocin
+13. BGC0002507.3	sporandol
+14. BGC0000156.5	TAN-1612/1-(2,3,5,10-tetrahydroxy-7-methoxy-4-oxo-1,2,3,4-tetrahydroanthracen-2-yl)pentane-2,4-dione/desmethyl TAN-1612
+15. BGC0000684.4	asperthecin
+16. BGC0002646.3	hancockinone A
+17. BGC0001144.4	neosartoricin B
+18. BGC0000168.5	viridicatumtoxin
+19. BGC0001882.3	chrysoxanthone A/chrysoxanthone B/chrysoxanthone C
+
+
+Details:
+
+>>
+1. BGC0000101.5
+Source: emodin/monodictyphenone/shamixanthone
+Type: PKS:Iterative type I
+Number of proteins with BLAST hits to this cluster: 10
+Cumulative BLAST score: 8000.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_54968	ANIA_10021	71	588	40.974729241877256	9.22e-201
+ASPSYDRAFT_144076	ANIA_00146	86	443	98.85931558935361	2.34e-159
+ASPSYDRAFT_40613	ANIA_00147	82	729	101.18483412322274	1.55e-265
+ASPSYDRAFT_195254	ANIA_00148	61	494	98.4090909090909	7.57e-174
+ASPSYDRAFT_144554	ANIA_00149	88	576	100.0	4.41e-210
+ASPSYDRAFT_144848	ANIA_00150	89	3132	101.51685393258427	0.0
+ASPSYDRAFT_54975	ANIA_10022	66	468	109.68660968660969	1.28e-165
+ASPSYDRAFT_27691	ANIA_10035	56	616	101.14754098360656	6.19e-217
+ASPSYDRAFT_54977	ANIA_10023	75	652	66.51583710407239	1.62e-232
+ASPSYDRAFT_54978	ANIA_10038	67	302	99.0521327014218	2.34e-105
+
+
+
+>>
+2. BGC0002063.3
+Source: cryptosporioptide B/cryptosporioptide A/cryptosporioptide C
+Type: PKS:Iterative type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 4330.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144076	QCL09109.1	78	420	98.85931558935361	3.11e-150
+ASPSYDRAFT_40613	QCL09100.1	75	692	100.0	7.73e-251
+ASPSYDRAFT_144554	QCL09092.1	71	463	97.82608695652173	2.25e-165
+ASPSYDRAFT_144848	QCL09091.1	65	2368	100.2808988764045	0.0
+ASPSYDRAFT_54977	QCL09097.1	47	387	64.70588235294117	1.32e-128
+
+
+
+>>
+3. BGC0001988.3
+Source: neosartorin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 3512.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144076	P174DRAFT_460884	74	392	99.61977186311786	2.86e-139
+ASPSYDRAFT_40613	P174DRAFT_460883	51	464	104.97630331753554	3.88e-161
+ASPSYDRAFT_144554	P174DRAFT_460891	67	430	95.03105590062113	2.71e-152
+ASPSYDRAFT_144848	P174DRAFT_487776	63	2226	101.06741573033709	0.0
+
+
+
+>>
+4. BGC0002244.3
+Source: 3'-methoxy-1,2-dehydropenicillide/pestalotiollide B/pestalotiollide C/1,2-dehydropenicillide/3-methoxy-1,2-dehydropenicillide/1,2-epoxy-3,4-didehydropenicillide
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 3526.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144076	G7054_g10714	76	406	98.47908745247148	9.78e-145
+ASPSYDRAFT_144554	G7054_g10730	65	283	64.28571428571429	6.91e-96
+ASPSYDRAFT_144848	G7054_g10731	65	2326	102.07865168539325	0.0
+ASPSYDRAFT_54977	G7054_g10729	58	511	67.72247360482655	4.88e-177
+
+
+
+>>
+5. BGC0002726.2
+Source: 4-chloropinselin/pinselin/chloromonilinic acid B/chloromonilinic acid D/4-hydroxyvertixanthone
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 3400.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144076	QCF41208.1	67	358	99.23954372623575	8.65e-124
+ASPSYDRAFT_40613	QCF41199.1	53	480	102.36966824644549	2.79e-167
+ASPSYDRAFT_144554	QCF41202.1	66	428	95.96273291925466	6.24e-149
+ASPSYDRAFT_144848	QCF41201.1	59	2134	100.84269662921348	0.0
+
+
+
+>>
+6. BGC0001886.2
+Source: Secalonic acid B/Secalonic acid A/Secalonic acid C/Endocrocin/Clavorubin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 3364.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144076	CPUR_05429	77	417	98.85931558935361	7.3e-149
+ASPSYDRAFT_40613	CPUR_05423	54	498	102.84360189573461	2.53e-174
+ASPSYDRAFT_144554	CPUR_05436	64	416	96.8944099378882	1.07e-146
+ASPSYDRAFT_144848	CPUR_05437	57	2033	101.68539325842696	0.0
+
+
+
+>>
+7. BGC0000121.3
+Source: Pestheic Acid/RES-1214-2
+Type: PKS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 3128.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	AGO59041.1	70	451	96.8944099378882	8.48e-161
+ASPSYDRAFT_144848	AGO59040.1	64	2290	99.7752808988764	0.0
+ASPSYDRAFT_54977	AGO59039.1	46	387	64.1025641025641	1.24e-128
+
+
+
+>>
+8. BGC0002062.2
+Source: agnestin A/agnestin B
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 3597.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_54968	QBG38879.1	46	333	40.25270758122744	2.27e-103
+ASPSYDRAFT_144076	QBG38882.1	71	383	99.23954372623575	1.48e-135
+ASPSYDRAFT_144554	QBG38881.1	70	466	97.82608695652173	2.06e-166
+ASPSYDRAFT_144848	QBG38888.1	68	2415	100.50561797752809	0.0
+
+
+
+>>
+9. BGC0002592.2
+Source: geodin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2843.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	ATEG_08450	70	453	96.27329192546584	2.68e-161
+ASPSYDRAFT_144848	ATEG_08451	66	2390	99.9438202247191	0.0
+
+
+
+>>
+10. BGC0001403.3
+Source: trypacidin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2825.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	AFUA_4G14570	64	441	102.79503105590062	6.73e-155
+ASPSYDRAFT_144848	AFUA_4G14560	66	2384	100.2808988764045	0.0
+
+
+
+>>
+11. BGC0002257.2
+Source: rufoschweinitzin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2363.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	QLM00043.1	63	402	96.27329192546584	1.63e-141
+ASPSYDRAFT_144848	QLM00044.1	57	1961	101.51685393258427	0.0
+
+
+
+>>
+12. BGC0001118.5
+Source: endocrocin
+Type: PKS:Iterative type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2042.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	AFUA_4G00220	50	308	93.47826086956522	1.99e-104
+ASPSYDRAFT_144848	AFUA_4G00210	50	1734	100.2808988764045	0.0
+
+
+
+>>
+13. BGC0002507.3
+Source: sporandol
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2035.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	QNT61261.1	47	298	94.40993788819875	2.43e-100
+ASPSYDRAFT_144848	QNT61260.1	50	1737	99.8314606741573	0.0
+
+
+
+>>
+14. BGC0000156.5
+Source: TAN-1612/1-(2,3,5,10-tetrahydroxy-7-methoxy-4-oxo-1,2,3,4-tetrahydroanthracen-2-yl)pentane-2,4-dione/desmethyl TAN-1612
+Type: PKS:Iterative type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1900.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	AEN83888.1	53	317	92.85714285714286	6.98e-108
+ASPSYDRAFT_144848	AEN83889.1	48	1583	101.62921348314606	0.0
+
+
+
+>>
+15. BGC0000684.4
+Source: asperthecin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1878.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	ANIA_06001	50	297	92.2360248447205	4.01e-100
+ASPSYDRAFT_144848	ANIA_06000	48	1581	101.23595505617978	0.0
+
+
+
+>>
+16. BGC0002646.3
+Source: hancockinone A
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1916.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	BBP40_009495	51	310	96.58385093167702	7.46e-105
+ASPSYDRAFT_144848	BBP40_009498	48	1606	101.91011235955057	0.0
+
+
+
+>>
+17. BGC0001144.4
+Source: neosartoricin B
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1902.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	TESG_06705	46	282	98.13664596273291	9.15e-94
+ASPSYDRAFT_144848	TESG_06702	48	1620	101.91011235955057	0.0
+
+
+
+>>
+18. BGC0000168.5
+Source: viridicatumtoxin
+Type: PKS:Iterative type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1801.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_144554	ADI24932.1	48	273	92.54658385093167	1.27e-90
+ASPSYDRAFT_144848	ADI24926.1	46	1528	102.24719101123596	0.0
+
+
+
+>>
+19. BGC0001882.3
+Source: chrysoxanthone A/chrysoxanthone B/chrysoxanthone C
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 913.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_40613	PCH_Pc16g10840	58	513	102.60663507109004	1.54e-180
+ASPSYDRAFT_54977	PCH_Pc16g10790	49	400	63.95173453996983	1.7e-133
+

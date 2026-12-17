@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>CAB87221.1</td>
+              <td>putative_aceytltranferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000940.5">BGC0000940.5</a></td>
+              <td>other:other</td>
+              <td>73.0</td>
+              <td>94.0</td>
+              <td>255.0</td>
+              <td>1.77e-87</td>
+          </tr>
+    
+          <tr>
+              <td>BAG21577.1</td>
+              <td>putative_acetyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000941.3">BGC0000941.3</a></td>
+              <td>other:other</td>
+              <td>72.0</td>
+              <td>93.5</td>
+              <td>253.0</td>
+              <td>8.5e-87</td>
+          </tr>
+    
+          <tr>
+              <td>desaC</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001453.5">BGC0001453.5</a></td>
+              <td>other:other</td>
+              <td>73.0</td>
+              <td>94.0</td>
+              <td>253.0</td>
+              <td>1.4e-86</td>
+          </tr>
+    
+          <tr>
+              <td>QKS42879.1</td>
+              <td>acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002305.2">BGC0002305.2</a></td>
+              <td>other:other</td>
+              <td>68.0</td>
+              <td>97.8</td>
+              <td>241.0</td>
+              <td>4.9e-82</td>
+          </tr>
+    
+          <tr>
+              <td>RUL90629.1</td>
+              <td>N-acetyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002690.2">BGC0002690.2</a></td>
+              <td>other:other</td>
+              <td>64.0</td>
+              <td>97.3</td>
+              <td>231.0</td>
+              <td>6.26e-78</td>
+          </tr>
+    
+          <tr>
+              <td>AVV61970.1</td>
+              <td>DesB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001478.5">BGC0001478.5</a></td>
+              <td>other:other</td>
+              <td>64.0</td>
+              <td>92.9</td>
+              <td>228.0</td>
+              <td>9.33e-77</td>
+          </tr>
+    
+          <tr>
+              <td>WP_003814014.1</td>
+              <td>alcaligin_biosynthesis_acetyltransferase_AlcB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002464.3">BGC0002464.3</a></td>
+              <td>other:other</td>
+              <td>43.0</td>
+              <td>92.4</td>
+              <td>132.0</td>
+              <td>4.94e-39</td>
+          </tr>
+    
+          <tr>
+              <td>BAX07668.1</td>
+              <td>IucA/IucC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001531.5">BGC0001531.5</a></td>
+              <td>other:other</td>
+              <td>40.0</td>
+              <td>90.8</td>
+              <td>130.0</td>
+              <td>6.37e-35</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

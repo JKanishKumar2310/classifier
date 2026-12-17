@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>BCP96878.1</td>
+              <td>cytochrome_P450_oxidase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002614.2">BGC0002614.2</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>36.0</td>
+              <td>93.0</td>
+              <td>286.0</td>
+              <td>2.75e-90</td>
+          </tr>
+    
+          <tr>
+              <td>BAW27601.1</td>
+              <td>putative_cytochrome_P450_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001547.3">BGC0001547.3</a></td>
+              <td>terpene</td>
+              <td>35.0</td>
+              <td>96.1</td>
+              <td>284.0</td>
+              <td>8.44e-90</td>
+          </tr>
+    
+          <tr>
+              <td>ART41207.1</td>
+              <td>AdrA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001508.3">BGC0001508.3</a></td>
+              <td>PKS</td>
+              <td>35.0</td>
+              <td>93.2</td>
+              <td>276.0</td>
+              <td>1.29e-86</td>
+          </tr>
+    
+          <tr>
+              <td>ANV81297.1</td>
+              <td>GA14_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001604.3">BGC0001604.3</a></td>
+              <td>terpene</td>
+              <td>37.0</td>
+              <td>83.8</td>
+              <td>259.0</td>
+              <td>4.71e-81</td>
+          </tr>
+    
+          <tr>
+              <td>ADM34141.1</td>
+              <td>P450</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001084.5">BGC0001084.5</a></td>
+              <td>NRPS:Type I+terpene:Hemiterpene+other:other</td>
+              <td>33.0</td>
+              <td>91.8</td>
+              <td>243.0</td>
+              <td>3.74e-74</td>
+          </tr>
+    
+          <tr>
+              <td>BBG28472.1</td>
+              <td>cytochrome_P450_monooxygenase_Cle2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002603.2">BGC0002603.2</a></td>
+              <td>PKS</td>
+              <td>32.0</td>
+              <td>93.9</td>
+              <td>242.0</td>
+              <td>2.92e-73</td>
+          </tr>
+    
+          <tr>
+              <td>AUM60066.1</td>
+              <td>cytochrome_P450_oxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001706.3">BGC0001706.3</a></td>
+              <td>terpene</td>
+              <td>30.0</td>
+              <td>95.1</td>
+              <td>236.0</td>
+              <td>4.09e-71</td>
+          </tr>
+    
+          <tr>
+              <td>AGO86661.1</td>
+              <td>putative_cytochrome_p450</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001255.4">BGC0001255.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>31.0</td>
+              <td>91.8</td>
+              <td>235.0</td>
+              <td>6.01e-71</td>
+          </tr>
+    
+          <tr>
+              <td>BAW27598.1</td>
+              <td>citreohybridonol_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001547.3">BGC0001547.3</a></td>
+              <td>terpene</td>
+              <td>29.0</td>
+              <td>97.7</td>
+              <td>233.0</td>
+              <td>3.64e-70</td>
+          </tr>
+    
+          <tr>
+              <td>AGC83579.1</td>
+              <td>P450_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000818.5">BGC0000818.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>32.0</td>
+              <td>96.9</td>
+              <td>232.0</td>
+              <td>8.9e-70</td>
+          </tr>
+    
+          <tr>
+              <td>EAU29532.1</td>
+              <td>conserved_hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000682.3">BGC0000682.3</a></td>
+              <td>terpene</td>
+              <td>32.0</td>
+              <td>92.6</td>
+              <td>231.0</td>
+              <td>9.77e-70</td>
+          </tr>
+    
+          <tr>
+              <td>EBA27371.1</td>
+              <td>cytochrome_P450_monooxygenase,_putative</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000129.3">BGC0000129.3</a></td>
+              <td>PKS</td>
+              <td>33.0</td>
+              <td>94.7</td>
+              <td>231.0</td>
+              <td>1.96e-69</td>
+          </tr>
+    
+          <tr>
+              <td>BAV69305.1</td>
+              <td>PrhD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001729.3">BGC0001729.3</a></td>
+              <td>PKS+terpene</td>
+              <td>31.0</td>
+              <td>89.1</td>
+              <td>227.0</td>
+              <td>9.38e-68</td>
+          </tr>
+    
+          <tr>
+              <td>BDO47158.1</td>
+              <td>cytochrome_P450_monooxygenase_BrvH</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002759.2">BGC0002759.2</a></td>
+              <td>terpene:Sesquiterpene+PKS:Iterative type I</td>
+              <td>29.0</td>
+              <td>97.9</td>
+              <td>224.0</td>
+              <td>1.1e-66</td>
+          </tr>
+    
+          <tr>
+              <td>XP_001826049.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001995.3">BGC0001995.3</a></td>
+              <td>terpene</td>
+              <td>31.0</td>
+              <td>93.8</td>
+              <td>225.0</td>
+              <td>1.15e-66</td>
+          </tr>
+    
+          <tr>
+              <td>BBG28489.1</td>
+              <td>cytochrome_P450_monooxygenase_CdmJ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001926.3">BGC0001926.3</a></td>
+              <td>PKS</td>
+              <td>33.0</td>
+              <td>98.8</td>
+              <td>222.0</td>
+              <td>8.42e-66</td>
+          </tr>
+    
+          <tr>
+              <td>CAP96442.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000420.5">BGC0000420.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>31.0</td>
+              <td>90.6</td>
+              <td>221.0</td>
+              <td>1.67e-65</td>
+          </tr>
+    
+          <tr>
+              <td>EAL94100.1</td>
+              <td>cytochrome_P450_monooxygenase,_putative</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000811.3">BGC0000811.3</a></td>
+              <td>other:other</td>
+              <td>30.0</td>
+              <td>93.2</td>
+              <td>220.0</td>
+              <td>4.7e-65</td>
+          </tr>
+    
+          <tr>
+              <td>BCP96884.1</td>
+              <td>cytochrome_P450_oxidase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002614.2">BGC0002614.2</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>32.0</td>
+              <td>82.4</td>
+              <td>218.0</td>
+              <td>9.9e-65</td>
+          </tr>
+    
+          <tr>
+              <td>QQW45470.1</td>
+              <td>cytochrome_P450_monooxygenase_CalE&#39;</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002168.3">BGC0002168.3</a></td>
+              <td>PKS</td>
+              <td>32.0</td>
+              <td>96.7</td>
+              <td>218.0</td>
+              <td>2.67e-64</td>
+          </tr>
+    
+          <tr>
+              <td>BBM05080.1</td>
+              <td>putative_cytochrome_P450_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002170.2">BGC0002170.2</a></td>
+              <td>PKS</td>
+              <td>32.0</td>
+              <td>96.7</td>
+              <td>218.0</td>
+              <td>2.67e-64</td>
+          </tr>
+    
+          <tr>
+              <td>QKG86309.1</td>
+              <td>NotH</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002254.3">BGC0002254.3</a></td>
+              <td>PKS</td>
+              <td>34.0</td>
+              <td>85.2</td>
+              <td>212.0</td>
+              <td>1.91e-62</td>
+          </tr>
+    
+          <tr>
+              <td>EBA27372.1</td>
+              <td>cytochrome_P450_monooxygenase,_putative</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000129.3">BGC0000129.3</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>90.6</td>
+              <td>205.0</td>
+              <td>1.04e-59</td>
+          </tr>
+    
+          <tr>
+              <td>BBG28474.1</td>
+              <td>cytochrome_P450_monooxygenase_Cle4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002603.2">BGC0002603.2</a></td>
+              <td>PKS</td>
+              <td>32.0</td>
+              <td>83.0</td>
+              <td>203.0</td>
+              <td>4.79e-59</td>
+          </tr>
+    
+          <tr>
+              <td>BDO47159.1</td>
+              <td>cytochrome_P450_monooxygenase_BrvI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002759.2">BGC0002759.2</a></td>
+              <td>terpene:Sesquiterpene+PKS:Iterative type I</td>
+              <td>30.0</td>
+              <td>93.0</td>
+              <td>202.0</td>
+              <td>1.13e-58</td>
+          </tr>
+    
+          <tr>
+              <td>AVY05525.1</td>
+              <td>cytochrome_P450_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001571.3">BGC0001571.3</a></td>
+              <td>terpene</td>
+              <td>28.0</td>
+              <td>91.0</td>
+              <td>199.0</td>
+              <td>5.2e-57</td>
+          </tr>
+    
+          <tr>
+              <td>ABA02241.1</td>
+              <td>P450_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000098.3">BGC0000098.3</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>91.8</td>
+              <td>188.0</td>
+              <td>3.35e-53</td>
+          </tr>
+    
+          <tr>
+              <td>BAV69315.1</td>
+              <td>PrhN</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001729.3">BGC0001729.3</a></td>
+              <td>PKS+terpene</td>
+              <td>30.0</td>
+              <td>94.5</td>
+              <td>186.0</td>
+              <td>1.58e-52</td>
+          </tr>
+    
+          <tr>
+              <td>AAD34552.1</td>
+              <td>cytochrome_P450_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000088.4">BGC0000088.4</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>94.1</td>
+              <td>182.0</td>
+              <td>4.9e-51</td>
+          </tr>
+    
+          <tr>
+              <td>BAC20565.1</td>
+              <td>cytochrome_P450</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000039.3">BGC0000039.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>92.4</td>
+              <td>178.0</td>
+              <td>2.05e-49</td>
+          </tr>
+    
+          <tr>
+              <td>AGA37282.1</td>
+              <td>P450_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000819.5">BGC0000819.5</a></td>
+              <td>NRPS:Type I+other:other</td>
+              <td>32.0</td>
+              <td>66.4</td>
+              <td>171.0</td>
+              <td>1.52e-47</td>
+          </tr>
+    
+          <tr>
+              <td>ANV81298.1</td>
+              <td>C20_oxidase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001604.3">BGC0001604.3</a></td>
+              <td>terpene</td>
+              <td>26.0</td>
+              <td>101.4</td>
+              <td>165.0</td>
+              <td>6.65e-45</td>
+          </tr>
+    
+          <tr>
+              <td>ctg1_orf0002</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000685.4">BGC0000685.4</a></td>
+              <td>terpene</td>
+              <td>29.0</td>
+              <td>73.2</td>
+              <td>154.0</td>
+              <td>7.43e-42</td>
+          </tr>
+    
+          <tr>
+              <td>AAK11528.1</td>
+              <td>PaxP</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001082.4">BGC0001082.4</a></td>
+              <td>terpene:Hemiterpene</td>
+              <td>27.0</td>
+              <td>79.9</td>
+              <td>135.0</td>
+              <td>3.26e-34</td>
+          </tr>
+    
+          <tr>
+              <td>UOH28369.1</td>
+              <td>AceP</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002149.2">BGC0002149.2</a></td>
+              <td>NRPS:Type I+terpene:Diterpene</td>
+              <td>28.0</td>
+              <td>82.6</td>
+              <td>135.0</td>
+              <td>5.86e-34</td>
+          </tr>
+    
+          <tr>
+              <td>AGZ20476.1</td>
+              <td>cytochrome_P450_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001776.3">BGC0001776.3</a></td>
+              <td>terpene</td>
+              <td>28.0</td>
+              <td>81.4</td>
+              <td>133.0</td>
+              <td>2.09e-33</td>
+          </tr>
+    
+          <tr>
+              <td>QPP19369.1</td>
+              <td>PenF</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002501.3">BGC0002501.3</a></td>
+              <td>other:other</td>
+              <td>27.0</td>
+              <td>80.7</td>
+              <td>128.0</td>
+              <td>5.49e-32</td>
+          </tr>
+    
+          <tr>
+              <td>QCS37517.1</td>
+              <td>PyiD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001881.4">BGC0001881.4</a></td>
+              <td>NRPS:Type I+PKS:Iterative type I</td>
+              <td>29.0</td>
+              <td>68.6</td>
+              <td>119.0</td>
+              <td>1.43e-28</td>
+          </tr>
+    
+          <tr>
+              <td>QJY30857.1</td>
+              <td>cytochrome_P450</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002539.3">BGC0002539.3</a></td>
+              <td>other:other</td>
+              <td>25.0</td>
+              <td>93.2</td>
+              <td>115.0</td>
+              <td>2.84e-27</td>
+          </tr>
+    
+          <tr>
+              <td>EAU29304.1</td>
+              <td>predicted_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002272.2">BGC0002272.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>30.0</td>
+              <td>44.1</td>
+              <td>110.0</td>
+              <td>2.44e-26</td>
+          </tr>
+    
+          <tr>
+              <td>GAW26838.1</td>
+              <td>putative_cytochrome_P450</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002651.2">BGC0002651.2</a></td>
+              <td>terpene</td>
+              <td>23.0</td>
+              <td>94.1</td>
+              <td>110.0</td>
+              <td>2.44e-25</td>
+          </tr>
+    
+          <tr>
+              <td>EHA55873.1</td>
+              <td>cytochrome_P450_oxidoreductase_GliF</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002235.2">BGC0002235.2</a></td>
+              <td>PKS+NRPS:Type I</td>
+              <td>33.0</td>
+              <td>52.1</td>
+              <td>107.0</td>
+              <td>2.52e-24</td>
+          </tr>
+    
+          <tr>
+              <td>QPP19378.1</td>
+              <td>Pen16</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002501.3">BGC0002501.3</a></td>
+              <td>other:other</td>
+              <td>25.0</td>
+              <td>100.8</td>
+              <td>104.0</td>
+              <td>1.77e-23</td>
+          </tr>
+    
+          <tr>
+              <td>EHA55868.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002235.2">BGC0002235.2</a></td>
+              <td>PKS+NRPS:Type I</td>
+              <td>26.0</td>
+              <td>54.9</td>
+              <td>92.0</td>
+              <td>1.41e-19</td>
+          </tr>
+    
+          <tr>
+              <td>QVK45111.1</td>
+              <td>cytochrome_P450</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002438.2">BGC0002438.2</a></td>
+              <td>other:other</td>
+              <td>23.0</td>
+              <td>77.1</td>
+              <td>90.0</td>
+              <td>8.04e-19</td>
+          </tr>
+    
+          <tr>
+              <td>QHD43136.1</td>
+              <td>P450_oxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002546.3">BGC0002546.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>33.0</td>
+              <td>35.5</td>
+              <td>88.0</td>
+              <td>3.85e-18</td>
+          </tr>
+    
+          <tr>
+              <td>QIW91884.1</td>
+              <td>P450-1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002543.3">BGC0002543.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>25.0</td>
+              <td>83.4</td>
+              <td>87.0</td>
+              <td>1.19e-17</td>
+          </tr>
+    
+          <tr>
+              <td>AMM63168.1</td>
+              <td>AniF2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001371.4">BGC0001371.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>25.0</td>
+              <td>72.7</td>
+              <td>85.0</td>
+              <td>3.51e-17</td>
+          </tr>
+    
+          <tr>
+              <td>BAM84050.1</td>
+              <td>cytochrome_P450_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001260.3">BGC0001260.3</a></td>
+              <td>terpene</td>
+              <td>28.0</td>
+              <td>34.0</td>
+              <td>83.0</td>
+              <td>1.75e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AKJ70941.1</td>
+              <td>cytochrome_P450</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002611.2">BGC0002611.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>23.0</td>
+              <td>84.0</td>
+              <td>73.0</td>
+              <td>2.42e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AUM60058.1</td>
+              <td>cytochrome_P450_oxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001706.3">BGC0001706.3</a></td>
+              <td>terpene</td>
+              <td>21.0</td>
+              <td>89.3</td>
+              <td>67.0</td>
+              <td>1.47e-11</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

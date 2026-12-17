@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>CBG75491.1</td>
+              <td>putative_MbtH_homolog</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000423.5">BGC0000423.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>63.0</td>
+              <td>96.8</td>
+              <td>102.0</td>
+              <td>1.09e-30</td>
+          </tr>
+    
+          <tr>
+              <td>AEA30258.1</td>
+              <td>putative_MbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000429.4">BGC0000429.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>63.0</td>
+              <td>95.2</td>
+              <td>98.0</td>
+              <td>5.79e-29</td>
+          </tr>
+    
+          <tr>
+              <td>QYA95695.1</td>
+              <td>MbtH_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002676.2">BGC0002676.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>63.0</td>
+              <td>95.2</td>
+              <td>98.0</td>
+              <td>5.79e-29</td>
+          </tr>
+    
+          <tr>
+              <td>QIE08753.1</td>
+              <td>mbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002544.3">BGC0002544.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>63.0</td>
+              <td>96.8</td>
+              <td>98.0</td>
+              <td>7.19e-29</td>
+          </tr>
+    
+          <tr>
+              <td>DAB41475.1</td>
+              <td>MbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001230.5">BGC0001230.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>64.0</td>
+              <td>98.4</td>
+              <td>98.0</td>
+              <td>8.01e-29</td>
+          </tr>
+    
+          <tr>
+              <td>ADG27355.1</td>
+              <td>MbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000296.5">BGC0000296.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>65.0</td>
+              <td>96.8</td>
+              <td>97.0</td>
+              <td>1.96e-28</td>
+          </tr>
+    
+          <tr>
+              <td>BAX90001.1</td>
+              <td>MbtH_domain_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001628.4">BGC0001628.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>60.0</td>
+              <td>96.8</td>
+              <td>97.0</td>
+              <td>2.12e-28</td>
+          </tr>
+    
+          <tr>
+              <td>CAB38589.1</td>
+              <td>putative_small_conserved_hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000315.5">BGC0000315.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>62.0</td>
+              <td>96.8</td>
+              <td>96.0</td>
+              <td>4.51e-28</td>
+          </tr>
+    
+          <tr>
+              <td>AKC91858.1</td>
+              <td>mbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001414.5">BGC0001414.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>60.0</td>
+              <td>96.8</td>
+              <td>96.0</td>
+              <td>4.64e-28</td>
+          </tr>
+    
+          <tr>
+              <td>ALV82382.1</td>
+              <td>putative_mbtH_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001370.4">BGC0001370.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>60.0</td>
+              <td>96.8</td>
+              <td>95.0</td>
+              <td>9.11e-28</td>
+          </tr>
+    
+          <tr>
+              <td>ANS62965.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001567.4">BGC0001567.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>61.0</td>
+              <td>95.2</td>
+              <td>94.0</td>
+              <td>1.79e-27</td>
+          </tr>
+    
+          <tr>
+              <td>WP_020635020.1</td>
+              <td>MbtH_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001211.5">BGC0001211.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>57.0</td>
+              <td>98.4</td>
+              <td>94.0</td>
+              <td>3.52e-27</td>
+          </tr>
+    
+          <tr>
+              <td>UEF20581.1</td>
+              <td>MbtH_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002360.3">BGC0002360.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>60.0</td>
+              <td>96.8</td>
+              <td>92.0</td>
+              <td>1.44e-26</td>
+          </tr>
+    
+          <tr>
+              <td>QKF54439.1</td>
+              <td>MbtH_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002581.2">BGC0002581.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>60.0</td>
+              <td>96.8</td>
+              <td>92.0</td>
+              <td>1.44e-26</td>
+          </tr>
+    
+          <tr>
+              <td>QEO74895.1</td>
+              <td>mbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002588.2">BGC0002588.2</a></td>
+              <td>other:other</td>
+              <td>58.0</td>
+              <td>96.8</td>
+              <td>92.0</td>
+              <td>1.47e-26</td>
+          </tr>
+    
+          <tr>
+              <td>AEP18654.1</td>
+              <td>MbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000461.5">BGC0000461.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>57.0</td>
+              <td>98.4</td>
+              <td>91.0</td>
+              <td>3.14e-26</td>
+          </tr>
+    
+          <tr>
+              <td>AEH41800.1</td>
+              <td>HrmR</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000374.5">BGC0000374.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>58.0</td>
+              <td>96.8</td>
+              <td>91.0</td>
+              <td>4.46e-26</td>
+          </tr>
+    
+          <tr>
+              <td>QBC75024.1</td>
+              <td>MbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001968.3">BGC0001968.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>60.0</td>
+              <td>96.8</td>
+              <td>91.0</td>
+              <td>4.58e-26</td>
+          </tr>
+    
+          <tr>
+              <td>ARU08091.1</td>
+              <td>MlcV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001448.5">BGC0001448.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>59.0</td>
+              <td>95.2</td>
+              <td>91.0</td>
+              <td>6.34e-26</td>
+          </tr>
+    
+          <tr>
+              <td>WP_028678147.1</td>
+              <td>MbtH_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001228.5">BGC0001228.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>54.0</td>
+              <td>95.2</td>
+              <td>89.0</td>
+              <td>2.45e-25</td>
+          </tr>
+    
+          <tr>
+              <td>QEO75078.1</td>
+              <td>mbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002079.2">BGC0002079.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>62.0</td>
+              <td>96.8</td>
+              <td>89.0</td>
+              <td>2.51e-25</td>
+          </tr>
+    
+          <tr>
+              <td>AAX31560.1</td>
+              <td>putative_esterase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000336.5">BGC0000336.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>57.0</td>
+              <td>96.8</td>
+              <td>89.0</td>
+              <td>3.98e-25</td>
+          </tr>
+    
+          <tr>
+              <td>QPI18724.1</td>
+              <td>MbtH-like_short_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002125.3">BGC0002125.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>57.0</td>
+              <td>96.8</td>
+              <td>88.0</td>
+              <td>5.21e-25</td>
+          </tr>
+    
+          <tr>
+              <td>EFL06868.1</td>
+              <td>mbtH_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000300.5">BGC0000300.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>57.0</td>
+              <td>96.8</td>
+              <td>88.0</td>
+              <td>5.35e-25</td>
+          </tr>
+    
+          <tr>
+              <td>QEO74984.1</td>
+              <td>omn9</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002078.2">BGC0002078.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>60.0</td>
+              <td>96.8</td>
+              <td>88.0</td>
+              <td>5.5e-25</td>
+          </tr>
+    
+          <tr>
+              <td>AHH53509.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000439.5">BGC0000439.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>57.0</td>
+              <td>96.8</td>
+              <td>86.0</td>
+              <td>2.94e-24</td>
+          </tr>
+    
+          <tr>
+              <td>MBE3202943.1</td>
+              <td>MbtH_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002410.3">BGC0002410.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>53.0</td>
+              <td>95.2</td>
+              <td>87.0</td>
+              <td>3.1e-24</td>
+          </tr>
+    
+          <tr>
+              <td>AGI89798.1</td>
+              <td>MbtH_domain-containing_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001792.5">BGC0001792.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>53.0</td>
+              <td>98.4</td>
+              <td>86.0</td>
+              <td>6.08e-24</td>
+          </tr>
+    
+          <tr>
+              <td>EWS95125.1</td>
+              <td>MbtH_domain-containing_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000306.5">BGC0000306.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>57.0</td>
+              <td>96.8</td>
+              <td>86.0</td>
+              <td>6.25e-24</td>
+          </tr>
+    
+          <tr>
+              <td>QWT72290.1</td>
+              <td>MbtH_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002430.3">BGC0002430.3</a></td>
+              <td>NRPS:Type I+saccharide</td>
+              <td>59.0</td>
+              <td>93.5</td>
+              <td>85.0</td>
+              <td>8.2e-24</td>
+          </tr>
+    
+          <tr>
+              <td>BAH04160.1</td>
+              <td>MbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000450.5">BGC0000450.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>57.0</td>
+              <td>93.5</td>
+              <td>85.0</td>
+              <td>1.17e-23</td>
+          </tr>
+    
+          <tr>
+              <td>AET98904.1</td>
+              <td>MbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000415.5">BGC0000415.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>55.0</td>
+              <td>93.5</td>
+              <td>84.0</td>
+              <td>3.34e-23</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ77694.1</td>
+              <td>MbtH_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000363.4">BGC0000363.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>52.0</td>
+              <td>93.5</td>
+              <td>83.0</td>
+              <td>5.57e-23</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ77714.1</td>
+              <td>MbtH_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000364.4">BGC0000364.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>52.0</td>
+              <td>93.5</td>
+              <td>83.0</td>
+              <td>5.57e-23</td>
+          </tr>
+    
+          <tr>
+              <td>ctg1_orf19</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001457.4">BGC0001457.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>52.0</td>
+              <td>96.8</td>
+              <td>83.0</td>
+              <td>7.11e-23</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ34376.1</td>
+              <td>MbtH_homologue</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000445.5">BGC0000445.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>53.0</td>
+              <td>93.5</td>
+              <td>82.0</td>
+              <td>1.99e-22</td>
+          </tr>
+    
+          <tr>
+              <td>ABP55170.1</td>
+              <td>MbtH_domain_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000150.4">BGC0000150.4</a></td>
+              <td>NRPS:Type I+PKS:Enediyne type I</td>
+              <td>50.0</td>
+              <td>96.8</td>
+              <td>81.0</td>
+              <td>5.4e-22</td>
+          </tr>
+    
+          <tr>
+              <td>MBX9445646.1</td>
+              <td>MbtH_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002414.3">BGC0002414.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>49.0</td>
+              <td>95.2</td>
+              <td>76.0</td>
+              <td>5.6e-20</td>
+          </tr>
+    
+          <tr>
+              <td>CAL17542.1</td>
+              <td>MbtH-family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002465.2">BGC0002465.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>44.0</td>
+              <td>91.9</td>
+              <td>69.0</td>
+              <td>2.73e-17</td>
+          </tr>
+    
+          <tr>
+              <td>AAK89724.2</td>
+              <td>putative_siderophore_biosynthesis_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002107.3">BGC0002107.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>46.0</td>
+              <td>91.9</td>
+              <td>65.0</td>
+              <td>8.68e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ABE35429.1</td>
+              <td>conserved_hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002421.2">BGC0002421.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>52.0</td>
+              <td>80.6</td>
+              <td>65.0</td>
+              <td>2.35e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ABL74949.1</td>
+              <td>Tlm_Orf16</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001048.5">BGC0001048.5</a></td>
+              <td>NRPS:Type I+PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>40.0</td>
+              <td>96.8</td>
+              <td>67.0</td>
+              <td>2.4e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ABI87088.1</td>
+              <td>MbtH_domain_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002531.3">BGC0002531.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>52.0</td>
+              <td>80.6</td>
+              <td>64.0</td>
+              <td>2.54e-15</td>
+          </tr>
+    
+          <tr>
+              <td>CAE52329.1</td>
+              <td>MbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001088.5">BGC0001088.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>50.0</td>
+              <td>90.3</td>
+              <td>64.0</td>
+              <td>2.74e-15</td>
+          </tr>
+    
+          <tr>
+              <td>NKI69288.1</td>
+              <td>MbtH_family_NRPS_accessory_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002408.3">BGC0002408.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>50.0</td>
+              <td>80.6</td>
+              <td>64.0</td>
+              <td>2.74e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ABC37505.1</td>
+              <td>mbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000386.5">BGC0000386.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>50.0</td>
+              <td>80.6</td>
+              <td>64.0</td>
+              <td>3.8e-15</td>
+          </tr>
+    
+          <tr>
+              <td>CAR51987.1</td>
+              <td>MbtH-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002569.3">BGC0002569.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>50.0</td>
+              <td>80.6</td>
+              <td>63.0</td>
+              <td>7.28e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ADN26246.1</td>
+              <td>MbtH_domain-containing_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000951.5">BGC0000951.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>40.0</td>
+              <td>91.9</td>
+              <td>62.0</td>
+              <td>1.71e-14</td>
+          </tr>
+    
+          <tr>
+              <td>BAV57452.1</td>
+              <td>MbtH</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001818.4">BGC0001818.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>44.0</td>
+              <td>74.2</td>
+              <td>60.0</td>
+              <td>8.11e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AUD12001.1</td>
+              <td>OrbH</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001721.3">BGC0001721.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>51.0</td>
+              <td>75.8</td>
+              <td>61.0</td>
+              <td>1.46e-13</td>
+          </tr>
+    
+          <tr>
+              <td>QDQ83025.1</td>
+              <td>MbtH_family_NRPS_accessory_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002564.3">BGC0002564.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>41.0</td>
+              <td>87.1</td>
+              <td>59.0</td>
+              <td>1.74e-13</td>
+          </tr>
+    
+          <tr>
+              <td>WP_006051178.1</td>
+              <td>MbtH_family_NRPS_accessory_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001999.3">BGC0001999.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>39.0</td>
+              <td>87.1</td>
+              <td>59.0</td>
+              <td>3.18e-13</td>
+          </tr>
+    
+          <tr>
+              <td>TRX17530.1</td>
+              <td>MbtH_family_NRPS_accessory_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002329.2">BGC0002329.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>37.0</td>
+              <td>87.1</td>
+              <td>58.0</td>
+              <td>4.85e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AAL33760.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000421.5">BGC0000421.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>35.0</td>
+              <td>83.9</td>
+              <td>49.0</td>
+              <td>9.74e-10</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

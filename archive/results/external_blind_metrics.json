@@ -1,0 +1,67 @@
+{
+  "all_compounds": {
+    "n": 119,
+    "n_pos": 65,
+    "AUROC": 0.9906,
+    "PR_AUC": 0.9913,
+    "MCC": 0.9179,
+    "F1": 0.963,
+    "Brier": 0.0405,
+    "accuracy_at_0.5": 0.958,
+    "sensitivity_at_0.5": 1.0,
+    "specificity_at_0.5": 0.9074,
+    "prevalence": 0.546
+  },
+  "in_domain_only": {
+    "n": 82,
+    "n_pos": 64,
+    "AUROC": 0.9948,
+    "PR_AUC": 0.9985,
+    "MCC": 0.8922,
+    "F1": 0.9771,
+    "Brier": 0.0307,
+    "accuracy_at_0.5": 0.9634,
+    "sensitivity_at_0.5": 1.0,
+    "specificity_at_0.5": 0.8333,
+    "prevalence": 0.78
+  },
+  "unseen_only": {
+    "n": 58,
+    "n_pos": 6,
+    "AUROC": 0.984,
+    "PR_AUC": 0.8833,
+    "MCC": 0.7926,
+    "F1": 0.8,
+    "Brier": 0.0555,
+    "accuracy_at_0.5": 0.9483,
+    "sensitivity_at_0.5": 1.0,
+    "specificity_at_0.5": 0.9423,
+    "prevalence": 0.103
+  },
+  "group::non_siderophore_chelator": {
+    "n": 14,
+    "mean_prob": 0.3536,
+    "median_prob": 0.1098,
+    "n_in_domain": 7,
+    "n_pred_positive_at_0.5": 4,
+    "n_oot_at_0.35": 7
+  },
+  "group::non_siderophore_natural": {
+    "n": 40,
+    "mean_prob": 0.0427,
+    "median_prob": 0.0048,
+    "n_in_domain": 11,
+    "n_pred_positive_at_0.5": 1,
+    "n_oot_at_0.35": 29
+  },
+  "group::siderophore": {
+    "n": 65,
+    "mean_prob": 0.9835,
+    "median_prob": 0.9978,
+    "n_in_domain": 64,
+    "n_pred_positive_at_0.5": 65,
+    "n_oot_at_0.35": 1
+  },
+  "overlap_with_training_by_inchikey14": 61,
+  "accuracy_in_domain_only": 0.9634
+}

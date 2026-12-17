@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>BBG28473.1</td>
+              <td>flavin-dependent_monooxygenase_Cle3</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002603.2">BGC0002603.2</a></td>
+              <td>PKS</td>
+              <td>86.0</td>
+              <td>98.7</td>
+              <td>795.0</td>
+              <td>4.52e-291</td>
+          </tr>
+    
+          <tr>
+              <td>BBG67006.1</td>
+              <td>flavin-dependent_monooxygenase_Sre4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002604.2">BGC0002604.2</a></td>
+              <td>PKS</td>
+              <td>63.0</td>
+              <td>92.1</td>
+              <td>557.0</td>
+              <td>1.26e-197</td>
+          </tr>
+    
+          <tr>
+              <td>BCP96881.1</td>
+              <td>flavin-containing_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002614.2">BGC0002614.2</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>57.0</td>
+              <td>93.8</td>
+              <td>527.0</td>
+              <td>1.06e-185</td>
+          </tr>
+    
+          <tr>
+              <td>BDO47155.1</td>
+              <td>FAD-dependent_monooxygenase_BrvE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002759.2">BGC0002759.2</a></td>
+              <td>terpene:Sesquiterpene+PKS:Iterative type I</td>
+              <td>58.0</td>
+              <td>97.0</td>
+              <td>526.0</td>
+              <td>1.51e-185</td>
+          </tr>
+    
+          <tr>
+              <td>BBG28488.1</td>
+              <td>flavin-dependent_monooxygenase_CdmI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001926.3">BGC0001926.3</a></td>
+              <td>PKS</td>
+              <td>49.0</td>
+              <td>98.3</td>
+              <td>443.0</td>
+              <td>1.43e-152</td>
+          </tr>
+    
+          <tr>
+              <td>EAL89233.1</td>
+              <td>FAD-dependent_monooxygenase_(PaxM),_putative</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000129.3">BGC0000129.3</a></td>
+              <td>PKS</td>
+              <td>50.0</td>
+              <td>97.2</td>
+              <td>428.0</td>
+              <td>4.99e-147</td>
+          </tr>
+    
+          <tr>
+              <td>PKX88477.1</td>
+              <td>FAD/NAD(P)-binding_domain-containing_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001708.3">BGC0001708.3</a></td>
+              <td>PKS+terpene</td>
+              <td>47.0</td>
+              <td>96.2</td>
+              <td>426.0</td>
+              <td>3.36e-146</td>
+          </tr>
+    
+          <tr>
+              <td>AUM60051.1</td>
+              <td>FAD-dependent_oxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001706.3">BGC0001706.3</a></td>
+              <td>terpene</td>
+              <td>51.0</td>
+              <td>92.3</td>
+              <td>424.0</td>
+              <td>1.52e-145</td>
+          </tr>
+    
+          <tr>
+              <td>AGZ20480.1</td>
+              <td>FAD-dependent_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001776.3">BGC0001776.3</a></td>
+              <td>terpene</td>
+              <td>48.0</td>
+              <td>92.3</td>
+              <td>414.0</td>
+              <td>3.83e-141</td>
+          </tr>
+    
+          <tr>
+              <td>UOH28371.1</td>
+              <td>AceM</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002149.2">BGC0002149.2</a></td>
+              <td>NRPS:Type I+terpene:Diterpene</td>
+              <td>49.0</td>
+              <td>91.1</td>
+              <td>412.0</td>
+              <td>2.2e-140</td>
+          </tr>
+    
+          <tr>
+              <td>AAK11530.1</td>
+              <td>PaxM</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001082.4">BGC0001082.4</a></td>
+              <td>terpene:Hemiterpene</td>
+              <td>46.0</td>
+              <td>92.1</td>
+              <td>404.0</td>
+              <td>2.43e-137</td>
+          </tr>
+    
+          <tr>
+              <td>OBR09783.1</td>
+              <td>FAD_binding_domain-containing_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002429.3">BGC0002429.3</a></td>
+              <td>PKS:Type I+terpene:Diterpene</td>
+              <td>45.0</td>
+              <td>98.7</td>
+              <td>400.0</td>
+              <td>4.42e-136</td>
+          </tr>
+    
+          <tr>
+              <td>BCD52383.1</td>
+              <td>flavin-dependent_monooxygenase_SptE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002537.2">BGC0002537.2</a></td>
+              <td>PKS+terpene</td>
+              <td>46.0</td>
+              <td>91.9</td>
+              <td>392.0</td>
+              <td>6.73e-133</td>
+          </tr>
+    
+          <tr>
+              <td>BAP81859.1</td>
+              <td>AndE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002612.3">BGC0002612.3</a></td>
+              <td>terpene</td>
+              <td>46.0</td>
+              <td>91.1</td>
+              <td>390.0</td>
+              <td>7.65e-132</td>
+          </tr>
+    
+          <tr>
+              <td>ANY57883.1</td>
+              <td>PenE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001372.3">BGC0001372.3</a></td>
+              <td>terpene</td>
+              <td>44.0</td>
+              <td>96.0</td>
+              <td>387.0</td>
+              <td>6.99e-131</td>
+          </tr>
+    
+          <tr>
+              <td>ART41213.1</td>
+              <td>AdrH</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001508.3">BGC0001508.3</a></td>
+              <td>PKS</td>
+              <td>45.0</td>
+              <td>99.1</td>
+              <td>379.0</td>
+              <td>2.11e-127</td>
+          </tr>
+    
+          <tr>
+              <td>BAW27605.1</td>
+              <td>putative_flavin-dependent_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001547.3">BGC0001547.3</a></td>
+              <td>terpene</td>
+              <td>46.0</td>
+              <td>89.8</td>
+              <td>377.0</td>
+              <td>5.44e-127</td>
+          </tr>
+    
+          <tr>
+              <td>BAV69307.1</td>
+              <td>PrhF</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001729.3">BGC0001729.3</a></td>
+              <td>PKS+terpene</td>
+              <td>43.0</td>
+              <td>91.3</td>
+              <td>372.0</td>
+              <td>1.09e-124</td>
+          </tr>
+    
+          <tr>
+              <td>BAM84049.1</td>
+              <td>FAD-dependent_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001260.3">BGC0001260.3</a></td>
+              <td>terpene</td>
+              <td>44.0</td>
+              <td>92.1</td>
+              <td>359.0</td>
+              <td>6.49e-120</td>
+          </tr>
+    
+          <tr>
+              <td>EAU29811.1</td>
+              <td>predicted_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001400.3">BGC0001400.3</a></td>
+              <td>PKS</td>
+              <td>43.0</td>
+              <td>90.4</td>
+              <td>351.0</td>
+              <td>1.32e-116</td>
+          </tr>
+    
+          <tr>
+              <td>BBD84643.1</td>
+              <td>putative_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001775.3">BGC0001775.3</a></td>
+              <td>terpene</td>
+              <td>43.0</td>
+              <td>90.0</td>
+              <td>330.0</td>
+              <td>1.05e-108</td>
+          </tr>
+    
+          <tr>
+              <td>EFY96953.2</td>
+              <td>FAD_binding_domain-containing_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002427.2">BGC0002427.2</a></td>
+              <td>terpene+PKS</td>
+              <td>50.0</td>
+              <td>66.4</td>
+              <td>317.0</td>
+              <td>2.58e-105</td>
+          </tr>
+    
+          <tr>
+              <td>XP_659390.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001998.2">BGC0001998.2</a></td>
+              <td>PKS</td>
+              <td>37.0</td>
+              <td>95.1</td>
+              <td>272.0</td>
+              <td>4.68e-86</td>
+          </tr>
+    
+          <tr>
+              <td>OQD69870.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002745.3">BGC0002745.3</a></td>
+              <td>PKS</td>
+              <td>39.0</td>
+              <td>71.3</td>
+              <td>251.0</td>
+              <td>3.95e-79</td>
+          </tr>
+    
+          <tr>
+              <td>OQD69144.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002745.3">BGC0002745.3</a></td>
+              <td>PKS</td>
+              <td>36.0</td>
+              <td>97.4</td>
+              <td>257.0</td>
+              <td>4.82e-77</td>
+          </tr>
+    
+          <tr>
+              <td>BBI47419.1</td>
+              <td>FAD_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002258.3">BGC0002258.3</a></td>
+              <td>PKS</td>
+              <td>35.0</td>
+              <td>84.7</td>
+              <td>224.0</td>
+              <td>1.67e-67</td>
+          </tr>
+    
+          <tr>
+              <td>ACZ57545.1</td>
+              <td>predicted_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000046.4">BGC0000046.4</a></td>
+              <td>PKS:Iterative type I</td>
+              <td>35.0</td>
+              <td>89.4</td>
+              <td>216.0</td>
+              <td>7.86e-64</td>
+          </tr>
+    
+          <tr>
+              <td>AGO65986.1</td>
+              <td>putative_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000992.4">BGC0000992.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>34.0</td>
+              <td>101.5</td>
+              <td>216.0</td>
+              <td>2.66e-62</td>
+          </tr>
+    
+          <tr>
+              <td>EAU29534.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000682.3">BGC0000682.3</a></td>
+              <td>terpene</td>
+              <td>42.0</td>
+              <td>52.1</td>
+              <td>192.0</td>
+              <td>2.94e-56</td>
+          </tr>
+    
+          <tr>
+              <td>EHA52501.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001749.3">BGC0001749.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>85.1</td>
+              <td>140.0</td>
+              <td>1.9e-36</td>
+          </tr>
+    
+          <tr>
+              <td>AEW95635.1</td>
+              <td>FAD-dependent_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002697.3">BGC0002697.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>26.0</td>
+              <td>82.6</td>
+              <td>101.0</td>
+              <td>4.14e-23</td>
+          </tr>
+    
+          <tr>
+              <td>ACO31289.1</td>
+              <td>PtmB3</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001140.5">BGC0001140.5</a></td>
+              <td>terpene:Diterpene</td>
+              <td>29.0</td>
+              <td>81.7</td>
+              <td>100.0</td>
+              <td>1.32e-22</td>
+          </tr>
+    
+          <tr>
+              <td>ADD82995.1</td>
+              <td>PtnB3</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001156.5">BGC0001156.5</a></td>
+              <td>terpene:Diterpene</td>
+              <td>28.0</td>
+              <td>80.4</td>
+              <td>97.0</td>
+              <td>1.09e-21</td>
+          </tr>
+    
+          <tr>
+              <td>QBL56164.1</td>
+              <td>monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002376.2">BGC0002376.2</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>81.3</td>
+              <td>96.0</td>
+              <td>3.1e-21</td>
+          </tr>
+    
+          <tr>
+              <td>EHA19293.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001124.4">BGC0001124.4</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>70.9</td>
+              <td>94.0</td>
+              <td>1.95e-20</td>
+          </tr>
+    
+          <tr>
+              <td>CAB38889.1</td>
+              <td>putative_salicylate_hydroxylase_(putative_secreted_protein)</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000315.5">BGC0000315.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>29.0</td>
+              <td>71.1</td>
+              <td>94.0</td>
+              <td>1.97e-20</td>
+          </tr>
+    
+          <tr>
+              <td>ALA99209.1</td>
+              <td>CreL</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001295.5">BGC0001295.5</a></td>
+              <td>other:other</td>
+              <td>28.0</td>
+              <td>81.1</td>
+              <td>87.0</td>
+              <td>2.45e-18</td>
+          </tr>
+    
+          <tr>
+              <td>AAP85357.1</td>
+              <td>putative_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000233.5">BGC0000233.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>80.0</td>
+              <td>87.0</td>
+              <td>5.01e-18</td>
+          </tr>
+    
+          <tr>
+              <td>ALV82350.1</td>
+              <td>salicylate_hydroxylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001370.4">BGC0001370.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>27.0</td>
+              <td>80.2</td>
+              <td>86.0</td>
+              <td>1.16e-17</td>
+          </tr>
+    
+          <tr>
+              <td>ACB47064.1</td>
+              <td>FAD-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001060.5">BGC0001060.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>70.0</td>
+              <td>82.0</td>
+              <td>1.33e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AMK92570.1</td>
+              <td>FAD-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001377.5">BGC0001377.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>69.8</td>
+              <td>81.0</td>
+              <td>3.25e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ALJ99865.1</td>
+              <td>FlsP</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001904.2">BGC0001904.2</a></td>
+              <td>PKS:Type II aromatic</td>
+              <td>26.0</td>
+              <td>85.5</td>
+              <td>76.0</td>
+              <td>1.28e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AXO35220.1</td>
+              <td>putative_n-hydroxybenzoate_hydroxylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001848.4">BGC0001848.4</a></td>
+              <td>other:other</td>
+              <td>25.0</td>
+              <td>75.1</td>
+              <td>74.0</td>
+              <td>5.2e-14</td>
+          </tr>
+    
+          <tr>
+              <td>RZB16712.1</td>
+              <td>FAD-binding_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001850.4">BGC0001850.4</a></td>
+              <td>other:shikimate-derived</td>
+              <td>25.0</td>
+              <td>81.7</td>
+              <td>73.0</td>
+              <td>1.6e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AFW04593.1</td>
+              <td>FAD-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001783.5">BGC0001783.5</a></td>
+              <td>other:other</td>
+              <td>25.0</td>
+              <td>79.8</td>
+              <td>72.0</td>
+              <td>2.94e-13</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ52625.1</td>
+              <td>FAD-dependent_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001066.5">BGC0001066.5</a></td>
+              <td>PKS:Type I</td>
+              <td>25.0</td>
+              <td>86.4</td>
+              <td>71.0</td>
+              <td>8.94e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AEE65479.1</td>
+              <td>oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000223.5">BGC0000223.5</a></td>
+              <td>PKS:Type II</td>
+              <td>27.0</td>
+              <td>74.3</td>
+              <td>70.0</td>
+              <td>1.26e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AFW04561.1</td>
+              <td>oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001783.5">BGC0001783.5</a></td>
+              <td>other:other</td>
+              <td>31.0</td>
+              <td>36.2</td>
+              <td>68.0</td>
+              <td>6.89e-12</td>
+          </tr>
+    
+          <tr>
+              <td>PHM31511.1</td>
+              <td>flavin_dependent_hydroxylase_PhzS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001868.4">BGC0001868.4</a></td>
+              <td>other:phenazine</td>
+              <td>23.0</td>
+              <td>80.9</td>
+              <td>67.0</td>
+              <td>1.51e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AAL65289.1</td>
+              <td>QbsG</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000925.5">BGC0000925.5</a></td>
+              <td>other:other</td>
+              <td>25.0</td>
+              <td>76.2</td>
+              <td>63.0</td>
+              <td>2.49e-10</td>
+          </tr>
+    
+          <tr>
+              <td>QCF41210.1</td>
+              <td>CcxS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002726.2">BGC0002726.2</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>49.4</td>
+              <td>62.0</td>
+              <td>7.8e-10</td>
+          </tr>
+    
+          <tr>
+              <td>AWM95786.1</td>
+              <td>FAD-dependent_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001827.3">BGC0001827.3</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>37.4</td>
+              <td>60.0</td>
+              <td>2.94e-09</td>
+          </tr>
+    
+          <tr>
+              <td>AAM21202.1</td>
+              <td>VioC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000830.5">BGC0000830.5</a></td>
+              <td>other:aminocoumarin</td>
+              <td>27.0</td>
+              <td>73.8</td>
+              <td>57.0</td>
+              <td>1.6e-08</td>
+          </tr>
+    
+          <tr>
+              <td>EAU32816.1</td>
+              <td>conserved_hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000160.3">BGC0000160.3</a></td>
+              <td>PKS</td>
+              <td>22.0</td>
+              <td>83.2</td>
+              <td>56.0</td>
+              <td>5.07e-08</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

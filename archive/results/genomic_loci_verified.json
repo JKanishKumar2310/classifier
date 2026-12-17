@@ -1,0 +1,467 @@
+[
+  {
+    "candidate": "Clavamate B / A (S. clavuligerus)",
+    "accession": "NZ_CP027858.1",
+    "window": "4428000..4452000",
+    "n_cds": 19,
+    "role_counts": {
+      "CORE_NIS (IucA/IucC)": 1,
+      "CORE_HYDROXAMATE_TAILORING": 3,
+      "TRANSPORT_SID_ABC_OR_SIP": 1
+    },
+    "boxes_4mm": [
+      {
+        "locus_tag": "CRV15_RS18740",
+        "gene": "",
+        "product": "pyridoxal phosphate-dependent decarboxylase family protein",
+        "strand": "-",
+        "box_type": "IdeR_DtxR_box",
+        "mismatches": 1,
+        "identity_pct": 94.7,
+        "matched_seq": "TGAGGTTAGCCTAACCTAA",
+        "rel_offset_bp": -91
+      },
+      {
+        "locus_tag": "CRV15_RS18745",
+        "gene": "",
+        "product": "siderophore-interacting protein",
+        "strand": "-",
+        "box_type": "IdeR_DtxR_box",
+        "mismatches": 2,
+        "identity_pct": 89.5,
+        "matched_seq": "ATAGGTTAGCCTAACCTCA",
+        "rel_offset_bp": -77
+      }
+    ],
+    "boxes_5mm_only": [],
+    "key_genes": [
+      {
+        "locus_tag": "CRV15_RS18725",
+        "role": "CORE_NIS (IucA/IucC)",
+        "product": "IucA/IucC family protein"
+      },
+      {
+        "locus_tag": "CRV15_RS18730",
+        "role": "CORE_HYDROXAMATE_TAILORING",
+        "product": "GNAT family N-acetyltransferase"
+      },
+      {
+        "locus_tag": "CRV15_RS18735",
+        "role": "CORE_HYDROXAMATE_TAILORING",
+        "product": "lysine N(6)-hydroxylase/L-ornithine N(5)-oxygenase family protein"
+      },
+      {
+        "locus_tag": "CRV15_RS18740",
+        "role": "CORE_HYDROXAMATE_TAILORING",
+        "product": "pyridoxal phosphate-dependent decarboxylase family protein"
+      },
+      {
+        "locus_tag": "CRV15_RS18745",
+        "role": "TRANSPORT_SID_ABC_OR_SIP",
+        "product": "siderophore-interacting protein"
+      }
+    ]
+  },
+  {
+    "candidate": "Vanoxonin L1: DhbC-DhbB-DhbA (S. hirsuta)",
+    "accession": "NZ_JBIAZY010000019",
+    "window": "1..30000",
+    "n_cds": 30,
+    "role_counts": {
+      "CORE_CATECHOLATE (Ent/Dhb)": 4,
+      "EXPORT_MFS": 1,
+      "CORE_NRPS": 1
+    },
+    "boxes_4mm": [],
+    "boxes_5mm_only": [
+      {
+        "locus_tag": "ACFY3T_RS26125",
+        "gene": "",
+        "product": "2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase",
+        "strand": "-",
+        "box_type": "IdeR_DtxR_box",
+        "mismatches": 5,
+        "identity_pct": 73.7,
+        "matched_seq": "TCAGGCAAGCCTAACCTTT",
+        "rel_offset_bp": -34
+      }
+    ],
+    "key_genes": [
+      {
+        "locus_tag": "ACFY3T_RS26110",
+        "role": "CORE_CATECHOLATE (Ent/Dhb)",
+        "product": "isochorismatase family protein"
+      },
+      {
+        "locus_tag": "ACFY3T_RS26115",
+        "role": "CORE_CATECHOLATE (Ent/Dhb)",
+        "product": "(2,3-dihydroxybenzoyl)adenylate synthase"
+      },
+      {
+        "locus_tag": "ACFY3T_RS26120",
+        "role": "CORE_CATECHOLATE (Ent/Dhb)",
+        "product": "isochorismate synthase DhbC"
+      },
+      {
+        "locus_tag": "ACFY3T_RS26125",
+        "role": "CORE_CATECHOLATE (Ent/Dhb)",
+        "product": "2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase"
+      },
+      {
+        "locus_tag": "ACFY3T_RS26190",
+        "role": "EXPORT_MFS",
+        "product": "MFS transporter"
+      },
+      {
+        "locus_tag": "ACFY3T_RS26210",
+        "role": "CORE_NRPS",
+        "product": "thioesterase family protein"
+      }
+    ]
+  },
+  {
+    "candidate": "Vanoxonin L2: SIP+Lys/Orn-monoox (S. hirsuta)",
+    "accession": "NZ_JBIAZY010000005",
+    "window": "18000..45000",
+    "n_cds": 22,
+    "role_counts": {
+      "CORE_HYDROXAMATE_TAILORING": 2,
+      "CORE_NRPS": 1,
+      "EXPORT_MFS": 1,
+      "TRANSPORT_SID_ABC_OR_SIP": 1
+    },
+    "boxes_4mm": [
+      {
+        "locus_tag": "ACFY3T_RS09850",
+        "gene": "",
+        "product": "coiled-coil domain-containing protein",
+        "strand": "-",
+        "box_type": "IdeR_DtxR_box",
+        "mismatches": 4,
+        "identity_pct": 78.9,
+        "matched_seq": "TTAGGTTAGGCTCCGCTCA",
+        "rel_offset_bp": -239
+      },
+      {
+        "locus_tag": "ACFY3T_RS09855",
+        "gene": "",
+        "product": "GNAT family N-acetyltransferase",
+        "strand": "+",
+        "box_type": "IdeR_DtxR_box",
+        "mismatches": 4,
+        "identity_pct": 78.9,
+        "matched_seq": "TTAGGTTAGGCTCCGCTCA",
+        "rel_offset_bp": -45
+      }
+    ],
+    "boxes_5mm_only": [
+      {
+        "locus_tag": "ACFY3T_RS09860",
+        "gene": "",
+        "product": "amino acid adenylation domain-containing protein",
+        "strand": "+",
+        "box_type": "IdeR_DtxR_box",
+        "mismatches": 5,
+        "identity_pct": 73.7,
+        "matched_seq": "TAAGGTAAGCCTTACTTAC",
+        "rel_offset_bp": -41
+      },
+      {
+        "locus_tag": "ACFY3T_RS09875",
+        "gene": "",
+        "product": "siderophore-interacting protein",
+        "strand": "+",
+        "box_type": "IdeR_DtxR_box",
+        "mismatches": 5,
+        "identity_pct": 73.7,
+        "matched_seq": "TATGGTTAGGCTTGCCTTA",
+        "rel_offset_bp": -114
+      }
+    ],
+    "key_genes": [
+      {
+        "locus_tag": "ACFY3T_RS09855",
+        "role": "CORE_HYDROXAMATE_TAILORING",
+        "product": "GNAT family N-acetyltransferase"
+      },
+      {
+        "locus_tag": "ACFY3T_RS09865",
+        "role": "CORE_NRPS",
+        "product": "MbtH family protein"
+      },
+      {
+        "locus_tag": "ACFY3T_RS09870",
+        "role": "EXPORT_MFS",
+        "product": "MDR family MFS transporter"
+      },
+      {
+        "locus_tag": "ACFY3T_RS09875",
+        "role": "TRANSPORT_SID_ABC_OR_SIP",
+        "product": "siderophore-interacting protein"
+      },
+      {
+        "locus_tag": "ACFY3T_RS09880",
+        "role": "CORE_HYDROXAMATE_TAILORING",
+        "product": "lysine N(6)-hydroxylase/L-ornithine N(5)-oxygenase family protein"
+      }
+    ]
+  },
+  {
+    "candidate": "Leptazoline D: NRPS+TonB+FecCD (Leptolyngbya)",
+    "accession": "NZ_AP014640",
+    "window": "224000..286000",
+    "n_cds": 27,
+    "role_counts": {
+      "TRANSPORT_TONB": 1,
+      "CORE_NRPS": 8,
+      "EXPORT_MFS": 1,
+      "TRANSPORT_ABC_GENERAL": 3,
+      "TRANSPORT_SID_ABC_OR_SIP": 2
+    },
+    "boxes_4mm": [],
+    "boxes_5mm_only": [
+      {
+        "locus_tag": "LBWT_RS30455",
+        "gene": "",
+        "product": "acylase",
+        "strand": "-",
+        "box_type": "IdeR_DtxR_box",
+        "mismatches": 5,
+        "identity_pct": 73.7,
+        "matched_seq": "TTGGGTTTGCCAAGCCTCA",
+        "rel_offset_bp": -176
+      },
+      {
+        "locus_tag": "LBWT_RS30545",
+        "gene": "",
+        "product": "DUF1636 family protein",
+        "strand": "+",
+        "box_type": "Fur_box",
+        "mismatches": 5,
+        "identity_pct": 73.7,
+        "matched_seq": "CTTAATGAGAACCTTTATC",
+        "rel_offset_bp": -211
+      }
+    ],
+    "key_genes": [
+      {
+        "locus_tag": "LBWT_RS30450",
+        "role": "TRANSPORT_TONB",
+        "product": "TonB-dependent receptor domain-containing protein"
+      },
+      {
+        "locus_tag": "LBWT_RS30460",
+        "role": "CORE_NRPS",
+        "product": "thioesterase II family protein"
+      },
+      {
+        "locus_tag": "LBWT_RS30465",
+        "role": "CORE_NRPS",
+        "product": "non-ribosomal peptide synthetase"
+      },
+      {
+        "locus_tag": "LBWT_RS30470",
+        "role": "CORE_NRPS",
+        "product": "non-ribosomal peptide synthetase"
+      },
+      {
+        "locus_tag": "LBWT_RS30475",
+        "role": "CORE_NRPS",
+        "product": "non-ribosomal peptide synthetase"
+      },
+      {
+        "locus_tag": "LBWT_RS32870",
+        "role": "CORE_NRPS",
+        "product": "non-ribosomal peptide synthetase"
+      },
+      {
+        "locus_tag": "LBWT_RS30500",
+        "role": "CORE_NRPS",
+        "product": "non-ribosomal peptide synthetase"
+      },
+      {
+        "locus_tag": "LBWT_RS30505",
+        "role": "CORE_NRPS",
+        "product": "non-ribosomal peptide synthetase"
+      },
+      {
+        "locus_tag": "LBWT_RS30515",
+        "role": "CORE_NRPS",
+        "product": "non-ribosomal peptide synthetase"
+      },
+      {
+        "locus_tag": "LBWT_RS30520",
+        "role": "EXPORT_MFS",
+        "product": "MFS transporter"
+      },
+      {
+        "locus_tag": "LBWT_RS30530",
+        "role": "TRANSPORT_ABC_GENERAL",
+        "product": "ABC transporter substrate-binding protein"
+      },
+      {
+        "locus_tag": "LBWT_RS30550",
+        "role": "TRANSPORT_SID_ABC_OR_SIP",
+        "product": "FecCD family ABC transporter permease"
+      },
+      {
+        "locus_tag": "LBWT_RS30555",
+        "role": "TRANSPORT_SID_ABC_OR_SIP",
+        "product": "FecCD family ABC transporter permease"
+      },
+      {
+        "locus_tag": "LBWT_RS30560",
+        "role": "TRANSPORT_ABC_GENERAL",
+        "product": "ABC transporter ATP-binding protein"
+      },
+      {
+        "locus_tag": "LBWT_RS30565",
+        "role": "TRANSPORT_ABC_GENERAL",
+        "product": "ABC transporter permease"
+      }
+    ]
+  },
+  {
+    "candidate": "14-OH-terezine D: MFS+Est (A. sydowii)",
+    "accession": "NW_024467863",
+    "window": "1615000..1645000",
+    "n_cds": 10,
+    "role_counts": {
+      "TRANSPORT_ABC_GENERAL": 1,
+      "TRANSPORT_SID_ABC_OR_SIP": 1,
+      "CORE_NIS (IucA/IucC)": 1
+    },
+    "boxes_4mm": [],
+    "boxes_5mm_only": [],
+    "key_genes": [
+      {
+        "locus_tag": "ASPSYDRAFT_45439",
+        "role": "TRANSPORT_ABC_GENERAL",
+        "product": "ABC transporter ATP-binding protein"
+      },
+      {
+        "locus_tag": "ASPSYDRAFT_152363",
+        "role": "TRANSPORT_SID_ABC_OR_SIP",
+        "product": "putative MFS siderophore iron transporter"
+      },
+      {
+        "locus_tag": "ASPSYDRAFT_58204",
+        "role": "CORE_NIS (IucA/IucC)",
+        "product": "putative siderophore biosynthesis lipase/esterase"
+      }
+    ]
+  },
+  {
+    "candidate": "14-OH-terezine D: SidC+SreA (A. sydowii)",
+    "accession": "NW_024467860",
+    "window": "2505000..2545000",
+    "n_cds": 13,
+    "role_counts": {
+      "CORE_NRPS": 1,
+      "CORE_HYDROXAMATE_TAILORING": 1
+    },
+    "boxes_4mm": [],
+    "boxes_5mm_only": [],
+    "key_genes": [
+      {
+        "locus_tag": "ASPSYDRAFT_145445",
+        "role": "CORE_NRPS",
+        "product": "nonribosomal siderophore peptide synthase SidC"
+      },
+      {
+        "locus_tag": "ASPSYDRAFT_171722",
+        "role": "CORE_HYDROXAMATE_TAILORING",
+        "product": "GNAT family N-acetyltransferase"
+      }
+    ]
+  },
+  {
+    "candidate": "Azotobactin D PosCtrl (A. vinelandii)",
+    "accession": "CP001157.1",
+    "window": "2560619..2622439",
+    "n_cds": 12,
+    "role_counts": {
+      "TRANSPORT_TONB": 1,
+      "CORE_NRPS": 6,
+      "CORE_HYDROXAMATE_TAILORING": 1
+    },
+    "boxes_4mm": [],
+    "boxes_5mm_only": [],
+    "key_genes": [
+      {
+        "locus_tag": "Avin_25550",
+        "role": "TRANSPORT_TONB",
+        "product": "TonB-dependent siderophore receptor/ferripyoverdine receptor"
+      },
+      {
+        "locus_tag": "Avin_25560",
+        "role": "CORE_NRPS",
+        "product": "Non-ribosomal peptide synthase, PvdD-like protein"
+      },
+      {
+        "locus_tag": "Avin_25570",
+        "role": "CORE_NRPS",
+        "product": "Non-ribosomal peptide synthase, PvdD/PvdJ-like protein"
+      },
+      {
+        "locus_tag": "Avin_25580",
+        "role": "CORE_NRPS",
+        "product": "Non-ribosomal peptide synthase, PvdJ(2)-like protein"
+      },
+      {
+        "locus_tag": "Avin_25600",
+        "role": "CORE_HYDROXAMATE_TAILORING",
+        "product": "L-ornithine N5-oxygenase-PvdA-like protein"
+      },
+      {
+        "locus_tag": "Avin_25620",
+        "role": "CORE_NRPS",
+        "product": "Thioesterase"
+      },
+      {
+        "locus_tag": "Avin_25630",
+        "role": "CORE_NRPS",
+        "product": "MbtH-like protein"
+      },
+      {
+        "locus_tag": "Avin_25650",
+        "role": "CORE_NRPS",
+        "product": "Non-ribosomal peptide synthase:Amino acid adenylation"
+      }
+    ]
+  },
+  {
+    "candidate": "Clavulanic Acid NegCtrl (S. clavuligerus)",
+    "accession": "NZ_CP027858.1",
+    "window": "1895000..1925000",
+    "n_cds": 22,
+    "role_counts": {
+      "TRANSPORT_ABC_GENERAL": 2,
+      "CORE_HYDROXAMATE_TAILORING": 2
+    },
+    "boxes_4mm": [],
+    "boxes_5mm_only": [],
+    "key_genes": [
+      {
+        "locus_tag": "CRV15_RS07555",
+        "role": "TRANSPORT_ABC_GENERAL",
+        "product": "ABC transporter substrate-binding protein"
+      },
+      {
+        "locus_tag": "CRV15_RS07595",
+        "role": "CORE_HYDROXAMATE_TAILORING",
+        "product": "GNAT family N-acetyltransferase"
+      },
+      {
+        "locus_tag": "CRV15_RS07600",
+        "role": "TRANSPORT_ABC_GENERAL",
+        "product": "ABC transporter substrate-binding protein"
+      },
+      {
+        "locus_tag": "CRV15_RS07605",
+        "role": "CORE_HYDROXAMATE_TAILORING",
+        "product": "GNAT family N-acetyltransferase"
+      }
+    ]
+  }
+]

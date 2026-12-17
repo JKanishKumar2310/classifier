@@ -1,0 +1,839 @@
+ClusterBlast scores for NZ_AP014640.1
+
+Table of genes, locations, strands and annotations of query cluster:
+LBWT_RS30435	2	7	+	IS21-like element helper ATPase IstB	
+LBWT_RS30440	244	1891	+	ISL3 family transposase	
+LBWT_RS30445	2186	2411	+	site-specific integrase	
+LBWT_RS30450	2562	5154	-	TonB-dependent receptor domain-containing protein	
+LBWT_RS30455	5349	7491	-	acylase	
+LBWT_RS30460	7525	8281	-	thioesterase II family protein	
+LBWT_RS30465	8302	12283	-	non-ribosomal peptide synthetase	
+LBWT_RS30470	12266	17960	-	non-ribosomal peptide synthetase	
+LBWT_RS30475	17952	21222	-	non-ribosomal peptide synthetase	
+LBWT_RS30480	21232	22294	-	TauD/TfdA family dioxygenase	
+LBWT_RS32870	22301	27788	-	non-ribosomal peptide synthetase	
+LBWT_RS30500	27784	35608	-	non-ribosomal peptide synthetase	
+LBWT_RS30505	35614	40381	-	non-ribosomal peptide synthetase	
+LBWT_RS30510	40426	45214	-	type I polyketide synthase	
+LBWT_RS30515	45218	50561	-	non-ribosomal peptide synthetase	
+LBWT_RS30520	50966	52274	+	MFS transporter	
+LBWT_RS30525	52285	53245	-	ferredoxin family protein	
+LBWT_RS30530	53262	54306	-	ABC transporter substrate-binding protein	
+LBWT_RS33855	54454	54619	-	Asr1405/Asl0597 family protein	
+LBWT_RS30540	55031	55562	+	DNA starvation/stress protection protein DpsA	
+LBWT_RS30545	55925	56171	+	DUF1636 family protein	
+LBWT_RS30550	56263	57295	-	FecCD family ABC transporter permease	
+LBWT_RS30555	57291	58311	-	FecCD family ABC transporter permease	
+LBWT_RS30560	58575	59223	+	ABC transporter ATP-binding protein	
+LBWT_RS30565	59219	60023	+	ABC transporter permease	
+LBWT_RS30570	60396	61440	+	IS4 family transposase	
+LBWT_RS30575	61440	61999	-	IS66 family transposase	
+
+
+Significant hits: 
+1. BGC0001953.4	puwainaphycin F/minutissamide A/minutissamide B/minutissamide C/minutissamide D
+2. BGC0001029.5	nostophycin
+3. BGC0001125.5	puwainaphycin A/puwainaphycin B/puwainaphycin C/puwainaphycin D
+4. BGC0001952.3	minutissamide A/minutissamide C/minutissamide D
+5. BGC0001951.4	puwainaphycin F/minutissamide A
+6. BGC0001950.4	puwainaphycin F/minutissamide A
+7. BGC0002532.3	anachelin
+8. BGC0000332.4	cyanopeptolin
+9. BGC0002484.3	scytocyclamide A/scytocyclamide B/scytocyclamide B3/scytocyclamide C/scytocyclamide A2/scytocyclamide B2
+10. BGC0002572.3	heinamide A1/heinamide A2/heinamide A3/heinamide B1/heinamide B2/heinamide B3/heinamide B4/heinamide B5
+11. BGC0000302.5	anabaenopeptin
+12. BGC0000331.4	cyanopeptolin 1138
+13. BGC0002512.3	anabaenopeptin 788/anabaenopeptin 816/anabaenopeptin 802
+14. BGC0001028.5	nostopeptolide A2
+15. BGC0001018.4	micropeptin K139
+16. BGC0002623.2	microginin 755/microginin 721/microginin 773/microginin 739/microginin 705/microginin 803/microginin 769/microginin 735/microginin 626/microginin 592/microginin 558/microginin 789
+17. BGC0002411.3	cyanochelin A
+18. BGC0001327.5	rakicidin A/rakicidin B
+19. BGC0001467.5	hapalosin A/hapalosin C/hapalosin D/hapalosin E/hapalosin F/hapalosin G
+20. BGC0001667.4	microcystin-LR/microcystin-FR/microcystin-LA/microcystin-LAba/microcystin-LM/microcystin-LV/microcystin-LL
+21. BGC0001328.5	rakicidin A/rakicidin B
+22. BGC0000397.5	nostocyclopeptide A2
+23. BGC0002625.2	desmamide A/desmamide B/desmamide C
+24. BGC0000297.5	aeruginoside 126B/aeruginoside 126A
+25. BGC0000301.5	anabaenopeptin 908/anabaenopeptin 915
+26. BGC0002754.2	hectoramide B
+27. BGC0002296.2	vatiamide A/vatiamide B/vatiamide C/vatiamide D/vatiamide E/vatiamide F
+28. BGC0000367.5	gramicidin
+29. BGC0001019.5	microsclerodermin M
+30. BGC0001231.5	microsclerodermin
+31. BGC0001015.5	microcystin
+32. BGC0001363.5	ralsolamycin
+33. BGC0000975.5	Cryptophycin A
+34. BGC0002001.3	crochelin A
+35. BGC0001971.3	malyngamide I
+36. BGC0001970.3	malyngamide C acetate
+37. BGC0002297.2	MC-LR/MC-LHty/MC-HphHty/MC-LHph/MC-HphHph
+38. BGC0001017.5	microcystin LR
+39. BGC0001705.4	nodularin
+40. BGC0002117.3	potashchelin A/potashchelin B/potashchelin C/potashchelin D
+41. BGC0002107.3	fabrubactin A/fabrubactin B
+42. BGC0000380.5	Leupyrrin A1/Leupyrrin A2/Leupyrrin B1/Leupyrrin B2/Leupyrrin C/Leupyrrin D
+
+
+Details:
+
+>>
+1. BGC0001953.4
+Source: puwainaphycin F/minutissamide A/minutissamide B/minutissamide C/minutissamide D
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 11594.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	AXN93615.1	46	1113	72.90458618871904	0.0
+LBWT_RS30475	AXN93605.1	46	736	86.77685950413223	3.12e-234
+LBWT_RS32870	AXN93616.1	51	874	50.76586433260394	3.47e-293
+LBWT_RS30500	AXN93615.1	47	2162	101.84119677790564	0.0
+LBWT_RS30500	AXN93614.1	47	1387	66.05293440736479	0.0
+LBWT_RS30500	AXN93616.1	58	1206	41.77215189873418	0.0
+LBWT_RS30505	AXN93615.1	51	1378	98.29974811083123	0.0
+LBWT_RS30505	AXN93605.1	49	892	66.5617128463476	4.13e-285
+LBWT_RS30515	AXN93605.1	47	942	64.21348314606742	2.32e-301
+LBWT_RS30515	AXN93614.1	48	904	59.60674157303371	1.03e-286
+
+
+
+>>
+2. BGC0001029.5
+Source: nostophycin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 10258.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	AEU11003.1	50	1366	79.12493410648392	0.0
+LBWT_RS32870	AEU11006.1	52	873	50.0	9.92e-270
+LBWT_RS30500	AEU11003.1	46	2081	100.26850786344457	0.0
+LBWT_RS30500	AEU11006.1	49	1338	59.186804756425005	0.0
+LBWT_RS30505	AEU11003.1	50	1372	98.67758186397985	0.0
+LBWT_RS30505	AEU11006.1	49	1305	98.04785894206549	0.0
+LBWT_RS30510	AEU11005.1	50	858	57.11598746081504	1.96e-267
+LBWT_RS30515	AEU11003.1	46	1065	77.80898876404494	0.0
+
+
+
+>>
+3. BGC0001125.5
+Source: puwainaphycin A/puwainaphycin B/puwainaphycin C/puwainaphycin D
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 9367.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30475	AIW82277.1	46	712	83.47107438016529	1.69e-225
+LBWT_RS32870	AIW82285.1	53	899	50.65645514223195	2.95e-303
+LBWT_RS30500	AIW82284.1	48	2232	101.49597238204832	0.0
+LBWT_RS30500	AIW82285.1	61	1255	40.46797084771768	0.0
+LBWT_RS30505	AIW82284.1	51	1422	98.67758186397985	0.0
+LBWT_RS30505	AIW82277.1	49	927	67.12846347607054	9.59e-298
+LBWT_RS30515	AIW82277.1	47	972	64.8314606741573	2.68e-312
+LBWT_RS30515	AIW82283.1	50	948	59.269662921348306	1.74e-307
+
+
+
+>>
+4. BGC0001952.3
+Source: minutissamide A/minutissamide C/minutissamide D
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 8553.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	AXN93602.1	46	1110	72.90458618871904	0.0
+LBWT_RS32870	AXN93603.1	51	872	50.820568927789935	1.91e-292
+LBWT_RS30500	AXN93602.1	48	2185	101.87955504411201	0.0
+LBWT_RS30500	AXN93603.1	58	1206	41.810510164940546	0.0
+LBWT_RS30505	AXN93602.1	50	1372	99.81108312342569	0.0
+LBWT_RS30505	AXN93592.1	48	874	68.13602015113351	2.1e-278
+LBWT_RS30515	AXN93592.1	47	934	64.15730337078651	4.58e-298
+
+
+
+>>
+5. BGC0001951.4
+Source: puwainaphycin F/minutissamide A
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 8406.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30475	AXN93584.1	46	721	83.47107438016529	1.44e-228
+LBWT_RS32870	AXN93591.1	52	900	50.65645514223195	1.49e-303
+LBWT_RS30500	AXN93590.1	49	2232	100.42194092827003	0.0
+LBWT_RS30500	AXN93591.1	60	1248	40.46797084771768	0.0
+LBWT_RS30505	AXN93590.1	51	1406	98.67758186397985	0.0
+LBWT_RS30505	AXN93584.1	49	927	68.3249370277078	4.95e-298
+LBWT_RS30515	AXN93584.1	47	972	64.9438202247191	1.93e-312
+
+
+
+>>
+6. BGC0001950.4
+Source: puwainaphycin F/minutissamide A
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 8375.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30475	AXN93575.1	46	721	83.47107438016529	1.44e-228
+LBWT_RS32870	AXN93582.1	52	887	49.945295404814004	4.24e-299
+LBWT_RS30500	AXN93581.1	49	2230	100.42194092827003	0.0
+LBWT_RS30500	AXN93582.1	61	1235	40.007671653241275	0.0
+LBWT_RS30505	AXN93581.1	51	1403	98.67758186397985	0.0
+LBWT_RS30505	AXN93575.1	49	927	68.3249370277078	4.95e-298
+LBWT_RS30515	AXN93575.1	47	972	64.9438202247191	1.93e-312
+
+
+
+>>
+7. BGC0002532.3
+Source: anachelin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 13791.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	NIES19_13760	51	1422	79.81022667369531	0.0
+LBWT_RS30470	NIES19_13780	52	972	54.77069056404849	0.0
+LBWT_RS30500	NIES19_13760	53	2569	100.38358266206366	0.0
+LBWT_RS30500	NIES19_13770	54	1080	40.736478711162256	0.0
+LBWT_RS30500	NIES19_13780	51	967	40.77483697736862	1.09e-315
+LBWT_RS30505	NIES19_13760	55	1576	97.35516372795969	0.0
+LBWT_RS30505	NIES19_13780	50	957	69.45843828715365	0.0
+LBWT_RS30510	NIES19_13740	52	1502	97.55485893416927	0.0
+LBWT_RS30510	NIES19_13750	51	1395	97.55485893416927	0.0
+LBWT_RS30515	NIES19_13780	50	972	60.95505617977528	0.0
+LBWT_RS30520	NIES19_13840	46	379	97.70114942528735	1.34e-128
+
+
+
+>>
+8. BGC0000332.4
+Source: cyanopeptolin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 8005.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	AAZ03552.1	50	1371	80.8645229309436	0.0
+LBWT_RS30470	AAZ03554.1	48	902	56.457564575645755	1.71e-299
+LBWT_RS32870	AAZ03551.1	48	841	51.750547045951855	8.19e-281
+LBWT_RS30500	AAZ03551.1	58	1212	41.503644035289604	0.0
+LBWT_RS30500	AAZ03554.1	49	924	41.0433448408132	7.1e-301
+LBWT_RS30505	AAZ03552.1	46	1011	81.92695214105792	2.63e-320
+LBWT_RS30505	AAZ03554.1	46	864	67.82115869017632	1.82e-288
+LBWT_RS30515	AAZ03554.1	47	880	60.1123595505618	4.18e-292
+
+
+
+>>
+9. BGC0002484.3
+Source: scytocyclamide A/scytocyclamide B/scytocyclamide B3/scytocyclamide C/scytocyclamide A2/scytocyclamide B2
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 21718.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	WA1_15575	52	1406	82.44596731681602	0.0
+LBWT_RS30470	WA1_15530	51	1395	81.18081180811808	0.0
+LBWT_RS30470	WA1_15565	47	1230	80.81180811808119	0.0
+LBWT_RS30470	WA1_15540	53	1108	61.30732735898788	0.0
+LBWT_RS30475	WA1_15575	46	860	98.07162534435263	7.27e-275
+LBWT_RS30500	WA1_15540	52	2423	101.57268891446107	0.0
+LBWT_RS30500	WA1_15565	48	2156	101.72612197928655	0.0
+LBWT_RS30500	WA1_15530	48	2128	101.4192558496356	0.0
+LBWT_RS30500	WA1_15570	49	1791	77.44533947065592	0.0
+LBWT_RS30505	WA1_15565	52	1455	98.9294710327456	0.0
+LBWT_RS30505	WA1_15575	52	1448	98.99244332493703	0.0
+LBWT_RS30505	WA1_15540	51	1419	98.61460957178842	0.0
+LBWT_RS30505	WA1_15530	50	1402	99.49622166246851	0.0
+LBWT_RS30505	WA1_15570	51	788	56.297229219143574	2.83e-244
+LBWT_RS30505	WA1_15535	55	709	44.395465994962215	1.49e-238
+
+
+
+>>
+10. BGC0002572.3
+Source: heinamide A1/heinamide A2/heinamide A3/heinamide B1/heinamide B2/heinamide B3/heinamide B4/heinamide B5
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 19036.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	JYQ62_16310	53	1445	81.44438587243016	0.0
+LBWT_RS30470	JYQ62_16330	51	1373	80.07380073800738	0.0
+LBWT_RS30470	JYQ62_16355	47	1235	80.4955192409067	0.0
+LBWT_RS30500	JYQ62_16310	53	2529	100.76716532412735	0.0
+LBWT_RS30500	JYQ62_16355	51	2416	100.61373225930188	0.0
+LBWT_RS30500	JYQ62_16330	48	2150	100.9589566551592	0.0
+LBWT_RS30500	JYQ62_16335	50	1383	59.26352128883774	0.0
+LBWT_RS30505	JYQ62_16310	52	1459	98.2367758186398	0.0
+LBWT_RS30505	JYQ62_16330	51	1423	97.41813602015114	0.0
+LBWT_RS30505	JYQ62_16355	51	1416	97.60705289672545	0.0
+LBWT_RS30505	JYQ62_16335	49	1359	97.16624685138538	0.0
+LBWT_RS30515	JYQ62_16335	46	848	59.43820224719101	1.09e-277
+
+
+
+>>
+11. BGC0000302.5
+Source: anabaenopeptin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 11058.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	ACZ55944.1	47	1278	81.91881918819189	0.0
+LBWT_RS30470	ACZ55946.1	46	830	55.24512387981023	3.86e-272
+LBWT_RS30475	ACZ55945.1	47	521	55.28007346189165	3.17e-159
+LBWT_RS30500	ACZ55942.1	50	1956	83.8511699271193	0.0
+LBWT_RS30500	ACZ55945.1	48	1865	83.77445339470655	0.0
+LBWT_RS30500	ACZ55943.1	50	971	40.46797084771768	0.0
+LBWT_RS30500	ACZ55944.1	46	970	49.40544687380131	3.29e-305
+LBWT_RS30505	ACZ55945.1	47	1346	99.81108312342569	0.0
+LBWT_RS30505	ACZ55942.1	48	1321	97.48110831234257	0.0
+
+
+
+>>
+12. BGC0000331.4
+Source: cyanopeptolin 1138
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 8992.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	ABI26077.1	51	1374	80.02108592514496	0.0
+LBWT_RS30470	ABI26078.1	49	1356	80.07380073800738	0.0
+LBWT_RS30470	ABI26079.1	49	913	55.61412756984713	1.7e-303
+LBWT_RS30500	ABI26077.1	46	1690	83.08400460299194	0.0
+LBWT_RS30500	ABI26079.1	48	927	42.961258151131574	4.75e-302
+LBWT_RS30505	ABI26077.1	49	965	70.15113350125944	3.35e-308
+LBWT_RS30505	ABI26079.1	47	892	68.95465994962217	5.07e-299
+LBWT_RS30515	ABI26079.1	47	875	59.157303370786515	1.72e-290
+
+
+
+>>
+13. BGC0002512.3
+Source: anabaenopeptin 788/anabaenopeptin 816/anabaenopeptin 802
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 8205.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	QNL14923.1	48	1280	82.18239325250394	0.0
+LBWT_RS30470	QNL14925.1	47	852	55.40326831839747	1.9e-280
+LBWT_RS30500	QNL14922.1	50	1989	84.65669351745301	0.0
+LBWT_RS30500	QNL14921.1	51	1006	40.39125431530495	0.0
+LBWT_RS30500	QNL14925.1	47	889	41.388569236670506	1.13e-287
+LBWT_RS30505	QNL14922.1	48	1337	98.29974811083123	0.0
+LBWT_RS30515	QNL14923.1	46	852	61.348314606741575	7.32e-270
+
+
+
+>>
+14. BGC0001028.5
+Source: nostopeptolide A2
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 8180.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	AAF17280.1	54	1502	81.49710068529257	0.0
+LBWT_RS30470	AAF15891.2	53	1444	80.75909330521877	0.0
+LBWT_RS30470	AAF17281.1	52	1426	80.17923036373222	0.0
+LBWT_RS30500	AAF17281.1	47	1686	83.19907940161104	0.0
+LBWT_RS30505	AAF17281.1	46	1007	83.4382871536524	0.0
+LBWT_RS30510	AAF15892.2	62	1115	57.178683385579944	0.0
+
+
+
+>>
+15. BGC0001018.4
+Source: micropeptin K139
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 6132.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	BAH22764.1	50	1359	80.96995255666842	0.0
+LBWT_RS30470	BAH22765.1	48	896	56.404849762783336	1.51e-297
+LBWT_RS30500	BAH22763.1	58	1219	41.657077100115075	0.0
+LBWT_RS30500	BAH22765.1	49	922	41.004986574606825	1.99e-300
+LBWT_RS30505	BAH22765.1	46	857	67.82115869017632	6.56e-286
+LBWT_RS30515	BAH22765.1	47	879	59.8314606741573	3.19e-292
+
+
+
+>>
+16. BGC0002623.2
+Source: microginin 755/microginin 721/microginin 773/microginin 739/microginin 705/microginin 803/microginin 769/microginin 735/microginin 626/microginin 592/microginin 558/microginin 789
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 5778.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	IQ234_09890	49	1271	80.44280442804428	0.0
+LBWT_RS30470	IQ234_09885	49	889	55.61412756984713	3.72e-298
+LBWT_RS30500	IQ234_09885	49	933	42.232451093210585	7.97e-308
+LBWT_RS30505	IQ234_09885	49	896	68.51385390428212	1.74e-304
+LBWT_RS30505	IQ234_09890	48	911	70.96977329974811	8.25e-295
+LBWT_RS30515	IQ234_09885	48	878	61.966292134831455	4.98e-295
+
+
+
+>>
+17. BGC0002411.3
+Source: cyanochelin A
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 3495.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30460	Riv7116_6163	61	295	91.23505976095618	3.86e-101
+LBWT_RS30470	Riv7116_6169	55	1975	97.94412229836584	0.0
+LBWT_RS30480	Riv7116_6166	54	363	91.78470254957507	6.11e-125
+LBWT_RS32870	Riv7116_6167	50	862	50.054704595185996	4.35e-283
+
+
+
+>>
+18. BGC0001327.5
+Source: rakicidin A/rakicidin B
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 3359.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	IH31_RS0100595	50	867	49.49920927780707	1.15e-284
+LBWT_RS30475	IH31_RS0100615	47	432	45.73002754820937	1.69e-134
+LBWT_RS30500	IH31_RS0100585	47	876	40.62140391254315	9.47e-287
+LBWT_RS30510	IH31_RS0100590	46	1184	89.15360501567397	0.0
+
+
+
+>>
+19. BGC0001467.5
+Source: hapalosin A/hapalosin C/hapalosin D/hapalosin E/hapalosin F/hapalosin G
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 3248.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	FIS9431_RS32925	51	841	47.91776489193463	5.33e-275
+LBWT_RS30505	FIS9431_RS32925	50	805	59.06801007556675	8.86e-265
+LBWT_RS30510	FIS9431_RS0128775	54	1602	99.68652037617555	0.0
+
+
+
+>>
+20. BGC0001667.4
+Source: microcystin-LR/microcystin-FR/microcystin-LA/microcystin-LAba/microcystin-LM/microcystin-LV/microcystin-LL
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 2463.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS32870	AQH32485.1	49	843	50.38293216630198	1.14e-269
+LBWT_RS30500	AQH32486.1	46	850	40.27617951668584	9.91e-275
+LBWT_RS30510	AQH32483.1	46	770	57.4294670846395	3.05e-241
+
+
+
+>>
+21. BGC0001328.5
+Source: rakicidin A/rakicidin B
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 2412.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30460	MCBG_00142	46	228	98.80478087649402	1.84e-74
+LBWT_RS30470	MCBG_00138	50	878	49.49920927780707	1.18e-295
+LBWT_RS30475	MCBG_00143	47	428	45.73002754820937	3.39e-133
+LBWT_RS30500	MCBG_00135	48	878	40.88991177598773	1.78e-287
+
+
+
+>>
+22. BGC0000397.5
+Source: nostocyclopeptide A2
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 9864.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	AAO23333.1	55	1544	80.07380073800738	0.0
+LBWT_RS30470	AAO23334.1	51	1406	83.34211913547706	0.0
+LBWT_RS30500	AAO23333.1	50	2307	101.15074798619102	0.0
+LBWT_RS30500	AAO23334.1	50	2133	93.97775220560031	0.0
+LBWT_RS30505	AAO23333.1	53	1496	98.04785894206549	0.0
+LBWT_RS30505	AAO23334.1	50	978	70.15113350125944	1.15e-308
+
+
+
+>>
+23. BGC0002625.2
+Source: desmamide A/desmamide B/desmamide C
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 9323.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	IQ276_029105	53	1451	80.17923036373222	0.0
+LBWT_RS30500	IQ276_029115	55	2681	100.49865746068278	0.0
+LBWT_RS30500	IQ276_029105	49	2235	100.99731492136554	0.0
+LBWT_RS30505	IQ276_029115	52	1489	98.17380352644837	0.0
+LBWT_RS30505	IQ276_029105	52	1467	98.55163727959699	0.0
+
+
+
+>>
+24. BGC0000297.5
+Source: aeruginoside 126B/aeruginoside 126A
+Type: NRPS:Type I+PKS+saccharide:hybrid/tailoring
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 4876.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30500	CAJ21198.2	48	1352	60.260836210203294	0.0
+LBWT_RS30500	CAM59606.1	46	1282	59.22516302263138	0.0
+LBWT_RS30505	CAJ21198.2	49	1361	98.67758186397985	0.0
+LBWT_RS30515	CAJ21198.2	47	881	61.46067415730337	2.65e-290
+
+
+
+>>
+25. BGC0000301.5
+Source: anabaenopeptin 908/anabaenopeptin 915
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 4105.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30500	ABV79985.1	47	1828	83.92788645953203	0.0
+LBWT_RS30500	ABV79986.1	49	967	41.61871883390871	0.0
+LBWT_RS30505	ABV79985.1	46	1310	98.80352644836272	0.0
+
+
+
+>>
+26. BGC0002754.2
+Source: hectoramide B
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 2969.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	BJP36_39130	46	753	48.33948339483395	4.55e-237
+LBWT_RS30505	BJP36_39125	46	730	59.88664987405542	2.32e-235
+LBWT_RS30505	BJP36_39130	46	733	60.45340050377834	1.69e-232
+LBWT_RS30515	BJP36_39130	46	753	52.92134831460674	3.13e-238
+
+
+
+>>
+27. BGC0002296.2
+Source: vatiamide A/vatiamide B/vatiamide C/vatiamide D/vatiamide E/vatiamide F
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 2744.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	QCP68975.1	48	795	49.49920927780707	1.2e-256
+LBWT_RS32870	QCP68971.1	47	1057	65.0984682713348	0.0
+LBWT_RS30510	QCP68967.1	51	892	55.987460815047015	1.56e-289
+
+
+
+>>
+28. BGC0000367.5
+Source: gramicidin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 7328.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30460	BBR47_28880	46	239	96.41434262948208	6.5e-79
+LBWT_RS30500	BBR47_28930	48	2226	100.6904487917146	0.0
+LBWT_RS30500	BBR47_28940	46	2170	100.53701572688914	0.0
+LBWT_RS30505	BBR47_28940	49	1357	97.98488664987406	0.0
+LBWT_RS30505	BBR47_28930	48	1336	97.85894206549118	0.0
+
+
+
+>>
+29. BGC0001019.5
+Source: microsclerodermin M
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 3171.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30460	AHB82050.1	46	236	96.41434262948208	9.61e-78
+LBWT_RS30470	AHB82059.1	50	929	54.876120189773324	1.22e-294
+LBWT_RS30510	AHB82059.1	46	1230	99.24764890282131	0.0
+LBWT_RS30510	AHB82051.1	46	776	56.30094043887147	9.7e-241
+
+
+
+>>
+30. BGC0001231.5
+Source: microsclerodermin
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1938.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30460	AHB82061.1	48	237	96.41434262948208	3.96e-78
+LBWT_RS30470	AHB82072.1	47	909	57.93357933579336	5.41e-287
+LBWT_RS30510	AHB82062.1	48	792	56.48902821316615	1.72e-245
+
+
+
+>>
+31. BGC0001015.5
+Source: microcystin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1859.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30460	CAD29792.1	55	304	99.20318725099602	1.17e-104
+LBWT_RS32870	CAD29798.1	46	797	50.21881838074398	1.89e-252
+LBWT_RS30510	CAD29795.1	47	758	57.178683385579944	9.92e-237
+
+
+
+>>
+32. BGC0001363.5
+Source: ralsolamycin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 3050.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	RSp0642	46	1158	79.0195044807591	0.0
+LBWT_RS30470	RSp0641	46	1155	79.28307854507116	0.0
+LBWT_RS30510	RSp0641	48	737	54.98432601880878	8.64e-226
+
+
+
+>>
+33. BGC0000975.5
+Source: Cryptophycin A
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2274.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30500	ABM21572.1	50	1441	61.10471806674338	0.0
+LBWT_RS30510	ABM21569.1	49	833	56.739811912225704	9.16e-263
+
+
+
+>>
+34. BGC0002001.3
+Source: crochelin A
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2232.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30500	Achr_RS19570	48	874	40.007671653241275	7.1e-283
+LBWT_RS30510	Achr_RS19585	49	1358	99.24764890282131	0.0
+
+
+
+>>
+35. BGC0001971.3
+Source: malyngamide I
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1668.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	AZH23822.1	47	806	49.44649446494465	1.02e-260
+LBWT_RS30510	AZH23823.1	49	862	55.61128526645768	1.05e-289
+
+
+
+>>
+36. BGC0001970.3
+Source: malyngamide C acetate
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1643.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30470	AZH23792.1	46	768	49.341064839219825	2.67e-246
+LBWT_RS30510	AZH23793.1	51	875	55.4858934169279	7.15e-295
+
+
+
+>>
+37. BGC0002297.2
+Source: MC-LR/MC-LHty/MC-HphHty/MC-LHph/MC-HphHph
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1601.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS32870	QCQ67880.1	48	836	51.09409190371991	4.01e-267
+LBWT_RS30510	QCQ67877.1	47	765	56.42633228840125	2.22e-239
+
+
+
+>>
+38. BGC0001017.5
+Source: microcystin LR
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1454.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS32870	AAF00960.1	49	694	43.052516411378555	9.28e-211
+LBWT_RS30510	AAF00957.1	46	760	57.931034482758626	1.26e-237
+
+
+
+>>
+39. BGC0001705.4
+Source: nodularin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1202.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30475	ATP76243.1	46	428	49.494949494949495	1.6e-126
+LBWT_RS30510	ATP76242.1	47	774	56.42633228840125	1.02e-242
+
+
+
+>>
+40. BGC0002117.3
+Source: potashchelin A/potashchelin B/potashchelin C/potashchelin D
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1143.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30480	FRY77_09855	46	285	86.40226628895185	1.77e-94
+LBWT_RS30500	FRY77_09875	46	858	40.69812044495589	1.17e-267
+
+
+
+>>
+41. BGC0002107.3
+Source: fabrubactin A/fabrubactin B
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1103.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30510	Atu3681	46	851	66.52037617554859	1.33e-282
+LBWT_RS30555	Atu3689	46	252	99.70501474926253	1.65e-81
+
+
+
+>>
+42. BGC0000380.5
+Source: Leupyrrin A1/Leupyrrin A2/Leupyrrin B1/Leupyrrin B2/Leupyrrin C/Leupyrrin D
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 972.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+LBWT_RS30460	ADZ24985.1	46	209	96.01593625498009	1.96e-67
+LBWT_RS30510	ADZ24995.1	48	763	55.54858934169279	9.05e-237
+

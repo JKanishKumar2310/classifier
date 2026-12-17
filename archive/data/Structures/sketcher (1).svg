@@ -1,0 +1,36 @@
+<?xml version="1.0" standalone="yes"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="180" height="180" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" zoomAndPan="magnify" preserveAspectRatio="xMidYMid" contentScriptType="application/ecmascript" id="c9d88808-f840-11f1-a9c0-37426e3fa879">
+<g>
+	<title>C7H6O4</title>
+	<desc content="structured text">C7H6O4</desc>
+	<!-- C7H6O4 -->
+	<rect x="0.5" y="0.5" width="179" height="179" stroke="#000000" stroke-width="1" fill="none"/>
+	<text x="67.8771" y="140.047" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">O</text>
+	<text x="118.54" y="71.7977" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">O</text>
+	<text x="84.7659" y="52.2979" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">O</text>
+	<text x="50.9902" y="71.7977" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">O</text>
+	<text x="95.2359" y="136.342" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">H</text>
+	<text x="129.01" y="77.8425" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">H</text>
+	<text x="95.236" y="46.2529" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">H</text>
+	<text x="50.9904" y="59.7078" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">H</text>
+	<line x1="73.3925" y1="135.791" x2="85.6658" y2="128.706" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="73.3925" y1="131.635" x2="83.8659" y2="125.588" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="84.7659" y1="127.147" x2="84.7659" y2="107.647" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="84.7659" y1="107.647" x2="101.653" y2="97.8974" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="101.653" y1="97.8974" x2="101.653" y2="78.3976" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="98.0527" y1="94.9725" x2="98.0527" y2="81.3226" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="101.653" y1="78.3976" x2="113.024" y2="71.8321" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="101.653" y1="78.3976" x2="84.7659" y2="68.6477" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="84.7659" y1="68.6477" x2="84.7659" y2="54.6479" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="84.7659" y1="68.6477" x2="67.8771" y2="78.3976" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="84.0324" y1="73.228" x2="72.2103" y2="80.0529" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="67.8771" y1="78.3976" x2="56.5056" y2="71.8321" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="67.8771" y1="78.3976" x2="67.8771" y2="97.8974" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="84.7659" y1="107.647" x2="67.8771" y2="97.8974" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="84.0324" y1="103.067" x2="72.2103" y2="96.2422" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="84.7659" y1="127.147" x2="90.3653" y2="130.38" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="124.055" y1="71.8319" x2="124.139" y2="71.8805" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+	<line x1="90.2812" y1="45.9636" x2="90.3654" y2="45.915" stroke="#000000" stroke-width="1.2" stroke-linecap="round" />
+</g>
+</svg>

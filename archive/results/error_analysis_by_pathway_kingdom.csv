@@ -1,0 +1,37 @@
+stratify_by,group,n_pos,model,recall_at_0.5,false_negatives
+Biosynthetic Type,Hybrid NRPS/NIS,4,LogisticRegression,1.0,0
+Biosynthetic Type,Hybrid NRPS/NIS,4,RandomForest,1.0,0
+Biosynthetic Type,Hybrid NRPS/NIS,4,XGBoost,1.0,0
+Biosynthetic Type,Hybrid NRPS/PKS,78,LogisticRegression,0.9359,5
+Biosynthetic Type,Hybrid NRPS/PKS,78,RandomForest,0.9487,4
+Biosynthetic Type,Hybrid NRPS/PKS,78,XGBoost,0.9487,4
+Biosynthetic Type,NIS,115,LogisticRegression,0.9913,1
+Biosynthetic Type,NIS,115,RandomForest,0.9913,1
+Biosynthetic Type,NIS,115,XGBoost,1.0,0
+Biosynthetic Type,NRPS,120,LogisticRegression,0.9167,10
+Biosynthetic Type,NRPS,120,RandomForest,0.9583,5
+Biosynthetic Type,NRPS,120,XGBoost,0.9333,8
+Biosynthetic Type,Other,3,LogisticRegression,1.0,0
+Biosynthetic Type,Other,3,RandomForest,0.6667,1
+Biosynthetic Type,Other,3,XGBoost,1.0,0
+Biosynthetic Type,PKS,7,LogisticRegression,0.7143,2
+Biosynthetic Type,PKS,7,RandomForest,0.5714,3
+Biosynthetic Type,PKS,7,XGBoost,0.7143,2
+Biosynthetic Type,Putative NIS,13,LogisticRegression,0.9231,1
+Biosynthetic Type,Putative NIS,13,RandomForest,0.9231,1
+Biosynthetic Type,Putative NIS,13,XGBoost,0.9231,1
+Biosynthetic Type,Putative NRPS,29,LogisticRegression,0.8276,5
+Biosynthetic Type,Putative NRPS,29,RandomForest,1.0,0
+Biosynthetic Type,Putative NRPS,29,XGBoost,0.931,2
+Bacteria,0.0,31,LogisticRegression,0.871,4
+Bacteria,0.0,31,RandomForest,1.0,0
+Bacteria,0.0,31,XGBoost,0.9355,2
+Bacteria,1.0,339,LogisticRegression,0.941,20
+Bacteria,1.0,339,RandomForest,0.9558,15
+Bacteria,1.0,339,XGBoost,0.9558,15
+Fungi,0.0,340,LogisticRegression,0.9412,20
+Fungi,0.0,340,RandomForest,0.9559,15
+Fungi,0.0,340,XGBoost,0.9559,15
+Fungi,1.0,30,LogisticRegression,0.8667,4
+Fungi,1.0,30,RandomForest,1.0,0
+Fungi,1.0,30,XGBoost,0.9333,2

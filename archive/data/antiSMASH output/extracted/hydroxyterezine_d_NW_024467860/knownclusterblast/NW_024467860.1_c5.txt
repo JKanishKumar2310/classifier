@@ -1,0 +1,32 @@
+ClusterBlast scores for NW_024467860.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ASPSYDRAFT_55395	2283164	2285273	-	putative RNA binding protein MSSP-2	
+ASPSYDRAFT_655073	2285614	2286112	-	uncharacterized protein	
+ASPSYDRAFT_655055	2286527	2287882	-	uncharacterized protein	
+ASPSYDRAFT_143784	2288561	2296487	-	putative cell morphogenesis protein (PAG1)	
+ASPSYDRAFT_41223	2299050	2299579	-	uncharacterized protein	
+ASPSYDRAFT_41224	2300189	2300468	+	uncharacterized protein	
+ASPSYDRAFT_86233	2301138	2303049	-	Dyp-type peroxidase	
+ASPSYDRAFT_41227	2305190	2307224	+	putative galactose oxidase	
+ASPSYDRAFT_145531	2307854	2310095	-	iron-containing redox enzyme family protein	
+ASPSYDRAFT_28188	2312465	2315378	-	uncharacterized protein	
+ASPSYDRAFT_41229	2315824	2316764	+	putative oxidoreductase, 2OG-Fe(II) oxygenase family	
+ASPSYDRAFT_41231	2317857	2318378	-	uncharacterized protein	
+ASPSYDRAFT_41236	2319219	2321041	-	cytochrome P450	
+ASPSYDRAFT_41237	2322176	2323547	+	uncharacterized protein	
+ASPSYDRAFT_41238	2324269	2325043	+	isocitrate lyase/PEP mutase family protein	
+ASPSYDRAFT_86242	2327841	2329998	+	NADPH--hemoprotein reductase cprA	
+ASPSYDRAFT_28195	2330685	2334381	+	DDB1/RSE1 family protein	
+ASPSYDRAFT_656169	2335334	2335922	+	uncharacterized protein	
+ASPSYDRAFT_143203	2336314	2338834	+	uncharacterized protein	
+ASPSYDRAFT_656004	2339187	2339784	-	uncharacterized protein	
+ASPSYDRAFT_41249	2340308	2340934	+	CENP-S family protein	
+ASPSYDRAFT_86247	2341654	2342848	+	uncharacterized protein	
+ASPSYDRAFT_41257	2343516	2344380	+	uncharacterized protein	
+
+
+Significant hits: 
+
+
+Details:

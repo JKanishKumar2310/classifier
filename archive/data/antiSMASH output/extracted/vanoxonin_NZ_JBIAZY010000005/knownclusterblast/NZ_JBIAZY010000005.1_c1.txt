@@ -1,0 +1,386 @@
+ClusterBlast scores for NZ_JBIAZY010000005.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ACFY3T_RS09760	2331	3408	-	ribonucleotide-diphosphate reductase subunit beta	
+ACFY3T_RS09765	3552	5925	-	ribonucleoside-diphosphate reductase subunit alpha	
+ACFY3T_RS09770	6374	8726	+	glycoside hydrolase family 3 protein	
+ACFY3T_RS09775	8802	9741	-	ABC transporter substrate-binding protein	
+ACFY3T_RS09780	9871	10504	+	alpha-ketoglutarate-dependent dioxygenase AlkB family protein	
+ACFY3T_RS09795	11302	12448	+	L,D-transpeptidase	
+ACFY3T_RS09805	12760	13414	-	oligoribonuclease	
+ACFY3T_RS09810	13462	15100	-	AMP-binding protein	
+ACFY3T_RS09815	15181	15379	-	hypothetical protein	
+ACFY3T_RS09820	15556	16297	-	hypothetical protein	
+ACFY3T_RS09825	16710	16956	+	biotin/lipoyl attachment domain-containing protein	
+ACFY3T_RS09830	17064	17862	+	bifunctional hydroxymethylpyrimidine kinase/phosphomethylpyrimidine kinase	
+ACFY3T_RS09835	18007	18718	+	thiaminase II	
+ACFY3T_RS09840	18780	19032	+	hypothetical protein	
+ACFY3T_RS09845	19061	19496	-	hypothetical protein	
+ACFY3T_RS09850	19508	20432	-	coiled-coil domain-containing protein	
+ACFY3T_RS09855	20697	22041	+	GNAT family N-acetyltransferase	
+ACFY3T_RS09860	22137	29268	+	non-ribosomal peptide synthetase	
+ACFY3T_RS09865	29264	29453	+	MbtH family protein	
+ACFY3T_RS09870	29470	30832	+	MDR family MFS transporter	
+ACFY3T_RS09875	30985	31759	+	siderophore-interacting protein	
+ACFY3T_RS09880	31850	33167	+	lysine N(6)-hydroxylase/L-ornithine N(5)-oxygenase family protein	
+ACFY3T_RS09885	33719	34814	+	LLM class flavin-dependent oxidoreductase	
+ACFY3T_RS09890	34958	35354	+	DUF3817 domain-containing protein	
+ACFY3T_RS09895	35350	36286	+	heme o synthase	
+ACFY3T_RS09900	36361	36709	-	type II toxin-antitoxin system PemK/MazF family toxin	
+ACFY3T_RS09905	36695	36926	-	ribbon-helix-helix domain-containing protein	
+ACFY3T_RS09910	36967	37588	-	maleylpyruvate isomerase N-terminal domain-containing protein	
+ACFY3T_RS09915	37584	38319	-	PIG-L deacetylase family protein	
+ACFY3T_RS09920	38636	39185	+	snapalysin family zinc-dependent metalloprotease	
+ACFY3T_RS09925	39434	40100	+	nucleotide exchange factor GrpE	
+ACFY3T_RS09930	40092	41739	+	Hsp70 family protein	
+ACFY3T_RS09935	41888	44216	+	SaeA-related protein	
+ACFY3T_RS09940	44342	45527	+	TRAFAC clade GTPase domain-containing protein	
+ACFY3T_RS09945	45523	47920	+	GTPase-associated protein 1-related protein	
+ACFY3T_RS09950	47920	49483	+	TRAFAC clade GTPase domain-containing protein	
+ACFY3T_RS09955	49574	49715	+	hypothetical protein	
+ACFY3T_RS09960	49952	50525	+	Rv1733c family protein	
+ACFY3T_RS09965	50538	51198	-	RES family NAD+ phosphorylase	
+ACFY3T_RS09970	51200	51830	-	hypothetical protein	
+
+
+Significant hits: 
+1. BGC0000445.5	thiocoraline
+2. BGC0001214.5	marformycin A/marformycin B/marformycin C/marformycin D/marformycin E/marformycin F
+3. BGC0001567.4	cysteoamide
+4. BGC0002676.2	skyllamycin D/skyllamycin E
+5. BGC0000296.5	actinomycin D
+6. BGC0001230.5	salinamide A/salinamide B/salinamide C/salinamide D/salinamide E/salinamide F/desmethylsalinamide C/desmethylsalinamide E
+7. BGC0000315.5	CDA1b/CDA2a/CDA2b/CDA3a/CDA3b/CDA4a/CDA4b
+8. BGC0001370.4	lipopeptide 8D1-1/lipopeptide 8D1-2
+9. BGC0002581.2	bosamycin A/bosamycin B/bosamycin C/bosamycin D/bosamycin E/bosamycin F
+10. BGC0002079.2	omnipeptin
+11. BGC0000374.5	hormaomycin/hormaomycin A1/hormaomycin A2/hormaomycin A3/hormaomycin A4/hormaomycin A5/hormaomycin A6
+12. BGC0001968.3	cadaside A/cadaside B
+13. BGC0000336.5	daptomycin
+14. BGC0000439.5	taromycin A
+15. BGC0001448.5	malacidin A/malacidin B
+16. BGC0002125.3	FR900359
+17. BGC0002544.3	amychelin A/amychelin B
+18. BGC0000300.5	amychelin
+19. BGC0001211.5	albachelin
+20. BGC0000423.5	scabichelin
+21. BGC0002410.3	frankobactin A1/frankobactin A2/frankobactin A3/frankobactin B1/frankobactin B2/frankobactin B3/frankobactin C1
+
+
+Details:
+
+>>
+1. BGC0000445.5
+Source: thiocoraline
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 902.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	CAJ34375.1	46	820	45.033670033670035	3.47e-249
+ACFY3T_RS09865	CAJ34376.1	53	82	93.54838709677419	1.99e-22
+
+
+
+>>
+2. BGC0001214.5
+Source: marformycin A/marformycin B/marformycin C/marformycin D/marformycin E/marformycin F
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2032.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	AJV88375.1	46	1597	90.44612794612794	0.0
+ACFY3T_RS09880	AJV88381.1	56	435	98.40182648401826	9.6e-151
+
+
+
+>>
+3. BGC0001567.4
+Source: cysteoamide
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 3315.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	SLINC_0743	48	1640	90.993265993266	0.0
+ACFY3T_RS09860	SLINC_0744	47	1581	90.40404040404042	0.0
+ACFY3T_RS09865	SLINC_0741	61	94	95.16129032258065	1.79e-27
+
+
+
+>>
+4. BGC0002676.2
+Source: skyllamycin D/skyllamycin E
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2014.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	KZO11_19525	51	1916	90.86700336700336	0.0
+ACFY3T_RS09865	KZO11_19595	63	98	95.16129032258065	5.79e-29
+
+
+
+>>
+5. BGC0000296.5
+Source: actinomycin D
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1925.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	ADG27358.1	50	1828	89.81481481481481	0.0
+ACFY3T_RS09865	ADG27355.1	65	97	96.7741935483871	1.96e-28
+
+
+
+>>
+6. BGC0001230.5
+Source: salinamide A/salinamide B/salinamide C/salinamide D/salinamide E/salinamide F/desmethylsalinamide C/desmethylsalinamide E
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1903.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	DAB41484.1	46	946	53.956228956228955	9.68e-299
+ACFY3T_RS09860	DAB41478.1	47	859	45.41245791245791	1.26e-276
+ACFY3T_RS09865	DAB41475.1	64	98	98.38709677419355	8.01e-29
+
+
+
+>>
+7. BGC0000315.5
+Source: CDA1b/CDA2a/CDA2b/CDA3a/CDA3b/CDA4a/CDA4b
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1809.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	CAB38518.1	48	1713	93.68686868686868	0.0
+ACFY3T_RS09865	CAB38589.1	62	96	96.7741935483871	4.51e-28
+
+
+
+>>
+8. BGC0001370.4
+Source: lipopeptide 8D1-1/lipopeptide 8D1-2
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1789.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	ALV82356.1	48	1694	92.08754208754209	0.0
+ACFY3T_RS09865	ALV82382.1	60	95	96.7741935483871	9.11e-28
+
+
+
+>>
+9. BGC0002581.2
+Source: bosamycin A/bosamycin B/bosamycin C/bosamycin D/bosamycin E/bosamycin F
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1788.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	QKF54435.2	47	1696	89.14141414141415	0.0
+ACFY3T_RS09865	QKF54439.1	60	92	96.7741935483871	1.44e-26
+
+
+
+>>
+10. BGC0002079.2
+Source: omnipeptin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1754.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	QEO75073.1	47	1665	89.60437710437711	0.0
+ACFY3T_RS09865	QEO75078.1	62	89	96.7741935483871	2.51e-25
+
+
+
+>>
+11. BGC0000374.5
+Source: hormaomycin/hormaomycin A1/hormaomycin A2/hormaomycin A3/hormaomycin A4/hormaomycin A5/hormaomycin A6
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1716.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	AEH41793.1	47	1625	91.66666666666666	0.0
+ACFY3T_RS09865	AEH41800.1	58	91	96.7741935483871	4.46e-26
+
+
+
+>>
+12. BGC0001968.3
+Source: cadaside A/cadaside B
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1669.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	QBC75021.1	46	1578	91.7087542087542	0.0
+ACFY3T_RS09865	QBC75024.1	60	91	96.7741935483871	4.58e-26
+
+
+
+>>
+13. BGC0000336.5
+Source: daptomycin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1657.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	AAX31557.1	46	1568	91.28787878787878	0.0
+ACFY3T_RS09865	AAX31560.1	57	89	96.7741935483871	3.98e-25
+
+
+
+>>
+14. BGC0000439.5
+Source: taromycin A
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1596.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	AHH53506.1	46	1510	91.16161616161617	0.0
+ACFY3T_RS09865	AHH53509.1	57	86	96.7741935483871	2.94e-24
+
+
+
+>>
+15. BGC0001448.5
+Source: malacidin A/malacidin B
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1286.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	ARU08073.1	47	1195	64.60437710437711	0.0
+ACFY3T_RS09865	ARU08091.1	59	91	95.16129032258065	6.34e-26
+
+
+
+>>
+16. BGC0002125.3
+Source: FR900359
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 932.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09860	QPI18727.1	48	844	45.20202020202021	3.85e-258
+ACFY3T_RS09865	QPI18724.1	57	88	96.7741935483871	5.21e-25
+
+
+
+>>
+17. BGC0002544.3
+Source: amychelin A/amychelin B
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 602.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09865	QIE08753.1	63	98	96.7741935483871	7.19e-29
+ACFY3T_RS09880	QIE08741.1	62	504	96.11872146118722	9.16e-178
+
+
+
+>>
+18. BGC0000300.5
+Source: amychelin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 592.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09865	SSMG_02539	57	88	96.7741935483871	5.35e-25
+ACFY3T_RS09880	SSMG_02546	64	504	94.74885844748859	4.1e-178
+
+
+
+>>
+19. BGC0001211.5
+Source: albachelin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 589.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09865	AMYAL_RS0130215	57	94	98.38709677419355	3.52e-27
+ACFY3T_RS09880	AMYAL_RS0130205	61	495	98.85844748858447	3.74e-174
+
+
+
+>>
+20. BGC0000423.5
+Source: scabichelin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 572.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09865	SCAB_85461	63	102	96.7741935483871	1.09e-30
+ACFY3T_RS09880	SCAB_85521	60	470	97.71689497716895	5.53e-164
+
+
+
+>>
+21. BGC0002410.3
+Source: frankobactin A1/frankobactin A2/frankobactin A3/frankobactin B1/frankobactin B2/frankobactin B3/frankobactin C1
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 558.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ACFY3T_RS09865	IHE48_18580	53	87	95.16129032258065	3.1e-24
+ACFY3T_RS09880	IHE48_18615	58	471	97.26027397260275	3.29e-164
+

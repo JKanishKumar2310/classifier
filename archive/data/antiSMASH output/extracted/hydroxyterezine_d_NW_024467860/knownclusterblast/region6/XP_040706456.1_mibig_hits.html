@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>EFY99278.1</td>
+              <td>Siderophore_biosynthesis_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002710.2">BGC0002710.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>48.0</td>
+              <td>96.6</td>
+              <td>405.0</td>
+              <td>3.2e-138</td>
+          </tr>
+    
+          <tr>
+              <td>CAR52000.1</td>
+              <td>putative_ornibactin_biosynthesis_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002569.3">BGC0002569.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>38.0</td>
+              <td>58.7</td>
+              <td>185.0</td>
+              <td>2.27e-54</td>
+          </tr>
+    
+          <tr>
+              <td>AUD11988.1</td>
+              <td>OrbL</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001721.3">BGC0001721.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>37.0</td>
+              <td>57.5</td>
+              <td>184.0</td>
+              <td>4.24e-54</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ96466.1</td>
+              <td>siderophore_biosynthesis_related_protein/Acetyltransferase_or_N-acetylase_of_ribosomal_proteins_(CO</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000330.5">BGC0000330.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>44.0</td>
+              <td>43.8</td>
+              <td>181.0</td>
+              <td>9.21e-53</td>
+          </tr>
+    
+          <tr>
+              <td>ABC94349.1</td>
+              <td>N6-hydroxylysine_O-acetyltransferase_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000457.5">BGC0000457.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>38.0</td>
+              <td>50.6</td>
+              <td>167.0</td>
+              <td>8.83e-48</td>
+          </tr>
+    
+          <tr>
+              <td>KIU65665.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001713.5">BGC0001713.5</a></td>
+              <td>other:other</td>
+              <td>39.0</td>
+              <td>43.6</td>
+              <td>160.0</td>
+              <td>5.21e-45</td>
+          </tr>
+    
+          <tr>
+              <td>CAL17538.1</td>
+              <td>siderophore_biosynthesis_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002465.2">BGC0002465.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>40.0</td>
+              <td>43.8</td>
+              <td>152.0</td>
+              <td>3.94e-42</td>
+          </tr>
+    
+          <tr>
+              <td>ABM34274.1</td>
+              <td>conserved_hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002419.3">BGC0002419.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>40.0</td>
+              <td>42.9</td>
+              <td>153.0</td>
+              <td>4.83e-42</td>
+          </tr>
+    
+          <tr>
+              <td>ACA84881.1</td>
+              <td>IucA/IucC_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002469.2">BGC0002469.2</a></td>
+              <td>other:other</td>
+              <td>37.0</td>
+              <td>47.0</td>
+              <td>139.0</td>
+              <td>4.22e-35</td>
+          </tr>
+    
+          <tr>
+              <td>CAR51996.1</td>
+              <td>ornibactin_biosynthesis_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002569.3">BGC0002569.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>32.0</td>
+              <td>43.8</td>
+              <td>111.0</td>
+              <td>6.68e-27</td>
+          </tr>
+    
+          <tr>
+              <td>AUD11992.1</td>
+              <td>OrbK</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001721.3">BGC0001721.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>30.0</td>
+              <td>44.9</td>
+              <td>100.0</td>
+              <td>4.46e-23</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

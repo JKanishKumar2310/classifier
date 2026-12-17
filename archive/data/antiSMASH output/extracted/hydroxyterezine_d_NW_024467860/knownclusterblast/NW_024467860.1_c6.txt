@@ -1,0 +1,55 @@
+ClusterBlast scores for NW_024467860.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ASPSYDRAFT_144895	2492443	2492629	+	uncharacterized protein	
+ASPSYDRAFT_86308	2492931	2495098	+	uncharacterized protein	
+ASPSYDRAFT_86309	2495422	2496907	+	carotenoid oxygenase family protein	
+ASPSYDRAFT_55449	2497464	2499249	+	FAD-binding oxidoreductase	
+ASPSYDRAFT_76422	2499385	2501219	-	putative MFS transporter	
+ASPSYDRAFT_55453	2501598	2502975	+	RraA family protein	
+ASPSYDRAFT_76423	2503233	2505253	-	HpcH/HpaI aldolase family protein	
+ASPSYDRAFT_196446	2505338	2507658	+	uncharacterized protein	
+ASPSYDRAFT_143631	2507728	2508655	-	uncharacterized protein	
+ASPSYDRAFT_171705	2509501	2509780	-	uncharacterized protein	
+ASPSYDRAFT_1168159	2510587	2511405	+	uncharacterized protein	
+ASPSYDRAFT_121138	2513606	2514017	+	uncharacterized protein	
+ASPSYDRAFT_657124	2514317	2517320	-	Zn(II)2Cys6 transcription factor	
+ASPSYDRAFT_41315	2517727	2519002	+	uncharacterized protein	
+ASPSYDRAFT_41316	2519946	2521220	+	uncharacterized protein	
+ASPSYDRAFT_145445	2521462	2535786	-	nonribosomal siderophore peptide synthase SidC	
+ASPSYDRAFT_28276	2537473	2539596	+	putative long-chain-fatty-acid-CoA ligase	
+ASPSYDRAFT_171722	2540250	2541638	-	GNAT family N-acetyltransferase	
+ASPSYDRAFT_143090	2543921	2545215	+	uncharacterized protein	
+ASPSYDRAFT_657383	2545324	2545976	-	uncharacterized protein	
+ASPSYDRAFT_55464	2546876	2547415	+	uncharacterized protein	
+ASPSYDRAFT_86326	2548076	2548439	+	uncharacterized protein	
+ASPSYDRAFT_41321	2548753	2549116	-	uncharacterized protein	
+ASPSYDRAFT_28282	2550618	2551725	+	uncharacterized protein	
+ASPSYDRAFT_86329	2552802	2554021	+	uncharacterized protein	
+ASPSYDRAFT_1168167	2554306	2556729	-	fungal specific transcription factor domain-containing protein	
+ASPSYDRAFT_28285	2557148	2558061	+	SDR family oxidoreductase	
+ASPSYDRAFT_86332	2558608	2559556	+	dihydrodipicolinate synthase family protein	
+ASPSYDRAFT_657486	2559799	2561475	-	uncharacterized protein	
+ASPSYDRAFT_41324	2561944	2563216	+	glucarate dehydratase family protein	
+ASPSYDRAFT_41325	2563641	2564446	+	uncharacterized protein	
+
+
+Significant hits: 
+1. BGC0002710.2	metachelin C/metachelin A/metachelin A-CE/metachelin B/dimerumic acid 11-mannoside/dimerumic acid
+
+
+Details:
+
+>>
+1. BGC0002710.2
+Source: metachelin C/metachelin A/metachelin A-CE/metachelin B/dimerumic acid 11-mannoside/dimerumic acid
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1069.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_28276	MAA_05335	57	664	94.37299035369774	1.12e-235
+ASPSYDRAFT_171722	MAA_05336	48	405	96.62921348314607	3.2e-138
+

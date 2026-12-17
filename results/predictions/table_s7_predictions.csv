@@ -1,0 +1,49 @@
+Compound ID,COCONUT ID,Name,Ligand,Producer type,cas_positive,Max tanimoto similarity with known siderophores,inchikey14,in_training_set,standardized_smiles,prob_siderophore,max_tanimoto,prediction,detected_motifs,caveat
+1,CNP0310121,"3',4'-Dihydroxyacetophenone",Catecholate,Plant,True,0.705882352941176,UCQUAMAQHHEXGD,False,CC(=O)c1ccc(O)c(O)c1,0.1221,0.625,NON_SIDEROPHORE,catecholate,
+2,CNP0279680,"Methyl 3,4-dihydroxybenzoate",Catecholate,Plant,True,0.648648648648648,CUFLZUDASVUNOE,False,COC(=O)c1ccc(O)c(O)c1,0.0354,0.5556,NON_SIDEROPHORE,catecholate,
+3,CNP0165116,"2,3,4-Trihydroxybenzoic acid",Catecholate (Trihydroxy),Plant,True,0.621621621621621,BRRSNXCXLSVPFC,False,O=C(O)c1ccc(O)c(O)c1O,0.9011,0.6957,SIDEROPHORE_LIKE,catecholate,
+4,CNP0317918,"Ethyl 3,4-dihydroxybenzoate",Catecholate,Plant,True,0.6,KBPUBCVJHFXPOC,False,CCOC(=O)c1ccc(O)c(O)c1,0.0245,0.5,NON_SIDEROPHORE,catecholate,
+5,CNP0133244,Gallic Acid,Catecholate (Trihydroxy),Microbe/Plant,True,0.538461538461538,LNTHITQWFMADLM,False,O=C(O)c1cc(O)c(O)c(O)c1,0.9355,0.5714,SIDEROPHORE_LIKE,catecholate,
+6,CNP0143209,3-Methylcatechol,Catecholate,Plant/Insect,True,0.514285714285714,PGSWEKYNAOWQDF,False,Cc1cccc(O)c1O,0.7917,0.4231,SIDEROPHORE_LIKE,catecholate,
+7,CNP0203672,Protocatechualdehyde,Catecholate,Plant,True,0.513513513513513,IBGBGRVKPALMCQ,False,O=Cc1ccc(O)c(O)c1,0.2297,0.4074,NON_SIDEROPHORE,catecholate,
+8,CNP0119166,Maclurin,Catecholate (Trihydroxy),Plant,True,0.454545454545454,XNWPXDGRBWJIES,False,O=C(c1ccc(O)c(O)c1)c1c(O)cc(O)cc1O,0.536,0.5556,UNCERTAIN,catecholate,
+9,CNP0130004,Robustine,8-hydroxyquinoline,Plant,True,0.451612903225806,VGVNNMLKTSWBAR,False,COc1c2ccoc2nc2c(O)cccc12,0.8595,0.4167,SIDEROPHORE_LIKE,,No canonical chelating motif detected
+10,CNP0314213,Xanthurenic acid,8-hydroxyquinoline,Microbe/Plant/Insect/Human,True,0.440677966101694,FBZONXHGGPHHIY,False,O=C(O)c1cc(=O)c2cccc(O)c2[nH]1,0.8627,0.3514,SIDEROPHORE_LIKE,,No canonical chelating motif detected
+11,CNP0114723,Norbergenin,Catecholate (Trihydroxy),Plant,True,0.4,GDYGAIKPBLFCKR,False,O=C1OC2C(OC(CO)C(O)C2O)c2c1cc(O)c(O)c2O,0.0057,0.3833,NON_SIDEROPHORE,catecholate,
+12,CNP0110273,Methyl gallate,Catecholate (Trihydroxy),Plant,True,0.4,FBSFWRHWHYMIOG,False,COC(=O)c1cc(O)c(O)c(O)c1,0.0371,0.3333,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+13,CNP0341679,Carminic acid,Catecholate,Insect,False,0.394957983193277,BTLHECDVDYCCFC,False,Cc1c(C(=O)O)c(O)cc2c(O)c3c(c(O)c12)C(=O)C(C1OC(CO)C(O)C(O)C1O)C(=O)C3=O,0.0036,0.32,OUT_OF_DOMAIN / ABSTAIN,,No canonical chelating motif detected
+14,CNP0276010,Ethyl gallate,Catecholate (Trihydroxy),Plant,True,0.375,VFPFQHQNJCMNBZ,False,CCOC(=O)c1cc(O)c(O)c(O)c1,0.0268,0.3226,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+15,CNP0189336,Cornuside,Catecholate (Trihydroxy),Plant,True,0.372093023255813,SMTKSCGLXONVGL,False,C=CC1C(OC2OC(CO)C(O)C(O)C2O)OC=C(C(=O)OC)C1CCOC(=O)c1cc(O)c(O)c(O)c1,0.0013,0.5914,NON_SIDEROPHORE,catecholate,
+16,CNP0265313,Jineol,8-hydroxyquinoline,Insect,True,0.368421052631578,IGDFDIZIHMFYGR,False,Oc1cnc2c(O)cccc2c1,0.8966,0.3182,OUT_OF_DOMAIN / ABSTAIN,,No canonical chelating motif detected
+17,CNP0265257,Propyl gallate,Catecholate (Trihydroxy),Plant,True,0.352941176470588,ZTHYODDOHIVTJV,False,CCCOC(=O)c1cc(O)c(O)c(O)c1,0.0209,0.3125,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+18,CNP0132848,Okanin,Catecholate (Trihydroxy),Plant,True,0.34375,GSBNFGRTUCCBTK,False,O=C(C=Cc1ccc(O)c(O)c1)c1ccc(O)c(O)c1O,0.2775,0.4909,NON_SIDEROPHORE,catecholate,
+19,CNP0266576,"Methyl 3-bromo-4,5-dihydroxybenzoate",Catecholate,Algae ,True,0.340425531914893,TZTKLMUXAITOOF,False,COC(=O)c1cc(O)c(O)c(Br)c1,0.0379,0.2927,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+20,CNP0309152,Alizarin,Catecholate,Plant,False,0.326315789473684,GADFHZPEJJBGDD,False,O=C1C=Cc2c(c(O)c3ccccc3c2O)C1=O,0.0679,0.2222,OUT_OF_DOMAIN / ABSTAIN,,No canonical chelating motif detected
+21,CNP0306277,"3,4,5-Trihydroxybenzaldehyde",Catecholate (Trihydroxy),Microbe/Plant,True,0.318181818181818,RGZHEOWNTDJLAQ,False,O=Cc1cc(O)c(O)c(O)c1,0.2824,0.2927,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+22,CNP0120761,2'-O-galloylhyperin,Catecholate (Trihydroxy),Plant,True,0.314917127071823,PXGWEUQZDRUMRE,False,O=C(OC1C(Oc2c(-c3ccc(O)c(O)c3)oc3cc(O)cc(O)c3c2=O)OC(CO)C(O)C1O)c1cc(O)c(O)c(O)c1,0.0025,0.6026,NON_SIDEROPHORE,catecholate,
+23,CNP0107664,"1,3,6-tri-O-galloyl-beta-D-glucose",Catecholate (Trihydroxy),Plant,True,0.313186813186813,RNKMOGIPOMVCHO,False,O=C(OCC1OC(OC(=O)c2cc(O)c(O)c(O)c2)C(O)C(OC(=O)c2cc(O)c(O)c(O)c2)C1O)c1cc(O)c(O)c(O)c1,0.0129,0.4627,NON_SIDEROPHORE,catecholate,
+24,CNP0232078,Salvianolic acid A,Catecholate,Plant,False,0.307142857142857,YMGFTDKNIWPMGF,False,O=C(C=Cc1ccc(O)c(O)c1C=Cc1ccc(O)c(O)c1)OC(Cc1ccc(O)c(O)c1)C(=O)O,0.0345,0.5902,NON_SIDEROPHORE,catecholate,
+25,CNP0263670,Octyl gallate,Catecholate (Trihydroxy),Plant,True,0.299065420560747,NRPKURNSADTHLJ,False,CCCCCCCCOC(=O)c1cc(O)c(O)c(O)c1,0.0209,0.2941,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+26,CNP0334271,galloylpaeoniflorin,Catecholate (Trihydroxy),Plant,True,0.292553191489361,KLFIUQCKSSAFFU,False,CC12CC3(O)OC(O1)C1(COC(=O)c4ccccc4)C3CC21OC1OC(COC(=O)c2cc(O)c(O)c(O)c2)C(O)C(O)C1O,0.0013,0.3913,NON_SIDEROPHORE,catecholate,
+27,CNP0154709,Corilagin,Catecholate (Trihydroxy),Plant,True,0.290456431535269,TUSDEZXZIZRFGC,False,O=C(OC1OC2COC(=O)c3cc(O)c(O)c(O)c3-c3c(cc(O)c(O)c3O)C(=O)OC(C2O)C1O)c1cc(O)c(O)c(O)c1,0.0076,0.2558,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+28,CNP0140201,Chebulic acid,Catecholate,Plant,True,0.285714285714285,COZMWVAACFYLBI,False,O=C(O)CC(C(=O)O)C1c2c(cc(O)c(O)c2O)C(=O)OC1C(=O)O,0.0726,0.2429,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+29,CNP0041269,Chlorquinaldol,8-hydroxyquinoline,Synthetic ,True,0.28125,GPTXWRGISTZRIO,False,Cc1ccc2c(Cl)cc(Cl)c(O)c2n1,0.1032,0.22,OUT_OF_DOMAIN / ABSTAIN,,No canonical chelating motif detected
+30,CNP0209290,"1,2,3,6-tetrakis-O-galloyl-beta-D-glucose",Catecholate (Trihydroxy),Plant,True,0.280898876404494,RATQVALKDAUZBW,False,O=C(OCC1OC(OC(=O)c2cc(O)c(O)c(O)c2)C(OC(=O)c2cc(O)c(O)c(O)c2)C(OC(=O)c2cc(O)c(O)c(O)c2)C1O)c1cc(O)c(O)c(O)c1,0.0129,0.4848,NON_SIDEROPHORE,catecholate,
+31,CNP0232100,Purpurin,Catecholate (Trihydroxy),Plant,False,0.28,CHERCCPWQNZOOH,False,O=C1CC(=O)c2c(c(O)c3ccccc3c2O)C1=O,0.0767,0.2286,OUT_OF_DOMAIN / ABSTAIN,,No canonical chelating motif detected
+32,CNP0176927,Hamamelofuranose 2'5'-digallate,Catecholate (Trihydroxy),Plant,True,0.276073619631901,STINYPFJROKCKD,False,O=CC(O)(COC(=O)c1cc(O)c(O)c(O)c1)C(O)C(O)COC(=O)c1cc(O)c(O)c(O)c1,0.0941,0.2933,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+33,CNP0187750,3-Hydroxymorindone,Catecholate,Plant,False,0.26865671641791,RWZHXPNIGVPRRL,False,Cc1c(O)cc2c(O)c3c(c(O)c2c1O)C=CC(=O)C3=O,0.0209,0.2642,OUT_OF_DOMAIN / ABSTAIN,,No canonical chelating motif detected
+34,CNP0115418,Pentagalloylglucose,Catecholate (Trihydroxy),Plant,True,0.265306122448979,QJYNZEYHSMRWBK,False,O=C(OCC1OC(OC(=O)c2cc(O)c(O)c(O)c2)C(OC(=O)c2cc(O)c(O)c(O)c2)C(OC(=O)c2cc(O)c(O)c(O)c2)C1OC(=O)c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1,0.1155,0.4328,NON_SIDEROPHORE,catecholate,
+35,CNP0187060,Punicalin,Catecholate,Plant,True,0.25830258302583,IQHIEHIKNWLKFB,False,O=C1OCC2OC(O)C(O)C(O)C2OC(=O)c2cc(O)c(O)c(O)c2-c2c(O)c(=O)c3oc(O)c4c(c(O)c(=O)c5oc(O)c2c3c45)-c2c1cc(O)c(O)c2O,0.011,0.2442,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+36,CNP0117604,Galdosol,Catecholate,Plant,True,0.232142857142857,SWVDNEGGBBYXGS,False,CC(C)c1cc2c(c(O)c1O)C13CCCC(C)(C)C1C(OC3=O)C2=O,0.0089,0.2083,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+37,CNP0270881,Carnosic acid,Catecholate,Plant,False,0.227272727272727,QRYRORQUOLYVBU,False,CC(C)c1cc2c(c(O)c1O)C1(C(=O)O)CCCC(C)(C)C1CC2,0.0242,0.253,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+38,CNP0308288,Glycyrrhisoflavone,Catecholate,Plant,True,0.2265625,JOQWUUJQWPZLAT,False,CC(C)=CCc1cc(-c2coc3cc(O)cc(O)c3c2=O)cc(O)c1O,0.0031,0.3068,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+39,CNP0273825,Punicalagin,Catecholate (Trihydroxy),Plant,True,0.226299694189602,ZJVUMAFASBFUBG,False,O=C1OC2C(O)OC3COC(=O)c4cc(O)c(O)c(O)c4-c4c(O)c(O)c5oc(=O)c6c(c(O)c(O)c7oc(=O)c4c5c76)-c4c(cc(O)c(O)c4O)C(=O)OC3C2OC(=O)c2cc(O)c(O)c(O)c2-c2c1cc(O)c(O)c2O,0.0195,0.2093,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+40,CNP0240895,Carnosol,Catecholate,Plant,True,0.214285714285714,XUSYGBPHQBWGAD,False,CC(C)c1cc2c(c(O)c1O)C13CCCC(C)(C)C1CC2OC3=O,0.0056,0.2113,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+41,CNP0237490,Demethylzeylasteral,Catecholate,Plant,False,0.210884353741496,ZDZSFWLPCFRASW,False,CC1(C(=O)O)CCC2(C)CCC3(C)C4=CC(=O)c5c(cc(O)c(O)c5C=O)C4(C)CCC3(C)C2C1,0.0633,0.2069,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+42,CNP0255946,Rosmanol,Catecholate,Plant,True,0.210526315789473,LCAZOMIGFDQMNC,False,CC(C)c1cc2c(c(O)c1O)C13CCCC(C)(C)C1C(OC3=O)C2O,0.0028,0.2329,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+43,CNP0255946,Epirosmanol,Catecholate,Plant,True,0.210526315789473,LCAZOMIGFDQMNC,False,CC(C)c1cc2c(c(O)c1O)C13CCCC(C)(C)C1C(OC3=O)C2O,0.0028,0.2329,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+44,CNP0198756,gamma-Mangostin,Catecholate,Plant,False,0.205882352941176,CHMTTZIWXMOGME,False,CC(C)=CCc1c(O)cc2oc3cc(O)c(O)c(C=CC(C)C)c3c(=O)c2c1O,0.0026,0.24,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+45,CNP0332681,7-O-Methylrosmanol,Catecholate,Plant,True,0.205128205128205,XNPVHIQPSAZTLC,False,COC1c2cc(C(C)C)c(O)c(O)c2C23CCCC(C)(C)C2C1OC3=O,0.0021,0.2078,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+46,CNP0270229,Garcinone C,Catecholate,Plant,True,0.202898550724637,HLOCLVMUASBDDP,False,CC(C)=CCc1c(O)cc2oc3cc(O)c(O)c(CCC(C)(C)O)c3c(=O)c2c1O,0.0021,0.2039,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+47,CNP0394487,Gossypol acetic acid,Catecholate,Plant,True,0.1875,QBKSWRVVCFFDOT,False,Cc1cc2c(C(C)C)c(O)c(O)c(C=O)c2c(O)c1-c1c(C)cc2c(C(C)C)c(O)c(O)c(C=O)c2c1O,0.01,0.2,OUT_OF_DOMAIN / ABSTAIN,catecholate,
+48,CNP0394487,Gossypol,Catecholate,Plant,True,0.178723404255319,QBKSWRVVCFFDOT,False,Cc1cc2c(C(C)C)c(O)c(O)c(C=O)c2c(O)c1-c1c(C)cc2c(C(C)C)c(O)c(O)c(C=O)c2c1O,0.01,0.2,OUT_OF_DOMAIN / ABSTAIN,catecholate,

@@ -1,0 +1,21 @@
+ClusterBlast scores for NW_024467860.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ASPSYDRAFT_28368	2739358	2741222	+	acyl--CoA ligase	
+ASPSYDRAFT_662971	2742509	2742957	-	uncharacterized protein	
+ASPSYDRAFT_76475	2744453	2747284	+	uncharacterized protein	
+ASPSYDRAFT_55512	2747961	2749187	-	guanine nucleotide-binding protein subunit alpha gpaA	
+ASPSYDRAFT_55513	2752414	2753377	+	Smr domain-containing protein	
+ASPSYDRAFT_129558	2753696	2754911	-	FPP/GGPP synthase family protein	
+ASPSYDRAFT_86409	2756059	2756986	+	cell division control protein 14	
+ASPSYDRAFT_86410	2757798	2758786	+	class I SAM-dependent DNA methyltransferase	
+ASPSYDRAFT_28378	2758903	2759921	-	putative mitochondrial outer membrane protein (Sam35)	
+ASPSYDRAFT_665444	2760699	2762300	+	putative copper-activated transcription factor GRISEA	
+ASPSYDRAFT_196601	2763055	2763549	-	MICOS complex subunit MIC10	
+ASPSYDRAFT_65853	2763965	2768553	+	ribosome biogenesis protein URB2	
+
+
+Significant hits: 
+
+
+Details:

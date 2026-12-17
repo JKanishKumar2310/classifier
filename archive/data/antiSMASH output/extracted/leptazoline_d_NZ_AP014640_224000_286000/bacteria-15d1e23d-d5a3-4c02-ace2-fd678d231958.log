@@ -1,0 +1,278 @@
+INFO     14/12 06:00:35   antiSMASH version: 8.0.4
+INFO     14/12 06:00:35   diamond using executable: /usr/bin/diamond-aligner (2.1.3)
+INFO     14/12 06:00:35   hmmpfam2 using executable: /usr/bin/hmm2pfam (2.3.2)
+INFO     14/12 06:00:35   fasttree using executable: /usr/bin/fasttree
+INFO     14/12 06:00:35   hmmsearch using executable: /usr/bin/hmmsearch (3.3.2)
+INFO     14/12 06:00:35   hmmpress using executable: /usr/bin/hmmpress (3.3.2)
+INFO     14/12 06:00:35   hmmscan using executable: /usr/bin/hmmscan (3.3.2)
+INFO     14/12 06:00:35   prodigal using executable: /usr/bin/prodigal (V2.6.3)
+INFO     14/12 06:00:35   blastp using executable: /usr/bin/blastp (2.12.0+)
+INFO     14/12 06:00:35   makeblastdb using executable: /usr/bin/makeblastdb (2.12.0+)
+DEBUG    14/12 06:00:35   Checking prerequisites for antismash.detection.hmm_detection
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/hmm_detection/data/bgc_seeds.hmm'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/hmm_detection/data/bgc_seeds.hmm'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/hmm_detection/data/bgc_seeds.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/hmm_detection/data/bgc_seeds.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/hmm_detection/data/bgc_seeds.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/hmm_detection/data/bgc_seeds.hmm.h3p'
+DEBUG    14/12 06:00:35   Checking prerequisites for antismash.detection.cluster_hmmer
+DEBUG    14/12 06:00:35   Found file '/databases/pfam/35.0/Pfam-A.hmm'
+DEBUG    14/12 06:00:35   Found file '/databases/pfam/35.0/Pfam-A.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/databases/pfam/35.0/Pfam-A.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/databases/pfam/35.0/Pfam-A.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/databases/pfam/35.0/Pfam-A.hmm.h3p'
+DEBUG    14/12 06:00:35   Checking prerequisites for antismash.detection.genefunctions
+DEBUG    14/12 06:00:35   Found file '/databases/resfam/Resfams.hmm'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/data/extras.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/data/extras.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/data/extras.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/data/extras.hmm.h3p'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/halogenases/data/FDH.hmm'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/halogenases/data/FDH.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/halogenases/data/FDH.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/halogenases/data/FDH.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/halogenases/data/FDH.hmm.h3p'
+DEBUG    14/12 06:00:35   Found file '/databases/mite/1.3/metadata.json'
+DEBUG    14/12 06:00:35   Found file '/databases/mite/1.3/mite.fasta'
+DEBUG    14/12 06:00:35   Found file '/databases/mite/1.3/mite.db.dmnd'
+DEBUG    14/12 06:00:35   Found file '/databases/mite/1.3/mite.db.dmnd'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/data/smcogs.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/data/smcogs.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/data/smcogs.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/genefunctions/tools/data/smcogs.hmm.h3p'
+DEBUG    14/12 06:00:35   Found file '/databases/resfam/Resfams.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/databases/resfam/Resfams.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/databases/resfam/Resfams.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/databases/resfam/Resfams.hmm.h3p'
+DEBUG    14/12 06:00:35   Checking prerequisites for antismash.detection.nrps_pks_domains
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/abmotifs.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/abmotifs.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/abmotifs.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/abmotifs.hmm.h3p'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/dockingdomains.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/dockingdomains.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/dockingdomains.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/dockingdomains.hmm.h3p'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/ksdomains.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/ksdomains.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/ksdomains.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/ksdomains.hmm.h3p'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/nrpspksdomains.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/nrpspksdomains.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/nrpspksdomains.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/detection/nrps_pks_domains/data/nrpspksdomains.hmm.h3p'
+DEBUG    14/12 06:00:35   Found file '/databases/nrps_pks/transATor/2023.02.23/transATor.hmm.h3f'
+DEBUG    14/12 06:00:35   Found file '/databases/nrps_pks/transATor/2023.02.23/transATor.hmm.h3i'
+DEBUG    14/12 06:00:35   Found file '/databases/nrps_pks/transATor/2023.02.23/transATor.hmm.h3m'
+DEBUG    14/12 06:00:35   Found file '/databases/nrps_pks/transATor/2023.02.23/transATor.hmm.h3p'
+DEBUG    14/12 06:00:35   Checking prerequisites for antismash.modules.clusterblast
+DEBUG    14/12 06:00:35   Found file '/databases/knownclusterblast/4.0/clusters.txt'
+DEBUG    14/12 06:00:35   Found file '/databases/knownclusterblast/4.0/proteins.fasta'
+DEBUG    14/12 06:00:35   Found file '/databases/knownclusterblast/4.0/proteins.dmnd'
+DEBUG    14/12 06:00:35   Found file '/databases/knownclusterblast/4.0/proteins.dmnd'
+DEBUG    14/12 06:00:35   Found file '/databases/clusterblast/clusters.txt'
+DEBUG    14/12 06:00:35   Found file '/databases/clusterblast/proteins.fasta'
+DEBUG    14/12 06:00:35   Found file '/databases/clusterblast/proteins.dmnd'
+DEBUG    14/12 06:00:35   Found file '/databases/clusterblast/proteins.dmnd'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/clusterblast/data/sub/proteins.fasta'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/clusterblast/data/sub/proteins.fasta.phr'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/clusterblast/data/sub/proteins.fasta.pin'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/clusterblast/data/sub/proteins.fasta.psq'
+DEBUG    14/12 06:00:35   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/clusterblast/data/sub/clusters.txt'
+DEBUG    14/12 06:00:35   Checking prerequisites for antismash.modules.lanthipeptides
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/asdb/4.0/cores.fa.pdb'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/asdb/4.0/cores.fa.phr'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/asdb/4.0/cores.fa.pin'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/asdb/4.0/cores.fa.pot'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/asdb/4.0/cores.fa.psq'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/asdb/4.0/cores.fa.ptf'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/asdb/4.0/cores.fa.pto'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/mibig/4.0/cores.fa.pdb'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/mibig/4.0/cores.fa.phr'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/mibig/4.0/cores.fa.pin'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/mibig/4.0/cores.fa.pot'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/mibig/4.0/cores.fa.psq'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/mibig/4.0/cores.fa.ptf'
+DEBUG    14/12 06:00:35   Found file '/databases/comparippson/mibig/4.0/cores.fa.pto'
+DEBUG    14/12 06:00:35   Checking prerequisites for antismash.modules.lassopeptides
+DEBUG    14/12 06:00:35   Checking prerequisites for antismash.modules.nrps_pks
+DEBUG    14/12 06:00:35   Found existing cache for /usr/local/lib/python3.11/dist-packages/antismash/modules/nrps_pks/data/terminals/cterm.fasta
+DEBUG    14/12 06:00:35   Found existing cache for /usr/local/lib/python3.11/dist-packages/antismash/modules/nrps_pks/data/terminals/nterm.fasta
+DEBUG    14/12 06:00:35   Found existing cache for /usr/local/lib/python3.11/dist-packages/antismash/modules/nrps_pks/at_analysis/data/AT_domains_muscle.fasta
+DEBUG    14/12 06:00:35   Found existing cache for /usr/local/lib/python3.11/dist-packages/antismash/modules/nrps_pks/c_analysis/data/Rausch_C_203.fa
+DEBUG    14/12 06:00:35   Found existing cache for /usr/local/lib/python3.11/dist-packages/antismash/modules/nrps_pks/kr_analysis/data/KRdomains_muscle.fasta
+DEBUG    14/12 06:00:36   Found existing cache for /usr/local/lib/python3.11/dist-packages/antismash/modules/nrps_pks/minowa/data/AT_domains_muscle.fasta
+DEBUG    14/12 06:00:36   Found existing cache for /usr/local/lib/python3.11/dist-packages/antismash/modules/nrps_pks/minowa/data/CAL_domains_muscle.fasta
+DEBUG    14/12 06:00:36   Checking prerequisites for antismash.modules.sactipeptides
+DEBUG    14/12 06:00:36   Checking prerequisites for antismash.modules.t2pks
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/KSIII.fasta'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/KSIII.phr'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/KSIII.pin'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/KSIII.psq'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/AT.fasta'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/AT.phr'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/AT.pin'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/AT.psq'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/LIG.fasta'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/LIG.phr'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/LIG.pin'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/LIG.psq'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/t2pks.hmm.h3f'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/t2pks.hmm.h3i'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/t2pks.hmm.h3m'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/t2pks/data/t2pks.hmm.h3p'
+DEBUG    14/12 06:00:36   Checking prerequisites for antismash.modules.terpene
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/terpene/data/all_profiles.hmm'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/terpene/data/all_profiles.hmm.h3f'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/terpene/data/all_profiles.hmm.h3i'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/terpene/data/all_profiles.hmm.h3m'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/terpene/data/all_profiles.hmm.h3p'
+DEBUG    14/12 06:00:36   Checking prerequisites for antismash.modules.thiopeptides
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/thiopeptides/data/thiopep3.hmm.h3f'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/thiopeptides/data/thiopep3.hmm.h3i'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/thiopeptides/data/thiopep3.hmm.h3m'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/modules/thiopeptides/data/thiopep3.hmm.h3p'
+DEBUG    14/12 06:00:36   Checking prerequisites for antismash.modules.tta
+DEBUG    14/12 06:00:36   Checking prerequisites for antismash.outputs.html
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/outputs/html/css/bacteria.css'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/outputs/html/css/fungi.css'
+DEBUG    14/12 06:00:36   Found file '/usr/local/lib/python3.11/dist-packages/antismash/outputs/html/css/plants.css'
+DEBUG    14/12 06:00:36   Checking prerequisites for antismash.support.genefinding
+DEBUG    14/12 06:00:36   Checking options for antismash.detection.hmm_detection
+DEBUG    14/12 06:00:36   Checking options for antismash.detection.cluster_hmmer
+DEBUG    14/12 06:00:36   Found file '/databases/pfam/35.0/Pfam-A.hmm'
+DEBUG    14/12 06:00:36   Found file '/databases/pfam/35.0/Pfam-A.hmm.h3f'
+DEBUG    14/12 06:00:36   Found file '/databases/pfam/35.0/Pfam-A.hmm.h3i'
+DEBUG    14/12 06:00:36   Found file '/databases/pfam/35.0/Pfam-A.hmm.h3m'
+DEBUG    14/12 06:00:36   Found file '/databases/pfam/35.0/Pfam-A.hmm.h3p'
+DEBUG    14/12 06:00:36   Checking options for antismash.detection.genefunctions
+DEBUG    14/12 06:00:36   Checking options for antismash.detection.nrps_pks_domains
+DEBUG    14/12 06:00:36   Checking options for antismash.modules.clusterblast
+DEBUG    14/12 06:00:36   Checking options for antismash.modules.lanthipeptides
+DEBUG    14/12 06:00:36   Checking options for antismash.modules.lassopeptides
+DEBUG    14/12 06:00:36   Checking options for antismash.modules.nrps_pks
+DEBUG    14/12 06:00:36   Checking options for antismash.modules.sactipeptides
+DEBUG    14/12 06:00:36   Checking options for antismash.modules.t2pks
+DEBUG    14/12 06:00:36   Checking options for antismash.modules.terpene
+DEBUG    14/12 06:00:36   Checking options for antismash.modules.thiopeptides
+DEBUG    14/12 06:00:36   Checking options for antismash.modules.tta
+DEBUG    14/12 06:00:36   Checking options for antismash.outputs.html
+DEBUG    14/12 06:00:36   Checking options for antismash.support.genefinding
+INFO     14/12 06:00:36   Parsing input sequence '/input/leptazoline_d_NZ_AP014640_224000_286000.gbk'
+DEBUG    14/12 06:00:36   Stripping antiSMASH features and annotations from record: NZ_AP014640.1
+DEBUG    14/12 06:00:36   Converting records from biopython to secmet
+DEBUG    14/12 06:00:36   Removing existing region genbank files
+DEBUG    14/12 06:00:36   Reusing output directory: /data/antismash/upload/bacteria-15d1e23d-d5a3-4c02-ace2-fd678d231958
+DEBUG    14/12 06:00:36   Preprocessing 1 sequences
+DEBUG    14/12 06:00:36   Sanitising record ids and sequences
+DEBUG    14/12 06:00:36   Removing sequences smaller than 1000 bases
+DEBUG    14/12 06:00:36   Ensuring records have CDS features with all required information
+INFO     14/12 06:00:36   Analysing record: NZ_AP014640.1
+INFO     14/12 06:00:36   Detecting secondary metabolite clusters
+DEBUG    14/12 06:00:36   Checking if antismash.detection.hmm_detection should be run
+INFO     14/12 06:00:36   Running antismash.detection.hmm_detection
+INFO     14/12 06:00:36   HMM detection using strictness: relaxed
+DEBUG    14/12 06:00:41   3 rule-based cluster(s) found in record
+DEBUG    14/12 06:00:41   3 protoclusters found
+DEBUG    14/12 06:00:41   0 subregions found
+INFO     14/12 06:00:41   1 region(s) detected in record
+DEBUG    14/12 06:00:41   Checking if antismash.detection.cluster_hmmer should be run
+INFO     14/12 06:00:41   Running antismash.detection.cluster_hmmer
+INFO     14/12 06:00:41   Running cluster PFAM search
+DEBUG    14/12 06:00:51   Building name mapping for HMMer database Pfam-A.hmm
+DEBUG    14/12 06:00:56   Building cutoff mapping for HMMer database /databases/pfam/35.0/Pfam-A.hmm
+DEBUG    14/12 06:00:59   Adding detection results from antismash.detection.cluster_hmmer to record
+DEBUG    14/12 06:00:59   Checking if antismash.detection.genefunctions should be run
+INFO     14/12 06:00:59   Running antismash.detection.genefunctions
+DEBUG    14/12 06:01:01   Adding detection results from antismash.detection.genefunctions to record
+DEBUG    14/12 06:01:01   annotating CDS features with extras info: 0 CDSes
+DEBUG    14/12 06:01:01   annotating CDS features with halogenases info: 0 CDSes
+DEBUG    14/12 06:01:01   annotating CDS features with MITE info: 0 CDSes
+DEBUG    14/12 06:01:01   annotating CDS features with resist info: 0 CDSes
+DEBUG    14/12 06:01:01   annotating CDS features with smcogs info: 18 CDSes
+DEBUG    14/12 06:01:01   Checking if antismash.detection.nrps_pks_domains should be run
+INFO     14/12 06:01:01   Running antismash.detection.nrps_pks_domains
+DEBUG    14/12 06:01:01   Marking NRPS/PKS CDS features and domains in clusters
+DEBUG    14/12 06:01:03   Adding detection results from antismash.detection.nrps_pks_domains to record
+DEBUG    14/12 06:01:03   Checking if antismash.modules.clusterblast should be run
+INFO     14/12 06:01:03   Running antismash.modules.clusterblast
+INFO     14/12 06:01:03   Running known cluster search
+INFO     14/12 06:01:03   KnownClusterBlast: Loading gene cluster database into memory...
+INFO     14/12 06:01:03   KnownClusterBlast: Loading gene cluster database proteins into memory...
+DEBUG    14/12 06:01:03   Running DIAMOND knowncluster searches..
+INFO     14/12 06:01:03   Comparing regions to reference database
+DEBUG    14/12 06:01:06   Checking if antismash.modules.lanthipeptides should be run
+INFO     14/12 06:01:06   Running antismash.modules.lanthipeptides
+DEBUG    14/12 06:01:06   Lanthipeptide module marked 0 motifs
+DEBUG    14/12 06:01:07   Checking if antismash.modules.lassopeptides should be run
+INFO     14/12 06:01:07   Running antismash.modules.lassopeptides
+DEBUG    14/12 06:01:07   Lassopeptide module marked 0 motifs
+DEBUG    14/12 06:01:07   Checking if antismash.modules.nrps_pks should be run
+INFO     14/12 06:01:07   Running antismash.modules.nrps_pks
+INFO     14/12 06:01:07   Predicting A domain substrate specificities with nrpys
+INFO     14/12 06:01:07   Predicting NRPS C domain activity using active site motifs
+INFO     14/12 06:01:09   Predicting PKS AT domain substrate specificities by Yadav et al. PKS signature sequences
+INFO     14/12 06:01:09   Predicting PKS AT domain substrate specificities by Minowa et al. method
+INFO     14/12 06:01:10   Predicting CAL domain substrate specificities by Minowa et al. method
+INFO     14/12 06:01:10   Predicting PKS KR activity and stereochemistry using KR fingerprints from Starcevic et al.
+DEBUG    14/12 06:01:10   CandidateCluster 1 monomer ordering method: colinear
+DEBUG    14/12 06:01:10   Checking if antismash.modules.sactipeptides should be run
+INFO     14/12 06:01:10   Running antismash.modules.sactipeptides
+DEBUG    14/12 06:01:10   Found no sactipeptide motifs
+DEBUG    14/12 06:01:10   Checking if antismash.modules.t2pks should be run
+INFO     14/12 06:01:10   Running antismash.modules.t2pks
+DEBUG    14/12 06:01:10   No type II PKS clusters to analyze
+DEBUG    14/12 06:01:10   Checking if antismash.modules.terpene should be run
+INFO     14/12 06:01:10   Running antismash.modules.terpene
+DEBUG    14/12 06:01:10   No terpene clusters to analyse
+DEBUG    14/12 06:01:10   Checking if antismash.modules.thiopeptides should be run
+INFO     14/12 06:01:10   Running antismash.modules.thiopeptides
+DEBUG    14/12 06:01:10   Thiopeptides marked 0 motifs
+DEBUG    14/12 06:01:11   Checking if antismash.modules.tta should be run
+INFO     14/12 06:01:11   Running antismash.modules.tta
+INFO     14/12 06:01:11   Skipping TTA codon detection, GC content too low: 49%
+INFO     14/12 06:01:11   Writing results
+DEBUG    14/12 06:01:11   Writing json results to '/data/antismash/upload/bacteria-15d1e23d-d5a3-4c02-ace2-fd678d231958/leptazoline_d_NZ_AP014640_224000_286000.json'
+DEBUG    14/12 06:01:11   Record NZ_AP014640.1 has results for modules: hmm_detection, cluster_hmmer, genefunctions, nrps_pks_domains, clusterblast, lanthipeptides, lassopeptides, nrps_pks, sactipeptides, t2pks, terpene, thiopeptides
+DEBUG    14/12 06:01:11   Converting antismash.detection.hmm_detection results to json
+DEBUG    14/12 06:01:11   Converting antismash.detection.cluster_hmmer results to json
+DEBUG    14/12 06:01:11   Converting antismash.detection.genefunctions results to json
+DEBUG    14/12 06:01:11   Converting antismash.detection.nrps_pks_domains results to json
+DEBUG    14/12 06:01:11   Converting antismash.modules.clusterblast results to json
+DEBUG    14/12 06:01:11   Converting antismash.modules.lanthipeptides results to json
+DEBUG    14/12 06:01:11   Converting antismash.modules.lassopeptides results to json
+DEBUG    14/12 06:01:11   Converting antismash.modules.nrps_pks results to json
+DEBUG    14/12 06:01:11   Converting antismash.modules.sactipeptides results to json
+DEBUG    14/12 06:01:11   Converting antismash.modules.t2pks results to json
+DEBUG    14/12 06:01:11   Converting antismash.modules.terpene results to json
+DEBUG    14/12 06:01:11   Converting antismash.modules.thiopeptides results to json
+DEBUG    14/12 06:01:11   Converting antismash.modules.tta results to json
+DEBUG    14/12 06:01:11   Annotating record NZ_AP014640.1 with results from: hmm_detection, cluster_hmmer, genefunctions, nrps_pks_domains, clusterblast, lanthipeptides, lassopeptides, nrps_pks, sactipeptides, t2pks, terpene, thiopeptides, tta
+DEBUG    14/12 06:01:11    Adding results from antismash.modules.clusterblast
+DEBUG    14/12 06:01:11    Adding results from antismash.modules.lanthipeptides
+DEBUG    14/12 06:01:11    Adding results from antismash.modules.lassopeptides
+DEBUG    14/12 06:01:11    Adding results from antismash.modules.nrps_pks
+DEBUG    14/12 06:01:11    Adding results from antismash.modules.sactipeptides
+DEBUG    14/12 06:01:11    Adding results from antismash.modules.t2pks
+DEBUG    14/12 06:01:11    Adding results from antismash.modules.terpene
+DEBUG    14/12 06:01:11    Adding results from antismash.modules.thiopeptides
+DEBUG    14/12 06:01:11    Adding results from antismash.modules.tta
+DEBUG    14/12 06:01:11   Writing non-HTML output files
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.detection.hmm_detection
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.detection.cluster_hmmer
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.detection.genefunctions
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.detection.nrps_pks_domains
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.modules.clusterblast
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.modules.lanthipeptides
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.modules.lassopeptides
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.modules.nrps_pks
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.modules.sactipeptides
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.modules.t2pks
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.modules.terpene
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.modules.thiopeptides
+DEBUG    14/12 06:01:11    Writing relevant output files for antismash.modules.tta
+DEBUG    14/12 06:01:11   Creating results page
+DEBUG    14/12 06:01:11   Results page using antismash.js from local copy: /databases/as-js/0.16/antismash.js
+DEBUG    14/12 06:01:12   Writing cluster-specific genbank files
+DEBUG    14/12 06:01:12   Writing final genbank file to '/data/antismash/upload/bacteria-15d1e23d-d5a3-4c02-ace2-fd678d231958/leptazoline_d_NZ_AP014640_224000_286000.gbk'
+DEBUG    14/12 06:01:12   Zipping output to '/data/antismash/upload/bacteria-15d1e23d-d5a3-4c02-ace2-fd678d231958/leptazoline_d_NZ_AP014640_224000_286000.zip'

@@ -1,0 +1,37 @@
+ClusterBlast scores for NW_024467860.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ASPSYDRAFT_75775	185686	191855	-	uncharacterized protein	
+ASPSYDRAFT_27417	193002	194105	-	arylamine N-acetyltransferase family protein	
+ASPSYDRAFT_54733	194692	195561	-	SDR family oxidoreductase	
+ASPSYDRAFT_194656	196058	197248	+	NmrA/HSCARG family protein	
+ASPSYDRAFT_128692	197440	199858	-	uncharacterized protein	
+ASPSYDRAFT_145667	200701	202188	+	uncharacterized protein	
+ASPSYDRAFT_128694	203816	205292	+	uncharacterized protein	
+ASPSYDRAFT_27422	205641	206552	+	uncharacterized protein	
+ASPSYDRAFT_40287	207555	208521	+	uncharacterized protein	
+ASPSYDRAFT_85460	208766	210285	+	uncharacterized protein	
+ASPSYDRAFT_585768	210833	213469	-	Zn(II)2Cys6 transcription factor	
+ASPSYDRAFT_40290	213682	213880	-	uncharacterized protein	
+ASPSYDRAFT_75781	214074	221391	-	uncharacterized protein	
+ASPSYDRAFT_146056	222829	223951	+	uncharacterized protein	
+ASPSYDRAFT_40299	224439	226276	-	Zn(II)2Cys6 transcription factor	
+ASPSYDRAFT_128702	226540	227819	+	agmatinase	
+ASPSYDRAFT_40301	228924	230346	+	NAD(P)/FAD-dependent oxidoreductase	
+ASPSYDRAFT_75786	230675	232371	+	carotenoid oxygenase family protein	
+ASPSYDRAFT_128705	232881	234680	-	FAD-binding oxidoreductase	
+ASPSYDRAFT_54745	235276	238017	+	uncharacterized protein	
+ASPSYDRAFT_128707	238407	240015	+	uncharacterized protein	
+ASPSYDRAFT_85471	240451	241567	+	ankyrin repeat domain-containing protein	
+ASPSYDRAFT_145016	241769	242835	-	uncharacterized protein	
+ASPSYDRAFT_40309	243590	244181	-	retropepsin-like aspartic protease	
+ASPSYDRAFT_586269	244685	244976	+	uncharacterized protein	
+ASPSYDRAFT_40312	244984	245691	-	uncharacterized protein	
+ASPSYDRAFT_85475	246554	247208	-	retropepsin-like aspartic protease	
+ASPSYDRAFT_586381	250125	251241	+	uncharacterized protein	
+
+
+Significant hits: 
+
+
+Details:

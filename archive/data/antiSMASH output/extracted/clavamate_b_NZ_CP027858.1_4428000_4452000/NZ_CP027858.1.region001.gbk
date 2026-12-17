@@ -1,0 +1,1667 @@
+LOCUS       NZ_CP027858            24001 bp    DNA     linear   CON 18-MAY-2026
+DEFINITION  Streptomyces clavuligerus strain ATCC 27064 chromosome, complete
+            genome.
+ACCESSION   NZ_CP027858
+VERSION     NZ_CP027858.1
+KEYWORDS    RefSeq.
+SOURCE      Streptomyces clavuligerus
+  ORGANISM  Streptomyces clavuligerus
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Kitasatosporales; Streptomycetaceae; Streptomyces.
+REFERENCE   1  (bases 1 to 24001)
+  AUTHORS   Lee,N. and Cho,B.-K.
+  TITLE     Primary transcriptome and translatome analysis determines
+            transcriptional and translational regulatory elements encoded in the
+            Streptomyces clavuligerus genome
+  JOURNAL   Nucleic Acids Res. (2019) In press
+REFERENCE   2  (bases 1 to 24001)
+  AUTHORS   Lee,N. and Cho,B.-K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAR-2018) Biological Science, KAIST, 291 Daehak-ro,
+            Daejeon 34141, South Korea
+COMMENT     ##Genome-Assembly-Data-START##
+            Assembly Method                   :: HGAP v. 2.3
+            Genome Representation             :: Full
+            Expected Final Version            :: Yes
+            Genome Coverage                   :: 50.0x
+            Sequencing Technology             :: PacBio
+            ##Genome-Assembly-Data-END##
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_005519465.1-RS_2026_05_17
+            Annotation Date                   :: 05/17/2026 22:06:17
+            Annotation Pipeline :: NCBI Prokaryotic Genome Annotation Pipeline
+            (PGAP)
+            Annotation Method :: Best-placed reference protein set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 7,015
+            CDSs (total)                      :: 6,928
+            Genes (coding)                    :: 6,810
+            CDSs (with protein)               :: 6,810
+            Genes (RNA)                       :: 87
+            rRNAs                             :: 6, 6, 6 (5S, 16S, 23S)
+            complete rRNAs                    :: 6, 6, 6 (5S, 16S, 23S)
+            tRNAs                             :: 66
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 118
+            CDSs (without protein)            :: 118
+            Pseudo Genes (ambiguous residues) :: 0 of 118
+            Pseudo Genes (frameshifted)       :: 31 of 118
+            Pseudo Genes (incomplete)         :: 99 of 118
+            Pseudo Genes (internal stop)      :: 4 of 118
+            Pseudo Genes (multiple problems)  :: 16 of 118
+            CRISPR Arrays                     :: 4
+            ##Genome-Annotation-Data-END##
+            ##antiSMASH-Data-START##
+            Version                           :: 8.0.4
+            Run date                          :: 2026-12-14 05:55:54
+            NOTE :: This is a single region extracted from a larger record!
+            Orig. start                       :: 0
+            Orig. end                         :: 24001
+            ##antiSMASH-Data-END##
+            REFSEQ INFORMATION: The reference sequence is identical to
+            CP027858.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from KAIST.
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..24001
+                     /culture_collection="ATCC:27064"
+                     /db_xref="taxon:1901"
+                     /mol_type="genomic DNA"
+                     /organism="Streptomyces clavuligerus"
+                     /strain="ATCC 27064"
+                     /type_material="type strain of Streptomyces clavuligerus"
+     region          1..24001
+                     /candidate_cluster_numbers="1"
+                     /contig_edge="True"
+                     /product="NI-siderophore"
+                     /region_number="1"
+                     /rules="IucA_IucC"
+                     /tool="antismash"
+     cand_cluster    1..24001
+                     /candidate_cluster_number="1"
+                     /contig_edge="True"
+                     /detection_rules="IucA_IucC"
+                     /kind="single"
+                     /product="NI-siderophore"
+                     /protoclusters="1"
+                     /tool="antismash"
+     protocluster    1..24001
+                     /aStool="rule-based-clusters"
+                     /category="other"
+                     /contig_edge="True"
+                     /core_location="[8537:10358](-)"
+                     /cutoff="20000"
+                     /detection_rule="IucA_IucC"
+                     /neighbourhood="14000"
+                     /product="NI-siderophore"
+                     /protocluster_number="1"
+                     /tool="antismash"
+     proto_core      complement(8538..10358)
+                     /aStool="rule-based-clusters"
+                     /tool="antismash"
+                     /cutoff="20000"
+                     /detection_rule="IucA_IucC"
+                     /neighbourhood="14000"
+                     /product="NI-siderophore"
+                     /protocluster_number="1"
+     tRNA            complement(748..820)
+                     /anticodon=(pos:complement(4428784..4428786),aa:His,
+                     seq:gtg)
+                     /db_xref="GeneID:93731451"
+                     /inference="COORDINATES: profile:tRNAscan-SE:2.0.12"
+                     /locus_tag="CRV15_RS18685"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: tRNAscan-SE."
+                     /old_locus_tag="CRV15_18720"
+                     /product="tRNA-His"
+     gene            complement(748..820)
+                     /db_xref="GeneID:93731451"
+                     /locus_tag="CRV15_RS18685"
+                     /old_locus_tag="CRV15_18720"
+     gene            complement(935..1537)
+                     /db_xref="GeneID:93731452"
+                     /gene="orn"
+                     /locus_tag="CRV15_RS18690"
+                     /old_locus_tag="CRV15_18725"
+     CDS             complement(935..1537)
+                     /EC_number="3.1.-.-"
+                     /GO_function="GO:0000175 - 3'-5'-RNA exonuclease activity
+                     [Evidence IEA]; GO:0003676 - nucleic acid binding [Evidence
+                     IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731452"
+                     /gene="orn"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958173.1"
+                     /locus_tag="CRV15_RS18690"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18725"
+                     /product="oligoribonuclease"
+                     /protein_id="WP_003958173.1"
+                     /transl_table=11
+                     /translation="MNDRMVWIDCEMTGLSLTDDALIEVAALVTDSELNVLGEGVDIVI
+                     RPPDAALATMPEVVRQMHTASGLLDELAGGTTLADAEERVLAYIREHVREPGKAPLCGN
+                     SVGTDRGFLSRDMPALESWLHYRIVDVSSVKELARRWYPRAYFNSPEKSGNHRALADIR
+                     ESIAELRYYREAVFVLQPGPDSETARTIAAKHVLPAE"
+     PFAM_domain     complement(1034..1522)
+                     /aSDomain="RNase_T"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF00929.27"
+                     /description="Exonuclease"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18690_0001"
+                     /evalue="1.70E-24"
+                     /label="CRV15_RS18690"
+                     /locus_tag="CRV15_RS18690"
+                     /protein_end="168"
+                     /protein_start="5"
+                     /score="87.4"
+                     /tool="antismash"
+                     /translation="VWIDCEMTGLSLTDDALIEVAALVTDSELNVLGEGVDIVIRPPDA
+                     ALATMPEVVRQMHTASGLLDELAGGTTLADAEERVLAYIREHVREPGKAPLCGNSVGTD
+                     RGFLSRDMPALESWLHYRIVDVSSVKELARRWYPRAYFNSPEKSGNHRALADIRESIAE
+                     "
+     gene            complement(1547..2746)
+                     /db_xref="GeneID:93731453"
+                     /locus_tag="CRV15_RS18695"
+                     /old_locus_tag="CRV15_18730"
+     CDS             complement(1547..2746)
+                     /GO_function="GO:0003700 - DNA-binding transcription factor
+                     activity [Evidence IEA]; GO:0043565 - sequence-specific DNA
+                     binding [Evidence IEA]"
+                     /GO_process="GO:0006355 - regulation of DNA-templated
+                     transcription [Evidence IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731453"
+                     /gene_functions="regulatory (smcogs) SMCOG1287: AraC family
+                     transcriptional regulator"
+                     /gene_kind="regulatory"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_007451849.1"
+                     /locus_tag="CRV15_RS18695"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18730"
+                     /product="helix-turn-helix domain-containing protein"
+                     /protein_id="WP_003958174.1"
+                     /transl_table=11
+                     /translation="MSQDSAAPEAARKLSGRRRREVVAVLLFSGGPIFESSIPLSVFGI
+                     DRQDAGVPRYRLLVCAGEEGPLRTTGGLELTAPYGLEAIGRAGTVVVPAWRSITSPPPP
+                     EALDALRRAHEEGARIVGLCTGAFVLAAAGLLDGRPATTHWMYAPTLAKRYPSVHVDPR
+                     ELFVDDGDVLTSAGTAAGIDLCLHIVRTDHGTEAAGALARRLVVPPRRSGGQERYLDRS
+                     LPEEIGSDPLAEVVSWALEHLHEQFDVETLAARAYMSRRTFDRRFRSLTGSAPLQWLIT
+                     QRVLQAQRLLETSDYSVDEVAGRCGFRSPVALRGHFRRQLGSSPAAYRAAYRVRRPQGD
+                     SAPASLVDSVVPVQARRTAAAAAGPGGPSSVPPELGKPPSGAYAAGHGRPSLPGQRSAP
+                     "
+     PFAM_domain     complement(1757..1993)
+                     /aSDomain="HTH_18"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF12833.10"
+                     /description="Helix-turn-helix domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18695_0003"
+                     /evalue="7.80E-20"
+                     /label="CRV15_RS18695"
+                     /locus_tag="CRV15_RS18695"
+                     /protein_end="330"
+                     /protein_start="251"
+                     /score="71.0"
+                     /tool="antismash"
+                     /translation="LAARAYMSRRTFDRRFRSLTGSAPLQWLITQRVLQAQRLLETSDY
+                     SVDEVAGRCGFRSPVALRGHFRRQLGSSPAAYRA"
+     misc_feature    complement(2078..2080)
+                     /note="tta leucine codon, possible target for bldA
+                     regulation"
+                     /tool="antismash"
+     PFAM_domain     complement(2177..2677)
+                     /aSDomain="DJ-1_PfpI"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF01965.27"
+                     /description="DJ-1/PfpI family"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18695_0002"
+                     /evalue="3.20E-14"
+                     /label="CRV15_RS18695"
+                     /locus_tag="CRV15_RS18695"
+                     /protein_end="190"
+                     /protein_start="23"
+                     /score="53.2"
+                     /tool="antismash"
+                     /translation="AVLLFSGGPIFESSIPLSVFGIDRQDAGVPRYRLLVCAGEEGPLR
+                     TTGGLELTAPYGLEAIGRAGTVVVPAWRSITSPPPPEALDALRRAHEEGARIVGLCTGA
+                     FVLAAAGLLDGRPATTHWMYAPTLAKRYPSVHVDPRELFVDDGDVLTSAGTAAGIDLCL
+                     HIVR"
+     gene            complement(3133..3603)
+                     /db_xref="GeneID:93731454"
+                     /locus_tag="CRV15_RS18700"
+                     /old_locus_tag="CRV15_18735"
+     CDS             complement(3133..3603)
+                     /codon_start=1
+                     /db_xref="GeneID:93731454"
+                     /inference="COORDINATES: ab initio prediction:GeneMarkS-2+"
+                     /locus_tag="CRV15_RS18700"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: GeneMarkS-2+."
+                     /old_locus_tag="CRV15_18735"
+                     /product="DHH family phosphoesterase"
+                     /protein_id="WP_009996264.1"
+                     /transl_table=11
+                     /translation="MPEPASHRPRGRARGARPAPARPAGDAPPGPSATARPGRRAAPGD
+                     PVGELVRWAAFGCLLVPVALVGYGYPAGDAMTAALGLAALTTACRAALRYAERRAGRGA
+                     HAAPGGAAPPPDPGRTGRTGRRTGPGGHHRRTRDTPARRRTGRHGGGRTPRD"
+     gene            4473..4994
+                     /db_xref="GeneID:93731455"
+                     /locus_tag="CRV15_RS18705"
+                     /old_locus_tag="CRV15_18740"
+     CDS             4473..4994
+                     /GO_function="GO:0005524 - ATP binding [Evidence IEA]"
+                     /GO_process="GO:0050896 - response to stimulus [Evidence
+                     IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731455"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_018105726.1"
+                     /locus_tag="CRV15_RS18705"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18740"
+                     /product="universal stress protein"
+                     /protein_id="WP_003958178.1"
+                     /transl_table=11
+                     /translation="MAGHEIPEPADRKQIADPTAELRAAEESRHPCDPAFRHGVVVGFD
+                     GSTSSERALAYAIGMARRSGSGLIIVHVANRLPTTVWAGCEPPVFVDVPDHRTEVLGLE
+                     LACADYLAEVPWILVERGGDICHELEEVGREYSADAIVVGSTHGIVGRIFGSVAGRLAR
+                     RAQRPVVVIP"
+     PFAM_domain     4590..4991
+                     /aSDomain="Usp"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF00582.29"
+                     /description="Universal stress protein family"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18705_0004"
+                     /evalue="1.10E-18"
+                     /label="CRV15_RS18705"
+                     /locus_tag="CRV15_RS18705"
+                     /protein_end="173"
+                     /protein_start="39"
+                     /score="68.2"
+                     /tool="antismash"
+                     /translation="VVVGFDGSTSSERALAYAIGMARRSGSGLIIVHVANRLPTTVWAG
+                     CEPPVFVDVPDHRTEVLGLELACADYLAEVPWILVERGGDICHELEEVGREYSADAIVV
+                     GSTHGIVGRIFGSVAGRLARRAQRPVVVIP"
+     gene            complement(5166..6983)
+                     /db_xref="GeneID:93731456"
+                     /gene="glmS"
+                     /locus_tag="CRV15_RS18710"
+                     /old_locus_tag="CRV15_18745"
+     CDS             complement(5166..6983)
+                     /EC_number="2.6.1.16"
+                     /GO_function="GO:0004360 -
+                     L-glutamine:D-fructose-6-phosphate transaminase
+                     (isomerizing) activity [Evidence IEA]"
+                     /GO_process="GO:1901137 - carbohydrate derivative
+                     biosynthetic process [Evidence IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731456"
+                     /gene="glmS"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) GATase_7"
+                     /gene_kind="biosynthetic-additional"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_019980526.1"
+                     /locus_tag="CRV15_RS18710"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18745"
+                     /product="glutamine--fructose-6-phosphate transaminase
+                     (isomerizing)"
+                     /protein_id="WP_003958179.1"
+                     /sec_met_domain="GATase_7 (E-value: 6.4e-20, bitscore:
+                     61.7, seeds: 307, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MCGIVGYIGKRDVAPLLLEGLQRLEYRGYDSAGLVITGPRGGGLR
+                     MVKAKGRVRDLEARVPKRFAGTTGIAHTRWATHGAPSDENAHPHLSTGGEVAVVHNGII
+                     DNAAELRARLEAEGVVFASETDTEVLTHLIARSAAETLEEKVRHALKVVEGTYGIAVMH
+                     ADFNDRIVVARNGSPVVLGIGEKEMFVASDVAALVAHTRQIVTLDDGEMATLKADDFRT
+                     YTTEGSTTTATPTTVEWEAESYDMGGHDTYMHKEICEQPDAVDRVLRGRIDDRFSTVHL
+                     GGLNLDAREARSIRRVKILGCGTSYHAGLIGAGLIESLARIPADAEPASEFRYRNPVVD
+                     PDTLYVAVSQSGETYDVLAAVQELKRKGARVLGVVNVVGSAIAREADGGTYVHAGPEVC
+                     VVSTKCFTNTVVAFALLALHLGRVRDLSVAEGKRIIEGLRRLPEQITEILQAEDDIKKL
+                     AEEYAGAQSMMFIGRVRGYPVALEASLKLKEISYIHAEAYPASELKHGPLALIEPALPT
+                     VAIVPDDDLLEKNRAALEEIKARSGRILAVAHREQEKADHTIVVPKNENELDPILMGIP
+                     LQLFAYHTALAMGRDIDKPRNLAKSVTVE"
+     PFAM_domain     complement(5220..5597)
+                     /aSDomain="SIS"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF01380.25"
+                     /description="SIS domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18710_0007"
+                     /evalue="9.60E-19"
+                     /label="CRV15_RS18710"
+                     /locus_tag="CRV15_RS18710"
+                     /protein_end="588"
+                     /protein_start="462"
+                     /score="67.6"
+                     /tool="antismash"
+                     /translation="AGAQSMMFIGRVRGYPVALEASLKLKEISYIHAEAYPASELKHGP
+                     LALIEPALPTVAIVPDDDLLEKNRAALEEIKARSGRILAVAHREQEKADHTIVVPKNEN
+                     ELDPILMGIPLQLFAYHTALAM"
+     PFAM_domain     complement(5733..6104)
+                     /aSDomain="SIS"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF01380.25"
+                     /description="SIS domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18710_0006"
+                     /evalue="1.40E-27"
+                     /label="CRV15_RS18710"
+                     /locus_tag="CRV15_RS18710"
+                     /protein_end="417"
+                     /protein_start="293"
+                     /score="96.2"
+                     /tool="antismash"
+                     /translation="IRRVKILGCGTSYHAGLIGAGLIESLARIPADAEPASEFRYRNPV
+                     VDPDTLYVAVSQSGETYDVLAAVQELKRKGARVLGVVNVVGSAIAREADGGTYVHAGPE
+                     VCVVSTKCFTNTVVAFALLA"
+     PFAM_domain     complement(6405..6791)
+                     /aSDomain="GATase_6"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF13522.9"
+                     /description="Glutamine amidotransferase domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18710_0005"
+                     /evalue="4.70E-21"
+                     /label="CRV15_RS18710"
+                     /locus_tag="CRV15_RS18710"
+                     /protein_end="193"
+                     /protein_start="64"
+                     /score="75.4"
+                     /tool="antismash"
+                     /translation="AGTTGIAHTRWATHGAPSDENAHPHLSTGGEVAVVHNGIIDNAAE
+                     LRARLEAEGVVFASETDTEVLTHLIARSAAETLEEKVRHALKVVEGTYGIAVMHADFND
+                     RIVVARNGSPVVLGIGEKEMFVASD"
+     gene            complement(7125..7412)
+                     /db_xref="GeneID:93731457"
+                     /locus_tag="CRV15_RS18715"
+                     /old_locus_tag="CRV15_18750"
+     CDS             complement(7125..7412)
+                     /codon_start=1
+                     /db_xref="GeneID:93731457"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958181.1"
+                     /locus_tag="CRV15_RS18715"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18750"
+                     /product="hypothetical protein"
+                     /protein_id="WP_003958181.1"
+                     /transl_table=11
+                     /translation="MPPSTPPTATSHDDLIDHLVRSTALRRGEAARVVLDVLAYFDERT
+                     EDYVRRRHRELQSGGLANAEIFERIAAELPHRAVAPPELSLRQLRRIVYG"
+     gene            complement(7508..8395)
+                     /db_xref="GeneID:93731458"
+                     /locus_tag="CRV15_RS18720"
+                     /old_locus_tag="CRV15_18755"
+     CDS             complement(7508..8395)
+                     /codon_start=1
+                     /db_xref="GeneID:93731458"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958182.1"
+                     /locus_tag="CRV15_RS18720"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18755"
+                     /product="DUF4429 domain-containing protein"
+                     /protein_id="WP_003958182.1"
+                     /transl_table=11
+                     /translation="MAEIIQKDGTWTFDGETVRIVPGSDKGVSLLRKTLGELAVPLAAV
+                     AGVSFEPGKKRGRLRLRLRNGADPLLQITGSNLTDGSDPYHLTVENDRTGTAEYFVDAV
+                     RNALMLEQIPADPVDRYLLRGPSLPITVGAGDGTVSFDGEQIRLSWNWKTQESKASGGP
+                     RTILVEDVEAVEWLPPSGLDNGYLRFTVTRSATTAPPKYDPHAVELWGFRKDPLMALVA
+                     AAVVARLPHPYGSAKGTTPVLPAAQAAEAGTGADAADHDVLLRRLRELGELHRSGVLTD
+                     DEFATAKQAILTRL"
+     PFAM_domain     complement(7520..7600)
+                     /aSDomain="SHOCT"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF09851.12"
+                     /description="Short C-terminal domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18720_0010"
+                     /evalue="6.10E-07"
+                     /label="CRV15_RS18720"
+                     /locus_tag="CRV15_RS18720"
+                     /protein_end="292"
+                     /protein_start="265"
+                     /score="29.1"
+                     /tool="antismash"
+                     /translation="RLRELGELHRSGVLTDDEFATAKQAIL"
+     PFAM_domain     complement(7721..7981)
+                     /aSDomain="DUF4429"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF14472.9"
+                     /description="Domain of unknown function (DUF4429)"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18720_0009"
+                     /evalue="3.60E-21"
+                     /label="CRV15_RS18720"
+                     /locus_tag="CRV15_RS18720"
+                     /protein_end="225"
+                     /protein_start="138"
+                     /score="75.7"
+                     /tool="antismash"
+                     /translation="VSFDGEQIRLSWNWKTQESKASGGPRTILVEDVEAVEWLPPSGLD
+                     NGYLRFTVTRSATTAPPKYDPHAVELWGFRKDPLMALVAAAV"
+     PFAM_domain     complement(8081..8365)
+                     /aSDomain="DUF4429"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF14472.9"
+                     /description="Domain of unknown function (DUF4429)"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18720_0008"
+                     /evalue="1.60E-23"
+                     /label="CRV15_RS18720"
+                     /locus_tag="CRV15_RS18720"
+                     /protein_end="105"
+                     /protein_start="10"
+                     /score="83.2"
+                     /tool="antismash"
+                     /translation="WTFDGETVRIVPGSDKGVSLLRKTLGELAVPLAAVAGVSFEPGKK
+                     RGRLRLRLRNGADPLLQITGSNLTDGSDPYHLTVENDRTGTAEYFVDAVR"
+     gene            complement(8538..10358)
+                     /db_xref="GeneID:93731459"
+                     /locus_tag="CRV15_RS18725"
+                     /old_locus_tag="CRV15_18760"
+     CDS             complement(8538..10358)
+                     /EC_number="6.3.2.-"
+                     /GO_process="GO:0019290 - siderophore biosynthetic process
+                     [Evidence IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731459"
+                     /gene_functions="biosynthetic (rule-based-clusters)
+                     NI-siderophore: IucA_IucC"
+                     /gene_kind="biosynthetic"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003960574.1"
+                     /locus_tag="CRV15_RS18725"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18760"
+                     /product="IucA/IucC family protein"
+                     /protein_id="WP_044955890.1"
+                     /sec_met_domain="IucA_IucC (E-value: 3.5e-82, bitscore:
+                     265.9, seeds: 168, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MQGMSGTNAAEAVTHLTPELWERAGRQLIRKALAEFSHERLLTPE
+                     AVADGAAEAAGSRAYRVLSDDGTVEYRFTARRFALDHWQVDAASVSRHRDGAPLPLDAL
+                     EFFTELRTSLGLSEQILPVYLEEISSTVSGTAYKLTKKPVTSAELARSGFQAIETGMTE
+                     GHPCFVANNGRLGFGVHEYHAYAPEAANPIRLIWLAARRDHAAFTSGEGLDYDTLVAQE
+                     LNEATRERFTARLTALELDPAEYLLLPVHPWQWWNKLSITFAAEVAQQRLVLLGEGDDD
+                     YLAQQSIRTFFNTSAPEKHYVKTAMSVLNMGFMRGLSAAYMKATPAINDWLAQLIERDD
+                     ILKEARFSIIRERAAIGYHHRAYEAATDRYSPYRKMLAALWRESPVPTLAEGERLATMA
+                     SLLHTDHEGASFAGALIDESGLDAVEWLRPYLHAYLTPVLHSFYAYDLVYMPHGENVIL
+                     VLGADGTVSRAIFKDIAEEIAVMDPNAVLPPTVDRIRVEVPEDMKLLSIFTDVFDCFFR
+                     FLAAALVGEGRLSEEEFWGAVAQCVRSYRESVPQLADRFTEYDLFAEEFRLSCLNRLQL
+                     RNNAQMVDLADPAGALQLVGTLKNPLAGLA"
+     PFAM_domain     complement(8613..9086)
+                     /aSDomain="FhuF"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF06276.15"
+                     /description="Ferric iron reductase FhuF-like transporter"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18725_0012"
+                     /evalue="9.10E-38"
+                     /label="CRV15_RS18725"
+                     /locus_tag="CRV15_RS18725"
+                     /protein_end="582"
+                     /protein_start="424"
+                     /score="130.4"
+                     /tool="antismash"
+                     /translation="EWLRPYLHAYLTPVLHSFYAYDLVYMPHGENVILVLGADGTVSRA
+                     IFKDIAEEIAVMDPNAVLPPTVDRIRVEVPEDMKLLSIFTDVFDCFFRFLAAALVGEGR
+                     LSEEEFWGAVAQCVRSYRESVPQLADRFTEYDLFAEEFRLSCLNRLQLRNNAQM"
+     PFAM_domain     complement(9150..9899)
+                     /aSDomain="IucA_IucC"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF04183.15"
+                     /description="IucA / IucC family"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18725_0011"
+                     /evalue="1.20E-80"
+                     /label="CRV15_RS18725"
+                     /locus_tag="CRV15_RS18725"
+                     /protein_end="403"
+                     /protein_start="153"
+                     /score="270.6"
+                     /tool="antismash"
+                     /translation="FQAIETGMTEGHPCFVANNGRLGFGVHEYHAYAPEAANPIRLIWL
+                     AARRDHAAFTSGEGLDYDTLVAQELNEATRERFTARLTALELDPAEYLLLPVHPWQWWN
+                     KLSITFAAEVAQQRLVLLGEGDDDYLAQQSIRTFFNTSAPEKHYVKTAMSVLNMGFMRG
+                     LSAAYMKATPAINDWLAQLIERDDILKEARFSIIRERAAIGYHHRAYEAATDRYSPYRK
+                     MLAALWRESPVPTLAEGERLATMASLLH"
+     gene            complement(10409..10963)
+                     /db_xref="GeneID:93731460"
+                     /locus_tag="CRV15_RS18730"
+                     /old_locus_tag="CRV15_18765"
+     CDS             complement(10409..10963)
+                     /EC_number="2.3.1.-"
+                     /GO_function="GO:0016746 - acyltransferase activity
+                     [Evidence IEA]; GO:0008080 - N-acetyltransferase activity
+                     [Evidence IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731460"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1203: putative siderophore biosynthesis protein"
+                     /gene_kind="biosynthetic-additional"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958184.1"
+                     /locus_tag="CRV15_RS18730"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18765"
+                     /product="GNAT family N-acetyltransferase"
+                     /protein_id="WP_003958184.1"
+                     /transl_table=11
+                     /translation="MTALVDRLTVRPLDPAADARLIHGWVTHPKAAFWMMQDARLQDVE
+                     REYTAITAHEHHHAFVGLLDGEPVFLMERYDPHHLELVGLYEPEPGDVGMHFLVAPSDT
+                     PVHGFTRAVITAVMRELFADPATRRVVVEPDVRNAAVHALNAYVGFTVVDTIEKPEKDA
+                     SLSVCTREDFAHSEAIRGAAR"
+     PFAM_domain     complement(10493..10924)
+                     /aSDomain="Acetyltransf_8"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF13523.9"
+                     /description="Acetyltransferase (GNAT) domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18730_0013"
+                     /evalue="3.00E-51"
+                     /label="CRV15_RS18730"
+                     /locus_tag="CRV15_RS18730"
+                     /protein_end="157"
+                     /protein_start="13"
+                     /score="173.0"
+                     /tool="antismash"
+                     /translation="DPAADARLIHGWVTHPKAAFWMMQDARLQDVEREYTAITAHEHHH
+                     AFVGLLDGEPVFLMERYDPHHLELVGLYEPEPGDVGMHFLVAPSDTPVHGFTRAVITAV
+                     MRELFADPATRRVVVEPDVRNAAVHALNAYVGFTVVDTIE"
+     gene            complement(10960..12231)
+                     /db_xref="GeneID:93731461"
+                     /locus_tag="CRV15_RS18735"
+                     /old_locus_tag="CRV15_18770"
+     CDS             complement(10960..12231)
+                     /EC_number="1.14.13.-"
+                     /GO_function="GO:0004497 - monooxygenase activity [Evidence
+                     IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731461"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1080: lysine/ornithine N-monooxygenase"
+                     /gene_kind="biosynthetic-additional"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958185.1"
+                     /locus_tag="CRV15_RS18735"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18770"
+                     /product="lysine N(6)-hydroxylase/L-ornithine
+                     N(5)-oxygenase family protein"
+                     /protein_id="WP_003958185.1"
+                     /transl_table=11
+                     /translation="MSAPNEPFDFIGIGLGPFNLGLACLTEPIDELNGVFLESKPDFEW
+                     HSGMFLEGAHLQTPFMSDLVTLADPTSPYSFLNYLKDRGRLYSFYIRENFYPLRTEYND
+                     YCRWAAAQLSSIRFSTTVTRVEYDEAAEVYTVRTEAGEVLTARRLVLGTGTPPHLPDAC
+                     QGLGGDFLHNSRYLDHKQELQRKKSITLIGSGQSAAEIYYDLLSEIDVHGYRLNWVTRS
+                     PRFFPLEYTKLTLEMTSPEYIDYFHALPEETRYRLESGQKGLFKGIDGDLIDAIFDLLY
+                     QKNIAAPVPTRLLTNSALTGARYADGVYTLALRQEEQGKAYEIETEGLILATGYKYAVP
+                     AFLEPVRDRLRWDGQGRFDVARNYAIDTTGRGVFLQNAGVHTHSITSPDLGMGPYRNAY
+                     IIGEMLGSQYYTVEKSIAFQEFAV"
+     PFAM_domain     complement(11224..12213)
+                     /aSDomain="Lys_Orn_oxgnase"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF13434.9"
+                     /description="L-lysine 6-monooxygenase/L-ornithine
+                     5-monooxygenase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18735_0014"
+                     /evalue="2.20E-121"
+                     /label="CRV15_RS18735"
+                     /locus_tag="CRV15_RS18735"
+                     /protein_end="336"
+                     /protein_start="6"
+                     /score="405.3"
+                     /tool="antismash"
+                     /translation="PFDFIGIGLGPFNLGLACLTEPIDELNGVFLESKPDFEWHSGMFL
+                     EGAHLQTPFMSDLVTLADPTSPYSFLNYLKDRGRLYSFYIRENFYPLRTEYNDYCRWAA
+                     AQLSSIRFSTTVTRVEYDEAAEVYTVRTEAGEVLTARRLVLGTGTPPHLPDACQGLGGD
+                     FLHNSRYLDHKQELQRKKSITLIGSGQSAAEIYYDLLSEIDVHGYRLNWVTRSPRFFPL
+                     EYTKLTLEMTSPEYIDYFHALPEETRYRLESGQKGLFKGIDGDLIDAIFDLLYQKNIAA
+                     PVPTRLLTNSALTGARYADGVYTLALRQEEQGKAYEIETEGLILATGYK"
+     gene            complement(12218..13660)
+                     /db_xref="GeneID:93731462"
+                     /locus_tag="CRV15_RS18740"
+                     /old_locus_tag="CRV15_18775"
+     CDS             complement(12218..13660)
+                     /EC_number="4.1.1.-"
+                     /GO_function="GO:0016830 - carbon-carbon lyase activity
+                     [Evidence IEA]; GO:0030170 - pyridoxal phosphate binding
+                     [Evidence IEA]"
+                     /GO_process="GO:0019752 - carboxylic acid metabolic process
+                     [Evidence IEA]"
+                     /NRPS_PKS="Domain: Aminotran_5 (141-265). E-value: 6.2e-07.
+                     Score: 20.6. Matches aSDomain:
+                     nrpspksdomains_CRV15_RS18740_Aminotran_5.1"
+                     /codon_start=1
+                     /db_xref="GeneID:93731462"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1180: Decarboxylase, pyridoxal-dependent"
+                     /gene_kind="biosynthetic-additional"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958186.1"
+                     /locus_tag="CRV15_RS18740"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18775"
+                     /product="pyridoxal phosphate-dependent decarboxylase
+                     family protein"
+                     /protein_id="WP_003958186.1"
+                     /transl_table=11
+                     /translation="MRSQLLNDGTAEVYRRAVTEGVERVANRFATTRRPFTGITPEELA
+                     PEISAVDLDRPLGDTSSALDELEQIYLRDAVYFHHPRYLAHLNCPVVIPAVLGEAVLAA
+                     VNSSLDTWDQSAGGTLIERRLIDWTAGRIGLGGAADGVFTSGGSQSNLQALLLAREEAR
+                     AADPGRLRIFASECSHFSVQKSAKLLGLGPDAVVSVPVDRDKRMQTVLLAAELELCARE
+                     GLVPMAIVATAGTTDFGSIDPLEEIAELAERHGTWMHVDAAYGCGLLASPARRHLLDGI
+                     ERADSVTVDYHKSFFQPVSSSALLVRDSATLRHATYYADYLNPRRTVEEKIPNQVDKSL
+                     QTTRRFDALKLWLTLRVMGADGVGGLFDEVCDLAAEGWELLAADPRYDVVVRPSLSTLV
+                     YRYIPEAVTDPAEIDRANLYARKALFASGEAVVAGTKVGGRQYLKFTLLNPETTVSDIA
+                     AVLDLIAGHAEQYLGENRLVSA"
+     PFAM_domain     complement(12455..13456)
+                     /aSDomain="Pyridoxal_deC"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF00282.22"
+                     /description="Pyridoxal-dependent decarboxylase conserved
+                     domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18740_0015"
+                     /evalue="6.40E-59"
+                     /label="CRV15_RS18740"
+                     /locus_tag="CRV15_RS18740"
+                     /protein_end="402"
+                     /protein_start="68"
+                     /score="199.7"
+                     /tool="antismash"
+                     /translation="QIYLRDAVYFHHPRYLAHLNCPVVIPAVLGEAVLAAVNSSLDTWD
+                     QSAGGTLIERRLIDWTAGRIGLGGAADGVFTSGGSQSNLQALLLAREEARAADPGRLRI
+                     FASECSHFSVQKSAKLLGLGPDAVVSVPVDRDKRMQTVLLAAELELCAREGLVPMAIVA
+                     TAGTTDFGSIDPLEEIAELAERHGTWMHVDAAYGCGLLASPARRHLLDGIERADSVTVD
+                     YHKSFFQPVSSSALLVRDSATLRHATYYADYLNPRRTVEEKIPNQVDKSLQTTRRFDAL
+                     KLWLTLRVMGADGVGGLFDEVCDLAAEGWELLAADPRYDVVVRPSLSTLVYRY"
+     aSDomain        complement(12866..13237)
+                     /aSDomain="Aminotran_5"
+                     /aSTool="nrps_pks_domains"
+                     /database="nrpspksdomains.hmm"
+                     /detection="hmmscan"
+                     /domain_id="nrpspksdomains_CRV15_RS18740_Aminotran_5.1"
+                     /evalue="6.20E-07"
+                     /label="CRV15_RS18740_Aminotran_5.1"
+                     /locus_tag="CRV15_RS18740"
+                     /protein_end="265"
+                     /protein_start="141"
+                     /score="20.6"
+                     /tool="antismash"
+                     /translation="VFTSGGSQSNLQALLLAREEARAADPGRLRIFASECSHFSVQKSA
+                     KLLGLGPDAVVSVPVDRDKRMQTVLLAAELELCAREGLVPMAIVATAGTTDFGSIDPLE
+                     EIAELAERHGTWMHVDAAYG"
+     gene            complement(14008..14877)
+                     /db_xref="GeneID:93731463"
+                     /locus_tag="CRV15_RS18745"
+                     /old_locus_tag="CRV15_18780"
+     CDS             complement(14008..14877)
+                     /EC_number="1.16.1.-"
+                     /GO_function="GO:0071949 - FAD binding [Evidence IEA]"
+                     /GO_process="GO:0015891 - siderophore transport [Evidence
+                     IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731463"
+                     /gene_functions="other (smcogs) SMCOG1200: vibriobactin
+                     utilization protein ViuB"
+                     /gene_kind="other"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958187.1"
+                     /locus_tag="CRV15_RS18745"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18780"
+                     /product="siderophore-interacting protein"
+                     /protein_id="WP_003958187.1"
+                     /transl_table=11
+                     /translation="MSTTAEPAIPFRYFSLQVDRAVRLSPSLVRVTFHGFPGDDELKDF
+                     HAGGRDQSLSLFLPHPGQDAPVVPVDPAGYRATFAAWRALPAGVRAVMRSYTVREQRRP
+                     EGGPVEVDIDFAVHEDGGPACRWALAAAPGDRVMVLGPTAADNGSVRCQPPADTDWLLM
+                     WGDETALPAVGGILDWLPAGTRARLWLEVPHAGDRLEFATAGEVEITWLVRDEGAPSAV
+                     DAIAAAELPGGTPYTWLAGESGTMKALRRHLVGERGFDRRRITFVGYWKRGVSEDGLRE
+                     RPATDDEG"
+     PFAM_domain     complement(14059..14403)
+                     /aSDomain="SIP"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF04954.16"
+                     /description="Siderophore-interacting protein"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18745_0017"
+                     /evalue="3.30E-38"
+                     /label="CRV15_RS18745"
+                     /locus_tag="CRV15_RS18745"
+                     /protein_end="273"
+                     /protein_start="158"
+                     /score="131.0"
+                     /tool="antismash"
+                     /translation="DWLLMWGDETALPAVGGILDWLPAGTRARLWLEVPHAGDRLEFAT
+                     AGEVEITWLVRDEGAPSAVDAIAAAELPGGTPYTWLAGESGTMKALRRHLVGERGFDRR
+                     RITFVGYWKRG"
+     PFAM_domain     complement(14443..14829)
+                     /aSDomain="FAD_binding_9"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF08021.14"
+                     /description="Siderophore-interacting FAD-binding domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18745_0016"
+                     /evalue="2.50E-31"
+                     /label="CRV15_RS18745"
+                     /locus_tag="CRV15_RS18745"
+                     /protein_end="145"
+                     /protein_start="16"
+                     /score="108.5"
+                     /tool="antismash"
+                     /translation="QVDRAVRLSPSLVRVTFHGFPGDDELKDFHAGGRDQSLSLFLPHP
+                     GQDAPVVPVDPAGYRATFAAWRALPAGVRAVMRSYTVREQRRPEGGPVEVDIDFAVHED
+                     GGPACRWALAAAPGDRVMVLGPTAA"
+     gene            complement(15109..16275)
+                     /db_xref="GeneID:93731464"
+                     /locus_tag="CRV15_RS18750"
+                     /old_locus_tag="CRV15_18785"
+     CDS             complement(15109..16275)
+                     /EC_number="1.-.-.-"
+                     /GO_function="GO:0003995 - acyl-CoA dehydrogenase activity
+                     [Evidence IEA]; GO:0050660 - flavin adenine dinucleotide
+                     binding [Evidence IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731464"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Acyl-CoA_dh_N"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Acyl-CoA_dh_M"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Acyl-CoA_dh_1"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1006: acyl-CoA dehydrogenase"
+                     /gene_kind="biosynthetic-additional"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_017949772.1"
+                     /locus_tag="CRV15_RS18750"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18785"
+                     /product="acyl-CoA dehydrogenase family protein"
+                     /protein_id="WP_003960572.1"
+                     /sec_met_domain="Acyl-CoA_dh_N (E-value: 3.4e-40, bitscore:
+                     127.7, seeds: 790, tool: rule-based-clusters)"
+                     /sec_met_domain="Acyl-CoA_dh_M (E-value: 6e-23, bitscore:
+                     71.3, seeds: 43, tool: rule-based-clusters)"
+                     /sec_met_domain="Acyl-CoA_dh_1 (E-value: 5.1e-50, bitscore:
+                     159.9, seeds: 49, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MPLDHRLTPEHEELRRTVEQFAHDVVAPAIGDLYERHEFPYGIVA
+                     EMGRMGLFGLPFPEEYGGMGGDFLALGIALEELARVDSSVAITLEAGVSLGAMPLYRFG
+                     TEEQKRRWLPKLCSGEMLGAFGLTEPEGGSDAGGTRTTAVRDEAAGEWVINGSKCFITN
+                     AGTDITGLVTVTAVTGRTPEGKPLISSIIIPSGTPGFTVAPAYSKVGWNASDTRELAFD
+                     GVRVPLANLVGEEGRGYAQFLRILDEGRIAISALATGLAQGCVDESVAYARQRHAFGRP
+                     IGANQSIQFKIADMEMRAHMARVGWRDAASRLVLGEPFKKQAALAKLYSSTVAVDNARD
+                     ATQIHGGYGFMNEYPVARMWRDSKILEIGEGTSEVQRMLIARELGLTG"
+     PFAM_domain     complement(15124..15570)
+                     /aSDomain="Acyl-CoA_dh_1"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF00441.27"
+                     /description="Acyl-CoA dehydrogenase, C-terminal domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18750_0020"
+                     /evalue="5.30E-47"
+                     /label="CRV15_RS18750"
+                     /locus_tag="CRV15_RS18750"
+                     /protein_end="384"
+                     /protein_start="235"
+                     /score="159.9"
+                     /tool="antismash"
+                     /translation="GRGYAQFLRILDEGRIAISALATGLAQGCVDESVAYARQRHAFGR
+                     PIGANQSIQFKIADMEMRAHMARVGWRDAASRLVLGEPFKKQAALAKLYSSTVAVDNAR
+                     DATQIHGGYGFMNEYPVARMWRDSKILEIGEGTSEVQRMLIAREL"
+     PFAM_domain     complement(15604..15906)
+                     /aSDomain="Acyl-CoA_dh_M"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF02770.22"
+                     /description="Acyl-CoA dehydrogenase, middle domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18750_0019"
+                     /evalue="5.90E-20"
+                     /label="CRV15_RS18750"
+                     /locus_tag="CRV15_RS18750"
+                     /protein_end="224"
+                     /protein_start="123"
+                     /score="71.4"
+                     /tool="antismash"
+                     /translation="AFGLTEPEGGSDAGGTRTTAVRDEAAGEWVINGSKCFITNAGTDI
+                     TGLVTVTAVTGRTPEGKPLISSIIIPSGTPGFTVAPAYSKVGWNASDTRELAFDGV"
+     PFAM_domain     complement(15916..16254)
+                     /aSDomain="Acyl-CoA_dh_N"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF02771.19"
+                     /description="Acyl-CoA dehydrogenase, N-terminal domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18750_0018"
+                     /evalue="6.40E-38"
+                     /label="CRV15_RS18750"
+                     /locus_tag="CRV15_RS18750"
+                     /protein_end="120"
+                     /protein_start="7"
+                     /score="130.0"
+                     /tool="antismash"
+                     /translation="TPEHEELRRTVEQFAHDVVAPAIGDLYERHEFPYGIVAEMGRMGL
+                     FGLPFPEEYGGMGGDFLALGIALEELARVDSSVAITLEAGVSLGAMPLYRFGTEEQKRR
+                     WLPKLCSGE"
+     gene            complement(16282..17259)
+                     /db_xref="GeneID:93731465"
+                     /locus_tag="CRV15_RS18755"
+                     /old_locus_tag="CRV15_18790"
+     CDS             complement(16282..17259)
+                     /codon_start=1
+                     /db_xref="GeneID:93731465"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) HMGL-like"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1271: 2-isopropylmalate synthase"
+                     /gene_kind="biosynthetic-additional"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003948168.1"
+                     /locus_tag="CRV15_RS18755"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18790"
+                     /product="hydroxymethylglutaryl-CoA lyase"
+                     /protein_id="WP_003958189.1"
+                     /sec_met_domain="HMGL-like (E-value: 2e-48, bitscore:
+                     155.5, seeds: 15, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MTETPEERAPAATGPAALPMRVPAPGLPSRVRIHEVGPRDGLQNE
+                     RAVVPTEVKAEFVHRLAAAGLTTIEATSLVRPEWVPQLADAERLYPLLGDLTGVELPVL
+                     VPNERGLDRAIALGVRRIAVFGSATESFARRNLNRSVDESLAMFAPVVERARAEGIAVR
+                     GYLSMCFGDPWEGPVPAGQVVSVARGLYGLGCTELSLGDTIGVATPGQVRALLTALGAA
+                     GVPLSALAVHFHDTYGQALANTLAALEHGVTTVDASAGGLGGCPYARSATGNLATEDLV
+                     WMLRGLGIETGVDLAGLAATSVWLAGRLGRPSPSRTVRALNPED"
+     PFAM_domain     complement(16354..17172)
+                     /aSDomain="HMGL-like"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF00682.22"
+                     /description="HMGL-like"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18755_0021"
+                     /evalue="1.30E-44"
+                     /label="CRV15_RS18755"
+                     /locus_tag="CRV15_RS18755"
+                     /protein_end="302"
+                     /protein_start="29"
+                     /score="152.8"
+                     /tool="antismash"
+                     /translation="RVRIHEVGPRDGLQNERAVVPTEVKAEFVHRLAAAGLTTIEATSL
+                     VRPEWVPQLADAERLYPLLGDLTGVELPVLVPNERGLDRAIALGVRRIAVFGSATESFA
+                     RRNLNRSVDESLAMFAPVVERARAEGIAVRGYLSMCFGDPWEGPVPAGQVVSVARGLYG
+                     LGCTELSLGDTIGVATPGQVRALLTALGAAGVPLSALAVHFHDTYGQALANTLAALEHG
+                     VTTVDASAGGLGGCPYARSATGNLATEDLVWMLRGLGIETGVDLAGLAATS"
+     gene            complement(17252..19204)
+                     /db_xref="GeneID:93731466"
+                     /locus_tag="CRV15_RS18760"
+                     /old_locus_tag="CRV15_18795"
+     CDS             complement(17252..19204)
+                     /GO_function="GO:0005524 - ATP binding [Evidence IEA];
+                     GO:0004075 - biotin carboxylase activity [Evidence IEA];
+                     GO:0016421 - CoA carboxylase activity [Evidence IEA];
+                     GO:0046872 - metal ion binding [Evidence IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731466"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) Dala_Dala_lig_C"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1090: acetyl-CoA carboxylase biotin carboxylase"
+                     /gene_kind="biosynthetic-additional"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958190.1"
+                     /locus_tag="CRV15_RS18760"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18795"
+                     /product="ATP-binding protein"
+                     /protein_id="WP_003958190.1"
+                     /sec_met_domain="Dala_Dala_lig_C (E-value: 5.4e-10,
+                     bitscore: 29.4, seeds: 12, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MTMFDTVLVANRGEIAVRVIRTLRALGIRSVAVHSDADAGARHVR
+                     EADTAVRIGPPPAADSYLRTDRILAAAARTGARAVHPGYGFLAENAAFARACEEAGLVF
+                     IGPPAGAIALMGDKIRAKETVRAAGVPVVPGSSGSGLSDAELADAARETGMPVLLKPSA
+                     GGGGKGMRLVRDAAALPEEIAAARREARASFGDDTLLVERWIDRPRHIEIQILADGHGN
+                     VVHLGERECSLQRRHQKIVEEAPSVLLTPGQRERMGAAAVDAARSCGYRGAGTVEFIVP
+                     GGAPDDHFFMEMNTRLQVEHPVTELVTGLDLVAWQLRVAAGERLSFGQDDIVLTGHAVE
+                     ARICAEDPARGFLPSGGTVLALAEPGGEGVRTDSGLSEGTEVSSLYDPMLAKVVAHGPD
+                     RATALRRLRAALAGTLTLGVPTNAGFLRRLLDLPEVVSGDLDTGLVEREAAGLVPRAVP
+                     DEVYAAAAALRLAALAPAPGPAGWTDPFSVPSGWRLGGTPAPPAFPLRVPGHEPVTVTA
+                     PAGHTVGPTSVSVVLDGVTHTFAHAGQWLGRDGDSWHVQDHDPVAALLGGAARAGADTL
+                     AAPMPGTVTVVKVAVGDTVAAGQGLLVVEAMKMEHVISAPHAGTVTELDVTAGTTVAMD
+                     QVLAVVTPREEAADD"
+     PFAM_domain     complement(17285..17482)
+                     /aSDomain="Biotin_lipoyl"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF00364.25"
+                     /description="Biotin-requiring enzyme"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18760_0025"
+                     /evalue="2.70E-18"
+                     /label="CRV15_RS18760"
+                     /locus_tag="CRV15_RS18760"
+                     /protein_end="640"
+                     /protein_start="574"
+                     /score="65.7"
+                     /tool="antismash"
+                     /translation="TLAAPMPGTVTVVKVAVGDTVAAGQGLLVVEAMKMEHVISAPHAG
+                     TVTELDVTAGTTVAMDQVLAV"
+     PFAM_domain     complement(17867..18187)
+                     /aSDomain="Biotin_carb_C"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF02785.22"
+                     /description="Biotin carboxylase C-terminal domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18760_0024"
+                     /evalue="9.00E-34"
+                     /label="CRV15_RS18760"
+                     /locus_tag="CRV15_RS18760"
+                     /protein_end="446"
+                     /protein_start="339"
+                     /score="115.9"
+                     /tool="antismash"
+                     /translation="EARICAEDPARGFLPSGGTVLALAEPGGEGVRTDSGLSEGTEVSS
+                     LYDPMLAKVVAHGPDRATALRRLRAALAGTLTLGVPTNAGFLRRLLDLPEVVSGDLDTG
+                     LVE"
+     PFAM_domain     complement(18227..18856)
+                     /aSDomain="CPSase_L_D2"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF02786.20"
+                     /description="Carbamoyl-phosphate synthase L chain, ATP
+                     binding domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18760_0023"
+                     /evalue="6.70E-75"
+                     /label="CRV15_RS18760"
+                     /locus_tag="CRV15_RS18760"
+                     /protein_end="326"
+                     /protein_start="116"
+                     /score="251.3"
+                     /tool="antismash"
+                     /translation="DKIRAKETVRAAGVPVVPGSSGSGLSDAELADAARETGMPVLLKP
+                     SAGGGGKGMRLVRDAAALPEEIAAARREARASFGDDTLLVERWIDRPRHIEIQILADGH
+                     GNVVHLGERECSLQRRHQKIVEEAPSVLLTPGQRERMGAAAVDAARSCGYRGAGTVEFI
+                     VPGGAPDDHFFMEMNTRLQVEHPVTELVTGLDLVAWQLRVAAGERLS"
+     PFAM_domain     complement(18872..19198)
+                     /aSDomain="Biotin_carb_N"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF00289.25"
+                     /description="Biotin carboxylase, N-terminal domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18760_0022"
+                     /evalue="9.90E-43"
+                     /label="CRV15_RS18760"
+                     /locus_tag="CRV15_RS18760"
+                     /protein_end="111"
+                     /protein_start="2"
+                     /score="145.3"
+                     /tool="antismash"
+                     /translation="MFDTVLVANRGEIAVRVIRTLRALGIRSVAVHSDADAGARHVREA
+                     DTAVRIGPPPAADSYLRTDRILAAAARTGARAVHPGYGFLAENAAFARACEEAGLVFIG
+                     PPAGA"
+     gene            complement(19269..20885)
+                     /db_xref="GeneID:93731467"
+                     /locus_tag="CRV15_RS18765"
+                     /old_locus_tag="CRV15_18800"
+     CDS             complement(19269..20885)
+                     /codon_start=1
+                     /db_xref="GeneID:93731467"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1059: acetyl-CoA carboxylase, carboxyl transferase,"
+                     /gene_kind="biosynthetic-additional"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_015577260.1"
+                     /locus_tag="CRV15_RS18765"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18800"
+                     /product="carboxyl transferase domain-containing protein"
+                     /protein_id="WP_003958191.1"
+                     /transl_table=11
+                     /translation="MQQAPVLTSAADPASPAWRAHEAAHRELAETLRRKLARARLGGGE
+                     KARARHTARGKLLPRDRVDALLDPGSPFLELAPLAADGMYEDQAPAAGVIAGIGRVSGR
+                     ETVIVANDATVKGGTYYPMTVKKHLRAQEIALENRLPCLYLVDSGGAFLPMQDEVFPDR
+                     DHFGRIFYHQARLSAAGIPQIAAVLGSCTAGGAYVPAMSDEAVIVRGQGTIFLGGPPLV
+                     KAATGEVVTAEELGGGEVHSRVSGVTDHLAENDAHALRIVRNIVATLPARGPLPWTVER
+                     AEEPKADPAGLYGAVPVDSRTPYDAREIIARITDGSRFQEFKAEFGQTLVTGFARLHGH
+                     PVGIVANNGILFAESAQKGAHFIEVCDQRGIPLIFLQNISGFMVGRAYEAGGIAKHGAK
+                     MVTAVACARVPKLTVVVGGSYGAGNYSMCGRAYSPRFLWMWPNAKISVMGGEQAASVLA
+                     TVKRDQIEARGEEWPAEDEEAFKAPVREQYARQGSAWYATARLWDDGVIDPLETRQVLG
+                     LALTACANAPLGEPRFGVFRM"
+     PFAM_domain     complement(19305..20735)
+                     /aSDomain="Carboxyl_trans"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF01039.25"
+                     /description="Carboxyl transferase domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18765_0026"
+                     /evalue="4.20E-150"
+                     /label="CRV15_RS18765"
+                     /locus_tag="CRV15_RS18765"
+                     /protein_end="527"
+                     /protein_start="50"
+                     /score="500.8"
+                     /tool="antismash"
+                     /translation="HTARGKLLPRDRVDALLDPGSPFLELAPLAADGMYEDQAPAAGVI
+                     AGIGRVSGRETVIVANDATVKGGTYYPMTVKKHLRAQEIALENRLPCLYLVDSGGAFLP
+                     MQDEVFPDRDHFGRIFYHQARLSAAGIPQIAAVLGSCTAGGAYVPAMSDEAVIVRGQGT
+                     IFLGGPPLVKAATGEVVTAEELGGGEVHSRVSGVTDHLAENDAHALRIVRNIVATLPAR
+                     GPLPWTVERAEEPKADPAGLYGAVPVDSRTPYDAREIIARITDGSRFQEFKAEFGQTLV
+                     TGFARLHGHPVGIVANNGILFAESAQKGAHFIEVCDQRGIPLIFLQNISGFMVGRAYEA
+                     GGIAKHGAKMVTAVACARVPKLTVVVGGSYGAGNYSMCGRAYSPRFLWMWPNAKISVMG
+                     GEQAASVLATVKRDQIEARGEEWPAEDEEAFKAPVREQYARQGSAWYATARLWDDGVID
+                     PLETRQVLGLALTACANAP"
+     gene            20978..21589
+                     /db_xref="GeneID:93731468"
+                     /locus_tag="CRV15_RS18770"
+                     /old_locus_tag="CRV15_18805"
+     CDS             20978..21589
+                     /GO_function="GO:0003677 - DNA binding [Evidence IEA]"
+                     /GO_process="GO:0006355 - regulation of DNA-templated
+                     transcription [Evidence IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731468"
+                     /gene_functions="regulatory (smcogs) SMCOG1057: TetR family
+                     transcriptional regulator"
+                     /gene_kind="regulatory"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958192.1"
+                     /locus_tag="CRV15_RS18770"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18805"
+                     /product="SACE_7040 family transcriptional regulator"
+                     /protein_id="WP_003958192.1"
+                     /transl_table=11
+                     /translation="MSTRTDAPTRREQILKAAARLFAERGFHGVGVDEIGAAVGISGPG
+                     LYRHFAGKDAMLAELLVGISDRLLSGGRLRVEESAADPAALLASLIDGHIDFALDDRPL
+                     ITLHDRELDRLRESDRKRVRQLQRQYAELWVTAVRRVHPEVPETEARAAVHAVFGLLNS
+                     TPHLGTGEDGADAAAARAATEELLRRLAHGAFASLARNGG"
+     PFAM_domain     21017..21157
+                     /aSDomain="TetR_N"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF00440.26"
+                     /description="Bacterial regulatory proteins, tetR family"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18770_0027"
+                     /evalue="1.80E-17"
+                     /label="CRV15_RS18770"
+                     /locus_tag="CRV15_RS18770"
+                     /protein_end="60"
+                     /protein_start="13"
+                     /score="63.0"
+                     /tool="antismash"
+                     /translation="ILKAAARLFAERGFHGVGVDEIGAAVGISGPGLYRHFAGKDAMLA
+                     EL"
+     PFAM_domain     21218..21472
+                     /aSDomain="TetR_C_24"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF17932.4"
+                     /description="Tetracyclin repressor-like, C-terminal
+                     domain"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18770_0028"
+                     /evalue="2.00E-08"
+                     /label="CRV15_RS18770"
+                     /locus_tag="CRV15_RS18770"
+                     /protein_end="165"
+                     /protein_start="80"
+                     /score="34.6"
+                     /tool="antismash"
+                     /translation="ADPAALLASLIDGHIDFALDDRPLITLHDRELDRLRESDRKRVRQ
+                     LQRQYAELWVTAVRRVHPEVPETEARAAVHAVFGLLNSTP"
+     gene            21708..22487
+                     /db_xref="GeneID:93731469"
+                     /locus_tag="CRV15_RS18775"
+                     /old_locus_tag="CRV15_18810"
+     CDS             21708..22487
+                     /codon_start=1
+                     /db_xref="GeneID:93731469"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_010070829.1"
+                     /locus_tag="CRV15_RS18775"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18810"
+                     /product="phosphatase"
+                     /protein_id="WP_009996258.1"
+                     /transl_table=11
+                     /translation="MPIPSRAALIDHLVRTRIAGDIATPRDNNLAHYRELANGNRHYWL
+                     GLELGDRWSDEQDVLAVMAERCGVNDDPGHRVGQDTIDPELTVAALERMAQRLRKAAEG
+                     RERVLLATGHPGGLLDVHRATADALRAAGCEIVRTPGGVVADEAMVFQFGDVAVLERGA
+                     TLWHTHSPAPMAAVLDALERAGRPLPHLVVADHGWAGCAGQRGLDAVGYADSNDPALFI
+                     GEAEGTVQVTVPLDDHVTDPRFYEPMTAYLLDAAGLL"
+     PFAM_domain     21732..22481
+                     /aSDomain="Phosphatase"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF15698.8"
+                     /description="Phosphatase"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18775_0029"
+                     /evalue="1.50E-113"
+                     /label="CRV15_RS18775"
+                     /locus_tag="CRV15_RS18775"
+                     /protein_end="258"
+                     /protein_start="8"
+                     /score="378.3"
+                     /tool="antismash"
+                     /translation="LIDHLVRTRIAGDIATPRDNNLAHYRELANGNRHYWLGLELGDRW
+                     SDEQDVLAVMAERCGVNDDPGHRVGQDTIDPELTVAALERMAQRLRKAAEGRERVLLAT
+                     GHPGGLLDVHRATADALRAAGCEIVRTPGGVVADEAMVFQFGDVAVLERGATLWHTHSP
+                     APMAAVLDALERAGRPLPHLVVADHGWAGCAGQRGLDAVGYADSNDPALFIGEAEGTVQ
+                     VTVPLDDHVTDPRFYEPMTAYLLDAAGL"
+     gene            22682..23869
+                     /db_xref="GeneID:93731470"
+                     /locus_tag="CRV15_RS18780"
+                     /old_locus_tag="CRV15_18815"
+     CDS             22682..23869
+                     /GO_function="GO:0020037 - heme binding [Evidence IEA];
+                     GO:0005506 - iron ion binding [Evidence IEA]; GO:0004497 -
+                     monooxygenase activity [Evidence IEA]; GO:0016705 -
+                     oxidoreductase activity, acting on paired donors, with
+                     incorporation or reduction of molecular oxygen [Evidence
+                     IEA]"
+                     /codon_start=1
+                     /db_xref="GeneID:93731470"
+                     /gene_functions="biosynthetic-additional
+                     (rule-based-clusters) p450"
+                     /gene_functions="biosynthetic-additional (smcogs)
+                     SMCOG1007: cytochrome P450"
+                     /gene_kind="biosynthetic-additional"
+                     /inference="COORDINATES: similar to AA
+                     sequence:RefSeq:WP_003958194.1"
+                     /locus_tag="CRV15_RS18780"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: Protein Homology."
+                     /old_locus_tag="CRV15_18815"
+                     /product="cytochrome P450"
+                     /protein_id="WP_003958194.1"
+                     /sec_met_domain="p450 (E-value: 6.4e-25, bitscore: 78.0,
+                     seeds: 50, tool: rule-based-clusters)"
+                     /transl_table=11
+                     /translation="MQQITVSDYPSAAFTGDPVPLPEEPVAQVRLPSGDTVWLVSGYDE
+                     VRIALAHPLLSRDVGKHGPRAGTGGAMGTSRWDVRTLQNDGAAHGELRRLAARPFTPRR
+                     VEGLRRRVQELTDGCLDAMEESGPPADLLGALAQPLPIAVIMELFAVPERDREDFVRWS
+                     DRIVTLFGITEQEVDDAHAAMRAYLDGLIAERRARPGDDLLSGWLTAQEGGDRLSDEEV
+                     NLLAQSVLIAGFETTVSAIGAGMWRLFQHPEQLAAVRADRGLLRGTVEEILRHQPMGLF
+                     FSMMVARGELELGGVTIRAGEAVMPLPHAANRDPARFADPHRFDIRRANTGHLGLGHGP
+                     HSCLGAALARIELEVAIGTLNRRFPGLRPVDTDLTALAWRGDRLVAGLAELRVTW"
+     PFAM_domain     23186..23773
+                     /aSDomain="p450"
+                     /aSTool="clusterhmmer"
+                     /database="35.0"
+                     /db_xref="PF00067.25"
+                     /description="Cytochrome P450"
+                     /detection="hmmscan"
+                     /domain_id="clusterhmmer_CRV15_RS18780_0030"
+                     /evalue="6.80E-22"
+                     /label="CRV15_RS18780"
+                     /locus_tag="CRV15_RS18780"
+                     /protein_end="364"
+                     /protein_start="168"
+                     /score="78.0"
+                     /tool="antismash"
+                     /translation="LFGITEQEVDDAHAAMRAYLDGLIAERRARPGDDLLSGWLTAQEG
+                     GDRLSDEEVNLLAQSVLIAGFETTVSAIGAGMWRLFQHPEQLAAVRADRGLLRGTVEEI
+                     LRHQPMGLFFSMMVARGELELGGVTIRAGEAVMPLPHAANRDPARFADPHRFDIRRANT
+                     GHLGLGHGPHSCLGAALARIELEVAIGTLNRRF"
+ORIGIN
+        1 ccgacggtcg accgtgctcg gttcctcgtt cctcggaacc tccgcgcgct ctccactttc
+       61 ggcacccgcg gcaccccttt ggctcactcg ccgcggggcg ggggccatcg cccggcccag
+      121 gagacagggg cccgctctcc gctcccggca cccgcggcac cgcttcggcc cactcgccgc
+      181 ggggcgaagg caaacgcccg gcccaagagc caggggcgcg ctcttcgctt tcggcacccg
+      241 cggcacccct tcggctcacc cgccgcaggg tcgaggcaaa cgcccggccc aggagacagg
+      301 ggcccgctct ccgctcccgg cggtcacgcg ccccatggcc cactcgccgc gggggaaccg
+      361 ccccgggcgg cgcgccgttc cgggggcgga ggggcgtcgg ctcgcgtacg gggctgtcgc
+      421 cggggttctg cttaaccccc gcgcaggagc ggcttaagcg caccctaaat ccgccggggc
+      481 gagtgaccta tgtctctttc gccgggatgc ccgtgggtat ggtgctggcg tatcccctcg
+      541 cagggtcagt acccggcccc cctcgggtgg acccgagcga atccccaccc cccaccggcg
+      601 cgtcccggtc ggccccaatc cgaccgggac gcgctgtttc cgtctccgtg ccggatcacg
+      661 cggcggtgaa ccggtgaacc ggtgaaccgc agaccccgta acatgccaag ggccccggtc
+      721 ttccgaccgg ggcccttggt ccatcagggt gagtgacggg actcgaaccc gcggcatcct
+      781 ggaccacaac caggtgctct accagctgag ctacacccac catgtccggt cgttttcccg
+      841 accggccgag aagaagtcta cagggtccgg gagggtgctc gcgccactct tttccggtgg
+      901 cccgcgcggg cgcccctccc gtccccgacg agcgtcactc cgcggggagc acgtgcttcg
+      961 ccgcgatcgt cctcgccgtc tccgagtccg gtccgggctg cagtacgaag accgcctccc
+     1021 ggtagtaccg cagctcggcg atcgactcgc ggatgtccgc gagcgcccgg tggttgccgg
+     1081 acttctccgg actgttgaag taggccctcg ggtaccagcg gcgggccagc tccttcaccg
+     1141 aggagacgtc cacgatccgg tagtggagcc agctctccag ggcgggcatg tcccgcgaca
+     1201 ggaagccgcg gtccgtgccc accgagttcc cgcacagcgg agccttcccc ggttccctca
+     1261 catgctcccg gatgtaggcg agcacccgct cctcggcgtc ggcgagcgtg gtgccgcccg
+     1321 ccagctcgtc gagcaggccc gaggcggtgt gcatctgccg caccacctcg ggcatggtcg
+     1381 cgagggccgc gtccgggggg cggatcacga tgtccacccc ttcgccgagc acattcagtt
+     1441 ccgagtcggt gaccagcgcg gccacctcga tgagtgcgtc gtccgtcagc gagagcccgg
+     1501 tcatctcgca gtcgatccac accatgcggt cgttcatgcg actaccttat ggcgcgctcc
+     1561 gctgcccggg caggctggga cgcccgtggc ccgccgcata ggcgccggac ggaggcttcc
+     1621 ccagctcagg agggacggac gagggcccgc ccggacctgc cgcggctgcc gccgtacgtc
+     1681 tcgcctggac cggtaccacc gagtccacca gtgacgccgg ggcggagtcg ccctggggcc
+     1741 tgcgcacccg gtaggccgcc cggtaggccg ccggggacga gccgagctgc ctgcggaagt
+     1801 gtccgcgcag cgccaccggc gaacggaagc cgcagcgccc cgcgacctcg tccacggagt
+     1861 agtccgacgt ctccaggagc cgctgcgcct ggagcacccg ctgagtgatc agccactgga
+     1921 gcggagcact gccggtgagt gagcggaatc gccggtcgaa cgtccgtcgg ctcatgtacg
+     1981 ccctggccgc cagcgtctcc acgtcgaact gctcgtgaag atgttccagc gcccaggaga
+     2041 cgacctcggc cagcgggtcc gacccgattt cctctggtaa agacctgtcc aggtagcgct
+     2101 cctgaccgcc gctgcgccgg ggcggtacga ccagcctgcg ggcgagcgcc ccggcggcct
+     2161 cggtgccgtg gtcggtgcgc acgatgtgca gacagaggtc gatgcccgcc gccgtgccgg
+     2221 ccgaggtgag cacatcgccg tcgtcgacga acagctcccg cggatcgaca tggacggacg
+     2281 gataccgctt ggccagcgtc ggcgcgtaca tccagtgcgt cgtcgcgggc ctgccgtcca
+     2341 gcagtccggc ggcggcgagg acgaacgccc ccgtgcacag tccgactatc cgcgctcctt
+     2401 cctcgtgcgc gcgacgcagc gcgtcgagcg cttccggcgg tggcggcgat gtgatggacc
+     2461 gccatgccgg tacgacgacc gtgcccgctc tgccgatggc ctccaggccg tacggtgcgg
+     2521 tcagttcgag accgccggtg gtccgcagcg gcccttcctc gcccgcgcac acgagcagtc
+     2581 ggtagcgagg aactccggcg tcctgacggt cgattccgaa caccgagagc gggatggaac
+     2641 tctcaaaaat ggggccgcca ctgaagagca gcacggcgac gacttcccgg cgccggcgcc
+     2701 ccgagagctt ccgtgccgcc tccggtgcgg cggagtcctg actcatgacg ctaagccccc
+     2761 ctcggtattc gcgtctcccc gttcgtttcg ggcctttcgc tcctgcacgt ttcccctcgg
+     2821 ttttgcacga gttacgagcc ttcgataccc aagatcgaat ctactgtgtc ccgtgacgcc
+     2881 gccgtgacaa gttcggcatg ccccgctatg tctccatgag aacttggcgc gaagcattcg
+     2941 atcacgaagc gttccactcg cgggccccgc agggaagtcc gcctcccgcg catggcccgt
+     3001 ccccataggg tgcgggggac gcctttgccc cttcccttcc aggtgacaag ggggtagtcc
+     3061 ggtcatttcc ccaagggatg ggtaccggcg cgaagttggc tgaaattata cgggtgcgag
+     3121 cgtgcgaatg ggtcagtcgc gcggggtgcg cccgcctccg tggcggcctg tgcggcgccg
+     3181 tgccggggtg tcacgtgtcc tgcggtggtg gccaccgggc ccggtgcgcc gtccggtccg
+     3241 tcccgttcgg ccggggtccg gcgggggagc ggcgccgccc ggggccgcgt gggcgccccg
+     3301 tccggcccgg cgctccgcgt accgcagcgc cgcccggcag gcggtggtca gggcggcgag
+     3361 cccgagtgcc gccgtcatgg cgtcgcccgc cgggtatccg tatccgacaa gggcgacggg
+     3421 gacgagcaga cagccgaagg ccgcccagcg caccagttcg cccacggggt cgccgggggc
+     3481 ggcgcggcgg ccggggcggg cggtggcgga gggcccgggc ggagcgtccc cggccgggcg
+     3541 cgcgggggcg gggcgggcac cgcgggcccg gccccggggg cggtgggacg ctggttcggg
+     3601 cacacgggct cctcgggcct cgggggtgac cgaggtgcca acgaggaatg gagccttccg
+     3661 gtcactgcgg cacggggtgc cgcgcgaggg ccgtcggggg gagccgaata cggccggacc
+     3721 gtgacgccgc cgcgcaggcc gccgccgtcc accggcccgg accggcggga ggggtgcgga
+     3781 cccgcctccg ggtgtgtgcg gctttgccac cgtgatcctt tctccggccg gatgcggacg
+     3841 ttctccgtcc gcccgcttcc agccgccgcg tcctttcccc gtccccttcc cggccgctcc
+     3901 gccgtggaat ccggccgcgc cccgccgtgt cgctgtgtgt gcgttcgtgt ccgtacggtg
+     3961 tccgtcctgg ccgggtcgcg tgtcgtttcc ggagccgggg tcagggactc catgccctcg
+     4021 acggcgcgcc gccccggccc cgggcggtgg ccgctcgccc gccccgggcc cggccgcgca
+     4081 ccggcccggc gggcgcaccc cgtccgggcg ccgtcggcgc actgtcccgg tgcgcccggt
+     4141 gatggccagg aaatcctgga tgtccggtgt gtcgtggtga aagcgcggtc gcgccgccgg
+     4201 agtcgggccg ggggccgcac cggagtggca ccggggtcgc gccggagcgc cgtcgacgcc
+     4261 gtgcgcgggc ggctgtagac gccatgcggc attgccatac ggcacgacct caggcatgct
+     4321 ccctgggacg cgcgattggg ccgagcggcc ctgggcagga gaggagtgtc gccgtaccct
+     4381 tacgggtaag ggacagggaa gatgattccc ggacacaaca gtctgtcgcc atgtcgatcc
+     4441 ctcaaccgag gactttcttc gccgagacac cgatggcagg tcacgagatc cccgaacccg
+     4501 cggaccgcaa gcagatcgcc gatcccacgg cggaactgcg ggcggcggaa gagtcacgcc
+     4561 atccctgcga ccccgccttc cggcacggcg tcgtggtcgg attcgacggt tcgacctcca
+     4621 gcgagcgcgc attggcctac gccattggca tggcccggcg ttccggttcc ggtctgatca
+     4681 tcgttcatgt cgccaaccgg ctgcccacca cggtctgggc ggggtgcgag ccgcccgtct
+     4741 tcgtcgatgt ccccgaccac cgcaccgagg tgctggggct ggagctggcc tgcgccgact
+     4801 atctcgccga ggtcccgtgg atcctggtgg agcgcggcgg ggacatctgc catgaactgg
+     4861 aggaagtcgg ccgggagtac tccgccgacg cgatcgtggt cggctccacc catggcatcg
+     4921 tgggccggat cttcggctcg gtcgcgggac ggctcgcccg gcgcgcccag cgccccgtcg
+     4981 tcgtcatccc ctgagcccgt tcaccctctg agtccgttca cccccgggcc cgtttccgcc
+     5041 cgttgagccc ggctctcccg gaagcccgtt cggccccgct cctgtgcgcc cgccggcccg
+     5101 gactgacgcc cggtcaactc cccccgcccc gcacggatgg ggggagtcga gcgggcccgt
+     5161 ccggtctact cgaccgtgac cgacttcgcc agattgcgcg gcttgtcgat gtcccggccc
+     5221 atcgccagcg ccgtgtggta cgcgaagagc tggagcggga tgcccatgag gatcgggtcc
+     5281 agctcgttct cgttcttcgg cacgacgatg gtgtggtccg ccttctcctg ctcccggtgg
+     5341 gccaccgcga ggatgcgccc gctgcgcgcc ttgatctcct ccagcgccgc ccggttcttc
+     5401 tccagcagat cgtcgtccgg cacgatcgcc accgtcggca gcgccggctc gatcagcgcc
+     5461 agcggaccgt gcttcagctc ggacgccggg tacgcctcgg cgtggatgta ggagatctcc
+     5521 ttcagcttca gcgacgcctc aagggccacc gggtagccgc gcacccggcc gatgaacatc
+     5581 atcgactggg ccccggcgta ctcctccgcc agcttcttga tgtcgtcctc ggcctggagg
+     5641 atctcggtga tctgctccgg cagcctgcgc agcccctcga tgatccgctt gccctcggcg
+     5701 acggagaggt cccggacgcg gccgaggtgc agtgcgagca gcgcgaaggc gacgaccgtg
+     5761 ttggtgaagc acttcgtgga gacgacgcag acctcgggcc cggcgtgcac ataggtgccg
+     5821 ccgtcggcct cgcgggcgat cgcggagccg accacgttga ccacgcccag cacccgggcg
+     5881 cccttgcgct tcagctcctg gacggcggcg agcacgtcat acgtctcgcc ggactgggag
+     5941 accgcgacat agagggtgtc ggggtccacg accgggttgc ggtagcggaa ctcggaggcg
+     6001 ggctcggcgt ccgccgggat acgggccagc gactcgatca gtccggcgcc gatcagtccg
+     6061 gcgtggtacg aggtgccgca gccgaggatc ttcacccggc ggatggagcg ggcctcgcgg
+     6121 gcgtccaggt tgagcccgcc caggtgcacg gtggagaagc ggtcgtcgat ccggccgcgc
+     6181 agcacccggt ccacagcgtc gggctgctcg cagatctcct tgtgcatata ggtgtcgtgg
+     6241 ccgcccatgt cgtacgactc ggcctcccac tccacggtgg tcggcgtggc ggtcgtggtc
+     6301 gagccctccg tggtgtacgt acggaagtcg tcggccttga gggtggccat ctcgccgtcg
+     6361 tcgagggtga cgatctggcg ggtgtgggcg accagcgcgg cgacgtcgga ggcgacgaac
+     6421 atctccttct cgccgatgcc caggaccacg ggggagccat tgcgggcgac cacgatgcgg
+     6481 tcgttgaagt cggcgtgcat cacggcgatg ccgtaggtgc cctcgaccac cttgagcgcg
+     6541 tgccggacct tctcctccag ggtctcggcg gcggagcggg cgatcagatg ggtcaggacc
+     6601 tcggtgtcgg tctcggaggc gaagacgacg ccctccgcct ccagccgggc gcgcagctcg
+     6661 gcggcgttgt cgatgatccc gttgtggacg acggcgacct cgccgccggt ggagaggtgg
+     6721 gggtgggcgt tctcgtcgct gggggcgccg tgggtggccc agcgggtgtg ggcgatgccg
+     6781 gtggtcccgg cgaagcgctt ggggacccgg gcctccaggt cgcggacccg gcccttggcc
+     6841 ttgaccatcc gcagtccgcc gccccggggg ccggtgatca ccagaccggc ggagtcgtac
+     6901 ccccggtact ccagccgctg gagcccttcc agcagcagcg gcgccacatc acgcttgccg
+     6961 atatatccga caattccgca cataagattc tgcccctccg tggatcatcg ccggatgatc
+     7021 cgtagctcgc tgaccgatcc atggccggaa gcgcccgagc cgcgccgcac cgggcggccc
+     7081 gcgccgttcc gccggatcgt ccgggccgtt tccggccgcc cggctcagcc gtagacgatg
+     7141 cggcgcaact gccggagcga cagctccgga ggcgccacgg cgcggtgcgg cagctcggcc
+     7201 gcgatccgct cgaagatctc cgcgttcgcc aggccgccgg actggagctc ccggtggcgg
+     7261 cggcgtacgt agtcctccgt gcgctcgtcg aagtacgcca gcacatccag caccacccgg
+     7321 gccgcctcgc cgcgccggag cgcggtactg cggaccagat ggtctatgag gtcgtcgtgc
+     7381 gacgtcgccg tcggcggcgt cgagggtggc acacgaccgg gccggtgttg ttcgagcact
+     7441 cgtagatact gcgggccgga tcgggggttg tgcaagattt ctgcccgatt ccgggcagga
+     7501 ttccgtctta gaggcgggtg aggatcgcct gtttggccgt ggcgaactca tcgtcggtga
+     7561 gcacaccgct gcggtgcagc tcccccagct cccgcagccg ccgcagcagg acgtcatgat
+     7621 cggcggcgtc ggccccggtg cccgcctcgg cggcctgggc ggcgggcagg accggcgtcg
+     7681 tgcccttggc gctcccgtac ggatgcggca gccgggccac cacggcggcg gcgaccagcg
+     7741 ccatcagcgg gtccttgcgg aagccccaca gctccacggc gtgcgggtcg tacttcggcg
+     7801 gggcggtcgt cgccgaccgg gtcacggtga agcgcagata accgttgtcg agcccggagg
+     7861 gcggcagcca ctcgaccgcc tccacgtcct ccaccaggat cgtccggggc ccgcccgacg
+     7921 ccttggactc ctgggtcttc cagttccacg aaagtctgat ctgctccccg tcgaaggaga
+     7981 ccgtgccgtc cccggcgccc acggtgatcg gcagcgaggg cccccgcagc agatagcggt
+     8041 ccaccgggtc ggcggggatc tgctccagca tcagcgcgtt ccgcacggcg tccacgaagt
+     8101 actcggcggt cccggtccgg tcgttctcga cggtcaggtg gtacgggtcc gagccgtcgg
+     8161 tcagattgct cccggtgatc tggagcagcg ggtcggcgcc gttgcgcagc cgcagccgca
+     8221 gccgccctct cttcttcccc ggctcgaacg acaccccggc gacggcagcc agcggcacgg
+     8281 ccagctcgcc gagcgtcttg cgcagcaggc tcaccccttt gtcggagccc ggcacgatgc
+     8341 gtaccgtctc tccgtcgaag gtccaggtgc cgtccttctg gatgatttct gccatgaagt
+     8401 gattctttca ccccatcggc cgatggggga tgctcccggc accggaacgc cggaacgccg
+     8461 gacggccgga gcaccggaca gccgggagcg gggggacggg cgcgcgtgag ggaccgttgt
+     8521 cacgcgcgcc cgccgtctca ggcgagcccc gccagggggt tcttgagggt gccgacgagc
+     8581 tggagggcgc cggccgggtc ggcgagatcc accatctggg cgttgttcct gagctggagc
+     8641 cggttgaggc aggagagccg gaactcctcg gcgaacaggt cgtactcggt gaaccggtcc
+     8701 gccaactggg gtacggactc ccggtacgac cggacgcact gggccaccgc gccccagaac
+     8761 tcctcctccg acagccgccc ttcaccgacg agcgccgccg cgaggaagcg gaagaagcag
+     8821 tcgaagacat ccgtgaagat cgacaggagc ttcatgtcct cggggacctc cacgcggatc
+     8881 cggtccacgg tgggcggcag caccgcgttc gggtccatga ccgcgatctc ctcggcgatg
+     8941 tccttgaaga tcgcccggct gaccgtgccg tccgcgccga gcacgaggat cacattctcc
+     9001 ccgtgcggca tgtagacgag gtcgtacgcg tagaagctgt gcagcaccgg ggtgaggtag
+     9061 gcgtgcagat agggccgcag ccactccacc gcgtccagcc ccgactcgtc gatcagcgcg
+     9121 cccgcgaagg aggcgccctc gtggtcggtg tggagcagcg aggccatcgt cgccagccgc
+     9181 tcgccctccg ccagggtggg caccgggctc tcccgccaga gcgcggcgag catcttccgg
+     9241 tacggggagt agcggtcggt ggcggcctcg tacgcgcggt ggtggtagcc gatggccgcc
+     9301 cgctcccgga tgatcgagaa acgggcctcc ttgaggatgt cgtcccgctc gatcaactgg
+     9361 gccagccagt cgttgatggc gggggtggcc ttcatgtagg cggccgagag tccgcgcatg
+     9421 aagcccatgt tcaggaccga catcgcggtc ttgacgtagt gcttctccgg tgcgctggtg
+     9481 ttgaagaagg tccggatgga ctgctgggcg agatagtcgt cgtcgccctc gccgagcagg
+     9541 accaggcgct gctgggccac ctcggcggcg aaggtgatgg agagtttgtt ccaccactgc
+     9601 caggggtgca ccggcagcag cagatactcg gccgggtcca gctccagggc cgtgagccgg
+     9661 gccgtgaagc gctcgcgggt ggcctcgttc agctcctggg cgacgagggt gtcgtagtcg
+     9721 aggccctcgc ccgaggtgaa cgcggcgtgg tcgcgccggg ccgccagcca gatcagccgg
+     9781 atcgggttcg ccgcctcggg ggcgtacgcg tggtactcgt gcaccccgaa gccgagccgc
+     9841 ccgttgttgg cgacgaagca ggggtggccc tcggtcatcc cggtctcgat ggcctggaag
+     9901 ccggagcggg ccagctcggc ggaggtcacc ggcttcttgg tgagcttgta ggcggtcccg
+     9961 gagacggtgg aggagatctc ctccagatag accgggagga tctgctcgct cagccccagg
+    10021 gaggtgcgca gctcggtgaa gaactccagc gcgtccagcg gcagcggggc gccgtcgcgg
+    10081 tgcctgctga cggaggcggc gtcgacctgc cagtggtcga gggcgaagcg gcgggcggtg
+    10141 aagcggtact cgaccgtccc gtcgtcgctg agcacacggt acgcgcggga cccggccgcc
+    10201 tcggccgccc cgtcggcgac ggcctcgggg gtgaggagcc gctcgtggga gaactcggcc
+    10261 agcgccttgc ggatgagctg acggccggca cgctcccaca gctcgggcgt gaggtgggtg
+    10321 acggcctcgg cggcgttcgt gccgctcatg ccctgcattc cgttcgctcc gtccgttccg
+    10381 ttgctgctgt tgctgccgtt gaacgcggtc atcgcgcggc cccccgtatc gcctcgctgt
+    10441 gcgcgaagtc ctcccgggtg cagacgctca gcgaggcgtc cttctccggc ttctcgatcg
+    10501 tgtcgaccac ggtgaacccg acatacgcgt tgagggcgtg cacggccgcg ttgcggacgt
+    10561 ccggctccac cacgacccgg cgggtcgcgg gatcggcgaa cagctcccgc atgacggcgg
+    10621 tgatcaccgc gcgggtgaag ccgtggacgg gggtgtcgct gggcgccacc aggaagtgca
+    10681 taccgacgtc gccgggctcg ggctcgtaca ggccgaccag ctccagatgg tgcgggtcgt
+    10741 accgttccat caggaagacg ggctccccgt cgagcagtcc gacgaacgcg tggtggtgct
+    10801 catgggcggt gatcgccgtg tactcgcgct cgacgtcctg gaggcgggcg tcctgcatca
+    10861 tccagaacgc ggccttcgga tgggtgaccc agccatggat cagcctcgcg tcggcggccg
+    10921 ggtcgagcgg ccgtaccgtg aggcggtcga cgagggcggt catacggcga actcctggaa
+    10981 cgcgatggac ttctcgacgg tgtagtactg cgagcccagc atctccccga tgatgtaggc
+    11041 gttgcggtag ggccccatgc ccaggtcggg cgaggtgatc gagtgggtgt ggacccccgc
+    11101 gttctggagg aagaccccgc gcccggtggt gtcgatcgca tagttgcgcg ccacgtcgaa
+    11161 gcggccctgc ccgtcccagc ggagccggtc gcggaccggc tccaggaagg cggggacggc
+    11221 gtacttgtag ccggtggcca ggatcaggcc ctcggtctcg atctcgtacg ccttgccctg
+    11281 ctcctcctgg cgcagcgcga gggtgtacac gccgtccgcg taccgggccc cggtcagcgc
+    11341 cgagttggtg agcaggcggg tcgggacggg ggccgcgatg ttcttctggt agagcaggtc
+    11401 gaagatggcg tcgatgagat cgccgtcgat gcccttgaag aggcccttct gtccgctctc
+    11461 cagccggtag cgggtctcct ccggcagggc gtggaagtag tcgatgtact ccggggaggt
+    11521 catctccagc gtcagcttgg tgtactccag cgggaagaac cgcggggagc gcgtcaccca
+    11581 gttgagccgg tagccgtgga cgtcgatctc ggagagcagg tcgtagtaga tctccgccgc
+    11641 gctctggccg ctgccgatca gggtgatcga cttcttccgc tggagctcct gcttgtggtc
+    11701 gaggtagcgg gagttgtgga ggaagtcgcc gccgaggccc tggcaggcgt cggggaggtg
+    11761 cggcggggtg ccggtgccga gcacgagccg gcgggcggtg aggacctcac cggcctcggt
+    11821 gcgcaccgtg tagacctcgg cggcctcgtc gtactccacc cgggtgacgg tggtgctgaa
+    11881 gcggatcgac gagagctgcg cggcggccca gcggcagtag tcgttgtact ccgtccgcag
+    11941 cgggtagaag ttttcccgga tgtagaagga gtagagccgt ccccggtcct tgaggtagtt
+    12001 gaggaaggag tacggcgagg tcggatcggc gagggtgacc agatcagaca tgaacggggt
+    12061 ctggaggtgg gccccttcga ggaacatgcc cgagtgccac tcgaagtccg gcttggactc
+    12121 caggaagaca ccgttcagtt cgtcgatggg ctcggtgagg caggcgaggc cgagattgaa
+    12181 gggcccgagc ccgataccga tgaagtcgaa gggctcgtta ggcgctgaca aggcgattct
+    12241 ctcccaggta ctgctcggcg tggccggcga tcagatcgag gacggcggcg atgtcggaga
+    12301 ccgtcgtctc ggggttgagg agggtgaact tcagatactg gcgaccgccg accttggtcc
+    12361 cggccaccac ggcctcgccg gaggcgaaga gcgccttgcg ggcgtagagg ttggcccggt
+    12421 cgatctcggc ggggtcggtg acggcctcgg ggatgtagcg gtagaccagg gtggacagcg
+    12481 aggggcggac cacgacgtcg taacgggggt cggcggccag cagctcccag ccctcggcgg
+    12541 ccaggtcgca gacctcgtcg aagagtccgc cgacaccgtc cgcgcccatc acccgcaggg
+    12601 tcagccacag cttcagggcg tcgaagcggc gggtggtctg gagggacttg tcgacctggt
+    12661 tggggatctt ctcctcgacg gtgcgccggg ggttgaggta gtccgcgtag taggtggcgt
+    12721 gccgcagggt ggcgctgtcg cgcaccagca gggcggagga actgaccggc tggaagaagg
+    12781 acttgtggta gtcgacggtg acggagtcgg cgcgctcgat gccgtccagg aggtggcggc
+    12841 gggcgggcga ggcgagcagt ccgcagccgt aggcggcgtc gacgtgcatc caggtcccgt
+    12901 ggcgctccgc cagctcggcg atctcctcca gcgggtcgat ggagccgaag tcggtggtgc
+    12961 ccgcggtggc gacgatcgcc atcgggacca gcccctcacg ggcgcacagc tccagctcgg
+    13021 cggcgagcag gacggtctgc atccgcttgt cccggtcgac ggggaccgag acgacggcgt
+    13081 cggggccgag gcccagcagt ttcgcggact tctggacgct gaagtggctg cactcggagg
+    13141 cgaagatgcg cagtctgccc gggtcggcgg ccctggcctc ctcacgggcg agcagcagcg
+    13201 cctggaggtt ggactgggag ccgccggagg tgaagacgcc gtcggcggcg ccgccgaggc
+    13261 cgatccgccc ggcggtccag tcgatcagcc ggcgctcgat cagggtgccg cccgcgctct
+    13321 ggtcccaggt gtccagcgag gagttgacgg cggcgagcac ggcctcgccg aggacggcgg
+    13381 ggatgacgac cgggcagttg aggtgggcca ggtagcgcgg gtggtggaag tagaccgcgt
+    13441 cccgcagata gatctgttcc agctcgtcca gggcggagga ggtgtcgccg aggggccggt
+    13501 cgaggtcgac ggccgagatc tcgggcgcga gttcctccgg ggtgatgccg gtgaacggcc
+    13561 gccgggtcgt ggcgaatcga ttcgccaccc gctcgacgcc ttctgtcacg gcgcgccggt
+    13621 agacctccgc cgtgccgtcg ttgaggagct gcgagcgcat gcgatgccct tctgggtgtg
+    13681 ggggatcagg ccgtccgccg cggacagggg gatggggcgg aacgacctca actgaggtta
+    13741 gcctaaccta atttccaatg ccaccccgag ggcgtccccg gtcgggcaat tcctggccgg
+    13801 gccggtggaa gggcaggtca ggggcggtcg gacggcatgg ggagagagcg cccgtgccgg
+    13861 acggcggggc tgaacgagct gatgtggggg ggcggtgggg aggccccggg cgcttgggcc
+    13921 gggaggagcc gggcgcccgg acgggagggc cgcgggtgcc ccggggcggc cctcgccgtc
+    13981 ggcggaccgc tcgcgcggcc cgtccgctca gccctcgtcg tcggtggcgg gccgctcccg
+    14041 cagcccgtcc tcgctcaccc cgcgcttcca gtagccgacg aaggtgatcc ggcggcggtc
+    14101 gaagccgcgc tcgcccacca gatggcggcg gagcgccttc atggtgccgg actcgcccgc
+    14161 gagccaggtg tacggagtgc cgccgggcag ttcggcggcg gcgatcgcgt ccaccgcgga
+    14221 cggcgccccc tcgtcccgca ccagccaggt gatctcgacc tcgcccgcgg tggcgaactc
+    14281 cagccggtca ccggcgtgcg ggacctccag ccagagcctg gcccgcgtcc cggcgggcag
+    14341 ccagtcgagg attccgccga cggcgggcag cgcggtctcg tcgccccaca tcagcagcca
+    14401 gtcggtgtcc gcggggggtt ggcagcgcac cgagccgttg tcggcggcgg tcgggccgag
+    14461 caccatcacc cggtcgccgg gcgcggcggc gagcgcccag cggcaggccg ggccgccgtc
+    14521 ctcgtgcacc gcgaagtcga tgtccacctc gacgggcccg ccctcggggc ggcgctgctc
+    14581 gcgcacggtg tacgagcgca tgaccgcccg gacgccggcg gggagcgccc gccaggcggc
+    14641 gaaggtggcg cggtagcccg ccgggtccac cgggaccacc ggcgcgtcct ggcccgggtg
+    14701 cgggaggaag agcgagaggg actggtcccg gccgcccgcg tggaagtcct tcagctcgtc
+    14761 gtcgccgggg aagccgtgga acgtgacgcg caccagggag ggggagagcc gcacggcccg
+    14821 gtccacctgg agggagaagt agcggaacgg gatcgcgggc tcggccgtgg tggacatggg
+    14881 caggcgacct tcttctgtca tacgggcggc gggagcccgt ggagcaggat gggaaatagg
+    14941 ttagcctaac ctcatttcga tcttctatag gggggcggga cggagtccgc gccgcccggg
+    15001 tgcgcccccg ggtgcgcgga cggccccggc cgtccccctg aggcggtccg gggccggggg
+    15061 cggataccgc cggtgccgcc gggccccgga cggtgccgcc ccgtgccgtc agcccgtgag
+    15121 ccccaactcg cgggcgatca gcatccgctg gacctcgctc gtcccctcgc cgatctccag
+    15181 gatcttggag tcccgccaca tccgggccac ggggtactcg ttcatgaagc cgtagccgcc
+    15241 gtggatctgg gtggcgtccc gggcgttgtc gacggcgacc gtggacgagt acagcttcgc
+    15301 cagcgccgcc tgcttcttga agggctcgcc cagcaccagc cgggaggccg cgtcccgcca
+    15361 gccgacccgg gccatgtgcg cccgcatctc catgtcggcg atcttgaact ggatggactg
+    15421 gttggcgccg atcgggcggc cgaaggcgtg gcgctgcctc gcgtacgcca ccgactcgtc
+    15481 cacacagccc tgggccaggc ccgtcgccag cgcggagatg gcgatcctgc cctcgtccag
+    15541 gatgcgcagg aactgcgcgt acccccggcc ctcctcgccg accaggttcg cgagcggtac
+    15601 ccgtaccccg tcgaaggcca gctcgcgggt gtcggacgcg ttccagccga ccttggagta
+    15661 cgcgggggcc acggtgaagc cgggggtgcc cgacgggatg atgatcgagg agatcagcgg
+    15721 cttgccctcg ggggtgcggc cggtgacggc ggtgacggtc accagccccg tgatgtccgt
+    15781 cccggcgttg gtgatgaagc acttggagcc gttgatcacc cattcgcccg ccgcctcgtc
+    15841 gcgcacggcg gtggtccggg taccgcccgc gtcggagccg ccctccggct cggtcagccc
+    15901 gaaggcgccg agcatctcgc ccgagcagag cttcggcagc caccgccgct tctgctcctc
+    15961 cgtgccgaag cggtagaggg gcatcgcgcc gagcgagacc ccggcctcca gggtgatggc
+    16021 gacggacgag tccacccgtg ccagctcctc cagggcgatg ccgagcgcga ggaagtcgcc
+    16081 gcccatcccg ccgtactcct ccgggaaggg cagtccgaac agccccatcc ggcccatctc
+    16141 ggccacgatg ccgtagggga actcatggcg ctcgtagagg tcgccgatgg cgggggcgac
+    16201 cacgtcgtgc gcgaactgct cgacggtgcg gcgcagttcc tcgtgctccg gtgtgagccg
+    16261 gtggtccagt ggcatggcga ttcagtcctc ggggttcagg gcgcggacgg tacgggaggg
+    16321 gctggggcgg cccagccgcc ccgcgagcca gacgctggtg gcggcgagcc cggccaggtc
+    16381 gacaccggtc tcgatgccga ggccccggag catccacacc aggtcctcgg tggcgaggtt
+    16441 cccggtggcg ctcctcgcgt acgggcagcc gcccaggccg cccgccgacg cgtccacggt
+    16501 ggtgacgccg tgctccagcg cggccagggt gttggccagc gcctggccgt aggtgtcgtg
+    16561 gaagtgcacg gcgagcgcgg acaggggcac ccccgccgcg ccgagcgcgg tcagcagggc
+    16621 gcgcacctgg cccggggtgg cgaccccgat ggtgtcgccg agggacagct ccgtacagcc
+    16681 cagcccgtac agcccgcgcg cgacggagac cacctgtccg gccgggaccg ggccctccca
+    16741 ggggtcgccg aagcacatcg acagatagcc gcgcaccgcg atcccctcgg cccgggcgcg
+    16801 ctcgaccacc ggggcgaaca tggccagcga ctcgtccacg ctccggttga ggttgcggcg
+    16861 ggcgaaggac tcggtggccg agccgaagac ggcgatccgg cgcacaccga gggcgatggc
+    16921 ccggtccaga ccccgttcgt tcgggacaag gacggggagt tccacgccgg tgaggtcgcc
+    16981 gagcagcgga tagagccgct ccgcgtcggc gagctggggc acccactcgg ggcgcaccag
+    17041 gctcgtcgcc tcgatggtgg tgagtccggc ggcggcgagg cggtgcacga actcggcctt
+    17101 gacctcggtg gggaccacgg cccgttcgtt ctggaggccg tcgcgggggc cgacctcgtg
+    17161 gatgcgcacc cgggacggca gcccgggggc ggggacccgc atcggcagcg cggcggggcc
+    17221 cgtggcggcg ggcgccctct cctcgggtgt ctcagtcatc ggccgcctcc tcccgggggg
+    17281 tgaccacggc gaggacctgg tccatggcga ccgtggtccc ggcggtgacg tccagctcgg
+    17341 tcacggtccc cgcgtgcggg gcggagatga cgtgctccat cttcatcgcc tccaccacca
+    17401 gcaggccctg cccggcggcg acggtgtccc cgacggccac cttgaccacg gtgaccgtgc
+    17461 ccggcatggg cgccgcgagg gtgtcggccc cggcgcgggc cgcgccgccg agcagcgcgg
+    17521 cgaccgggtc gtggtcctgg acgtgccagg agtcgccgtc ccggccgagc cactgcccgg
+    17581 cgtgggcgaa ggtgtgggtg accccgtcca ggacgacgct caccgacgtg gggccgacgg
+    17641 tgtgcccggc gggcgcggtg accgtcaccg gctcgtggcc cgggacccgc agcgggaagg
+    17701 cgggcggcgc gggggtgccg cccagccgcc agccggaggg gaccgagaag gggtccgtcc
+    17761 accccgccgg gccgggcgcg ggggcgagcg cggccagccg gagcgcggcg gccgccgcgt
+    17821 agacctcgtc cgggacggcc ctcgggacga gcccggcggc ctcgcgctcc accagaccgg
+    17881 tgtccaggtc cccggagacg acctccggga ggtcgaggag acggcgcagg aagcccgcgt
+    17941 tcgtgggcac gccgagggtg agggtcccgg cgagcgcggc ccgcagccgg cgcagcgcgg
+    18001 tggcgcggtc ggggccgtgc gcgacgacct tggccagcat cgggtcgtac aggctggaga
+    18061 cctcggtgcc ctcgctcagg ccggagtcgg tgcgcacccc ctcaccgccg ggctcggcca
+    18121 gggcgaggac ggtgccgccg gaggggagga agccgcgcgc ggggtcctcg gcgcagatcc
+    18181 gggcctcgac ggcgtgcccg gtcaggacga tgtcgtcctg gccgaaggag agccgttccc
+    18241 cggccgcgac ccggagctgc caggcgacca ggtcgagccc ggtgaccagc tcggtgacgg
+    18301 ggtgctcgac ctggagccgg gtgttcatct ccatgaagaa gtggtcgtcc ggggcgccgc
+    18361 cggggacgat gaactcgacc gtgcccgcgc cccggtagcc gcaggagcgg gccgcgtcga
+    18421 cggccgccgc gcccatccgt tcgcgctgcc ccggtgtcag cagcacgctc ggggcctcct
+    18481 cgacgatctt ctgatggcgg cgctggaggg agcactcgcg ctcgccgagg tggaccacgt
+    18541 tcccgtggcc gtcggcgagg atctggatct cgatatggcg ggggcggtcg atccaccgct
+    18601 cgaccagcag ggtgtcgtcg ccgaaggagg cgcgggcctc gcgccgggcg gcggcgatct
+    18661 cctcggggag cgcggcggcg tcacggacga gccgcatgcc cttgccgccg ccgcccgccg
+    18721 agggcttgag cagcaccggc atcccggtct cccgggccgc gtcggcgagt tccgcgtcgc
+    18781 tcagaccgct gcccgaggag ccggggacga ccgggacccc ggccgcgcgg acggtctcct
+    18841 tggcgcggat cttgtcgccc atcagcgcga tggctccggc gggcggcccg atgaagacga
+    18901 gtcccgcctc ctcgcaggcg cgcgcgaagg cggcgttctc cgcgaggaag ccgtagccgg
+    18961 ggtggaccgc ccgcgcgccg gtgcgggcgg cggcggcgag aatccgatcg gtgcgcagat
+    19021 agctgtcggc ggcgggcggc gggccgatcc gtacggcggt gtcggcctcg cggacatgcc
+    19081 gggccccggc gtccgcgtcg ctgtggacgg cgaccgagcg aatcccgagg gcccgcaggg
+    19141 tgcggatgac ccggacggcg atctcgcccc ggttggccac caggaccgtg tcgaacatcg
+    19201 tcatggcgct cccctcacac cgctcacacc tctcacatca ctcatgtcct tcacgcccct
+    19261 cacgcccctc acatccggaa gacgccgaac cggggttcac ccaggggggc gttggcacag
+    19321 gcggtcaggg ccagccccag gacctggcgg gtctccagcg ggtcgatcac cccgtcgtcc
+    19381 cagagccggg cggtggcgta ccaggcgctg ccctgccgtg cgtactgctc gcggacgggc
+    19441 gccttgaacg cctcctcgtc ctcggcgggc cactcctcgc cgcgcgcctc gatctggtcc
+    19501 cgtttgacgg tggcgaggac ggaggcggcc tgctcaccgc ccatgacgga gatcttggcg
+    19561 ttgggccaca tccacaggaa ccggggggag taggcccggc cgcacatgga gtagttgccc
+    19621 gcgccgtagg agccgccgac gacgacggtc agcttgggca cccgggcgca ggcgacggcg
+    19681 gtgaccatct tggcgccgtg cttggcgatg ccgcccgcct cgtaggcccg gccgaccatg
+    19741 aagccggaga tgttctggag gaagatcagc gggatgccgc gctggtcgca cacctcgatg
+    19801 aagtgcgcgc ccttctgggc ggactcggcg aacaggatgc cgttgttggc gacgatcccg
+    19861 acggggtggc cgtgcagccg ggcgaagccg gtgaccaggg tctgcccgaa ctcggccttg
+    19921 aactcctgga atcgggagcc gtcggtgatc cgcgcgatga tctcgcgggc gtcgtagggg
+    19981 gtgcgggagt cgaccggcac cgccccgtac agccccgccg ggtcggcctt cggctcctcg
+    20041 gcccgctcca cggtccacgg gagcgggccg cgcgcgggga gggtggcgac gatgttccgg
+    20101 acgatccgca gcgcgtgcgc gtcgttctcg gcgagatggt cggtgacgcc ggagacccgg
+    20161 gagtgcacct cgccgccgcc cagctcctcg gcggtgacga cctcaccggt cgcggccttc
+    20221 accaggggcg ggccgcccag gaagatcgtc ccctggccgc ggacgatcac ggcctcgtcg
+    20281 ctcatcgcgg ggacgtaggc gccgcccgcc gtgcaggagc cgaggacggc cgcgatctgc
+    20341 gggataccgg cggcggagag ccgggcctgg tggtagaaga tccgtccgaa gtggtcccgg
+    20401 tcggggaaga cctcgtcctg catcggcagg aaggccccgc cggagtcgac gagatagaga
+    20461 caggggagac ggttctccag cgcgatctcc tgggcgcgga ggtgcttctt caccgtcatc
+    20521 ggatagtagg tgccgccctt gacggtggcg tcattggcga cgatcaccgt ctcgcgcccg
+    20581 ctgacccggc cgatgcccgc gatcaccccg gcggccgggg cctggtcctc gtacatcccg
+    20641 tcggcggcga gcggggccag ctccaggaag ggggagccgg ggtcgagcag ggcgtccacc
+    20701 cggtcgcggg ggaggagctt gccccgggcg gtgtggcggg cgcgggcctt ctcgccgccg
+    20761 ccgagccggg cccgggccag cttgcggcgc agggtttcgg ccagctcccg gtgggcggcc
+    20821 tcatgggccc gccaggccgg ggacgcgggg tccgccgcgc tggtgagcac gggtgcctgc
+    20881 tgcatcgtgt cactcctgtg ggtcactcct gttaatgagc gttaacgcgc ctcttcaggt
+    20941 taacgatcgc taacaggctt gtctagaatc ggattccatg agcaccagga cggacgcgcc
+    21001 cacacgacgc gaacagatcc tcaaggcggc tgcccggctc ttcgccgagc gtggattcca
+    21061 cggggtcggc gtcgacgaga taggggccgc cgtcgggatc agcggacccg ggctctaccg
+    21121 gcacttcgcg ggcaaggacg cgatgctggc ggagctgctg gtggggatca gcgaccggct
+    21181 gctcagcggc ggcaggctgc gggtggagga gtcggccgcc gacccggccg cgctgctcgc
+    21241 ctcgctgatc gacgggcaca tcgacttcgc gctggacgac cggccgctga tcaccctgca
+    21301 cgaccgggag ctggaccggc tgcgggagag cgaccgcaag cgggtgcggc agctccagcg
+    21361 gcagtacgcg gagctgtggg tgacggcggt gcggcgggtg caccccgagg tcccggagac
+    21421 cgaggcgcgg gcggccgtgc acgcggtctt cgggctgctg aactccaccc cgcacctggg
+    21481 gacgggggag gacggcgccg acgcggcggc ggcgcgggcc gcgacggagg aactgctgcg
+    21541 gaggctggcg cacggggcgt tcgcgtcgct ggcgcggaac gggggctgag acggggccga
+    21601 ggcgggggcc tggacagggg gctgagacgg gggctgagac ggggccgggg cgggggctga
+    21661 ggcggaacgg cggcacggtc cgtggccgtg acggcacaat gggccccatg ccgataccga
+    21721 gccgtgcagc cctgatcgac catctcgtcc gcacccgtat cgccggagac atcgccaccc
+    21781 cgcgcgacaa caacctcgcc cactaccgcg agctggccaa cggcaaccgc cactactggc
+    21841 tgggcctgga gctgggcgac cgctggagcg acgagcagga cgtcctggcc gtgatggccg
+    21901 agcgctgcgg ggtgaacgac gaccccgggc accgcgtcgg ccaggacacc atcgaccccg
+    21961 aactgacggt ggccgcgctg gagcggatgg cccagcggct ccgcaaggcc gccgaggggc
+    22021 gggagcgggt cctgctcgcc accgggcacc ccggcgggct gctcgacgtc caccgggcga
+    22081 cggcggacgc cctgcgcgcg gcgggctgcg agatcgtccg gactcccggc ggcgtcgtcg
+    22141 ccgacgaggc gatggtcttc cagttcggcg atgtggccgt gctggagcgg ggcgccaccc
+    22201 tctggcacac ccactccccg gccccgatgg ccgccgtgct cgacgcgctg gagcgcgccg
+    22261 gccggcccct gccccacctg gtcgtcgccg atcacggctg ggcgggctgc gcggggcagc
+    22321 gcgggctgga cgcggtgggg tacgccgact ccaacgaccc ggcgctcttc atcggcgagg
+    22381 ccgaggggac cgtccaggtg acggtgccgc tggacgacca tgtgaccgat ccgaggttct
+    22441 acgagccgat gacggcgtat ctgctggacg cggcgggact gctctgaggc ccggcggagc
+    22501 cgtgccggga cacggccggg ctgctgtggg gcgccggtgg gctgctgcgg aacgcggcgg
+    22561 gaccgctccg gggcgggccg tccccgttcc cgatggtgtt cgtgtatgtg aacaatctcc
+    22621 cggtctgtga accgggagag ctccgggccc gtggctgcgg gcagagaatc gaggaggtcc
+    22681 catgcagcag atcactgtgt ccgactatcc ctccgccgcc ttcacgggcg acccggtccc
+    22741 actgcccgag gagccggtgg cccaggtgcg tctgcccagc ggtgacaccg tctggctggt
+    22801 gagcggatac gacgaggtac ggatcgcgct cgcgcacccc ctgctctccc gggacgtggg
+    22861 caagcacggg ccccgcgccg gaacgggcgg ggcgatgggc acgtcccgct gggacgtgcg
+    22921 caccctccag aacgacgggg cggcccacgg cgagctgcgg aggctggccg cccggccgtt
+    22981 caccccgcgc cgggtcgagg ggctgcggcg gcgggtgcag gagctgaccg acggctgcct
+    23041 cgacgcgatg gaggagtccg gcccgcccgc cgacctcctc ggcgccctgg cgcagccgct
+    23101 gccgatcgcc gtgatcatgg agctgttcgc ggtgcccgag cgggaccggg aggacttcgt
+    23161 ccgctggtcc gaccggatcg tgacgctgtt cggcatcacg gagcaggagg tcgacgacgc
+    23221 ccatgccgcg atgcgcgcgt acctggacgg gctgatcgcg gagcgccgcg cccggccggg
+    23281 cgacgacctg ctcagcggct ggctgacggc gcaggagggc ggcgaccggc tcagcgacga
+    23341 ggaggtgaac ctcctggcgc agtccgttct catcgccggt ttcgagacga cggtcagcgc
+    23401 gatcggcgcg ggcatgtggc ggctgttcca gcacccggag cagctcgcgg cggtgcgggc
+    23461 ggatcggggg ctgctgcggg gcacggtcga ggagatcctg cgccatcagc cgatggggct
+    23521 cttcttcagc atgatggtcg cccggggcga gctggagctg ggcggggtga cgatccgcgc
+    23581 gggcgaggcg gtcatgccgc tgccgcacgc cgccaaccgg gacccggccc gcttcgccga
+    23641 cccgcaccgg ttcgacatcc gccgtgcgaa caccggccat ctcggtctgg gccacggccc
+    23701 ccactcctgc ctcggcgccg ccctcgcccg gatcgaactg gaggtggcga tcggcaccct
+    23761 caaccgccgc ttccccggcc tccgccccgt cgacaccgac ctcaccgccc tcgcctggcg
+    23821 cggcgaccgg ctggtggccg gtctcgcgga gctgcgggtg acctggtgag gcgaccgggt
+    23881 ggccccgcct gaccgggcca cccggtgaaa agccgtcccc cggcggagca ccggccgccg
+    23941 ggggaccgtc cgctgcccgg ggacgggccc cgggccggtt cgtgcggggt ggaggacgcg
+    24001 g
+//

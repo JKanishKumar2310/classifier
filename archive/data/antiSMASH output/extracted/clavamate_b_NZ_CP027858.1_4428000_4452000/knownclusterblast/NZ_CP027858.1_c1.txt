@@ -1,0 +1,290 @@
+ClusterBlast scores for NZ_CP027858.1
+
+Table of genes, locations, strands and annotations of query cluster:
+CRV15_RS18690	934	1537	-	oligoribonuclease	
+CRV15_RS18695	1546	2746	-	helix-turn-helix domain-containing protein	
+CRV15_RS18700	3132	3603	-	DHH family phosphoesterase	
+CRV15_RS18705	4472	4994	+	universal stress protein	
+CRV15_RS18710	5165	6983	-	glutamine--fructose-6-phosphate transaminase (isomerizing)	
+CRV15_RS18715	7124	7412	-	hypothetical protein	
+CRV15_RS18720	7507	8395	-	DUF4429 domain-containing protein	
+CRV15_RS18725	8537	10358	-	IucA/IucC family protein	
+CRV15_RS18730	10408	10963	-	GNAT family N-acetyltransferase	
+CRV15_RS18735	10959	12231	-	lysine N(6)-hydroxylase/L-ornithine N(5)-oxygenase family protein	
+CRV15_RS18740	12217	13660	-	pyridoxal phosphate-dependent decarboxylase family protein	
+CRV15_RS18745	14007	14877	-	siderophore-interacting protein	
+CRV15_RS18750	15108	16275	-	acyl-CoA dehydrogenase family protein	
+CRV15_RS18755	16281	17259	-	hydroxymethylglutaryl-CoA lyase	
+CRV15_RS18760	17251	19204	-	ATP-binding protein	
+CRV15_RS18765	19268	20885	-	carboxyl transferase domain-containing protein	
+CRV15_RS18770	20977	21589	+	SACE_7040 family transcriptional regulator	
+CRV15_RS18775	21707	22487	+	phosphatase	
+CRV15_RS18780	22681	23869	+	cytochrome P450	
+
+
+Significant hits: 
+1. BGC0000941.3	desferrioxamin B
+2. BGC0000940.5	desferrioxamin B/desferrioxamine E
+3. BGC0001453.5	desferrioxamine
+4. BGC0002305.2	legonoxamine A/desferrioxamine B/legonoxamine B
+5. BGC0001478.5	desferrioxamine E
+6. BGC0002690.2	FW0622
+7. BGC0001870.3	putrebactin/avaroferrin
+8. BGC0001572.3	desferrioxamine E
+9. BGC0002620.2	fulvivirgamide A2/fulvivirgamide B2/fulvivirgamide B3/fulvivirgamide B4
+10. BGC0002284.3	corynecin III/corynecin I/corynecin II
+11. BGC0001531.5	bisucaberin B
+12. BGC0002464.3	alcaligin
+13. BGC0000407.5	plipastatin
+14. BGC0001095.5	fengycin
+15. BGC0001103.5	mycosubtilin
+
+
+Details:
+
+>>
+1. BGC0000941.3
+Source: desferrioxamin B
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2909.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	SGR_4747	74	885	98.67986798679867	0.0
+CRV15_RS18730	SGR_4748	72	253	93.47826086956522	8.5e-87
+CRV15_RS18735	SGR_4749	83	728	100.47281323877068	1.32e-266
+CRV15_RS18740	SGR_4750	80	747	99.375	3.63e-272
+CRV15_RS18745	SGR_4751	55	296	98.26989619377161	3.13e-100
+
+
+
+>>
+2. BGC0000940.5
+Source: desferrioxamin B/desferrioxamine E
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2893.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	CAB87222.1	74	883	98.34983498349835	0.0
+CRV15_RS18730	CAB87221.1	73	255	94.02173913043478	1.77e-87
+CRV15_RS18735	CAB87220.1	80	697	97.63593380614657	9.12e-255
+CRV15_RS18740	CAB87219.1	83	778	98.95833333333334	1.57e-284
+CRV15_RS18745	CAB87218.1	55	280	93.07958477508652	4.5e-94
+
+
+
+>>
+3. BGC0001453.5
+Source: desferrioxamine
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2750.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	desaD	73	872	98.51485148514851	9.32e-318
+CRV15_RS18730	desaC	73	253	94.02173913043478	1.4e-86
+CRV15_RS18735	desaB	76	659	99.52718676122932	2.03e-239
+CRV15_RS18740	desaA	82	776	98.95833333333334	1.29e-283
+CRV15_RS18745	desaF	52	190	65.39792387543253	3.44e-60
+
+
+
+>>
+4. BGC0002305.2
+Source: legonoxamine A/desferrioxamine B/legonoxamine B
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2713.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	QKS42880.1	70	850	98.84488448844884	3.47e-309
+CRV15_RS18730	QKS42879.1	68	241	97.82608695652173	4.9e-82
+CRV15_RS18735	QKS42878.1	72	631	99.29078014184397	2.81e-228
+CRV15_RS18740	QKS42877.1	71	674	101.875	3.37e-243
+CRV15_RS18745	QKS42876.1	59	317	97.92387543252595	6.19e-109
+
+
+
+>>
+5. BGC0001478.5
+Source: desferrioxamine E
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 2394.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	AVV61969.1	73	881	99.33993399339934	0.0
+CRV15_RS18730	AVV61970.1	64	228	92.93478260869566	9.33e-77
+CRV15_RS18735	AVV61971.1	70	612	100.47281323877068	1.03e-220
+CRV15_RS18740	AVV61972.1	72	673	101.45833333333334	1.58e-242
+
+
+
+>>
+6. BGC0002690.2
+Source: FW0622
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 2292.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	EG812_24960	70	828	98.01980198019803	3.19e-300
+CRV15_RS18730	EG812_24965	64	231	97.28260869565217	6.26e-78
+CRV15_RS18735	EG812_24970	66	589	100.0	8.61e-212
+CRV15_RS18740	EG812_24975	70	644	99.79166666666667	2.6e-231
+
+
+
+>>
+7. BGC0001870.3
+Source: putrebactin/avaroferrin
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 2089.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	Xbud_00361	46	555	98.34983498349835	1.14e-192
+CRV15_RS18725	Xbud_00370	47	561	97.6897689768977	2.6e-192
+CRV15_RS18735	Xbud_00369	52	473	102.36406619385343	1.02e-165
+CRV15_RS18740	Xbud_00368	53	500	98.75	4.21e-174
+
+
+
+>>
+8. BGC0001572.3
+Source: desferrioxamine E
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1670.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	AWD37885.1	55	649	97.35973597359737	8.64e-227
+CRV15_RS18735	AWD37886.1	56	488	100.0	6.38e-172
+CRV15_RS18740	AWD37887.1	57	533	102.08333333333333	3.9e-187
+
+
+
+>>
+9. BGC0002620.2
+Source: fulvivirgamide A2/fulvivirgamide B2/fulvivirgamide B3/fulvivirgamide B4
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1561.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	QHG11730.1	52	623	97.85478547854785	2.95e-219
+CRV15_RS18735	QHG11727.1	57	501	100.47281323877068	1.55e-176
+CRV15_RS18740	QHG11726.1	47	437	100.20833333333334	7.9e-150
+
+
+
+>>
+10. BGC0002284.3
+Source: corynecin III/corynecin I/corynecin II
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 2112.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18750	CPI83_20015	70	512	97.9381443298969	2.02e-182
+CRV15_RS18760	CPI83_20020	58	636	98.3076923076923	8.82e-223
+CRV15_RS18765	CPI83_20025	77	807	95.53903345724906	2.55e-294
+CRV15_RS18770	CPI83_20030	50	157	85.22167487684729	2.87e-48
+
+
+
+>>
+11. BGC0001531.5
+Source: bisucaberin B
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1600.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	BAX07670.1	46	555	97.6897689768977	8.87e-193
+CRV15_RS18725	BAX07668.1	47	553	97.85478547854785	3.01e-189
+CRV15_RS18735	BAX07666.1	56	492	100.70921985815602	3.89e-173
+
+
+
+>>
+12. BGC0002464.3
+Source: alcaligin
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 996.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18725	EQ877_RS12500	51	606	98.01980198019803	2.05e-212
+CRV15_RS18735	EQ877_RS12490	46	390	100.23640661938533	5.35e-133
+
+
+
+>>
+13. BGC0000407.5
+Source: plipastatin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 731.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18750	AEW31025.1	50	356	98.4536082474227	4.38e-121
+CRV15_RS18760	AEW31027.1	48	375	68.61538461538461	5.23e-124
+
+
+
+>>
+14. BGC0001095.5
+Source: fengycin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 727.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18750	RBAM_018390	50	357	98.4536082474227	1.54e-121
+CRV15_RS18760	RBAM_018370	48	370	68.46153846153847	5.43e-122
+
+
+
+>>
+15. BGC0001103.5
+Source: mycosubtilin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 727.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+CRV15_RS18750	AAF08800.1	50	354	98.4536082474227	1.76e-120
+CRV15_RS18760	AAF08802.1	48	373	68.61538461538461	2.93e-123
+

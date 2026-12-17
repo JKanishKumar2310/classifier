@@ -1,0 +1,5 @@
+split,model,n_iter,AUROC_mean,AUROC_std,PRAUC_mean,PRAUC_std,MCC_mean,MCC_std
+Murcko,LogisticRegression,20,0.5037,0.0208,0.506,0.0184,0.0056,0.0328
+Murcko,XGBoost,20,0.4959,0.0213,0.4978,0.0207,-0.0091,0.0351
+Butina_Tc0.6,LogisticRegression,20,0.4921,0.0224,0.4952,0.017,-0.0089,0.0411
+Butina_Tc0.6,XGBoost,20,0.5053,0.022,0.5088,0.0187,0.0034,0.0368

@@ -1,0 +1,147 @@
+CRV15_RS18725	sp|P0DXD6|PUBC_SHESM	sp|P0DXD6|PUBC_SHESM Putrebactin synthase OS=Shewanella sp. (strain MR-4) OX=60480 GN=pubC PE=1 SV=1	50.3	1.39e-205	591	97.2
+CRV15_RS18725	sp|Q0HWI9|PUBC_SHESR	sp|Q0HWI9|PUBC_SHESR Putrebactin synthase OS=Shewanella sp. (strain MR-7) OX=60481 GN=pubC PE=1 SV=1	50.3	2.11e-205	591	97.2
+CRV15_RS18725	sp|B6EP94|BIBC_ALISL	sp|B6EP94|BIBC_ALISL Bisucaberin biosynthesis protein C OS=Aliivibrio salmonicida (strain LFI1238) OX=316275 GN=bibC PE=1 SV=1	46.4	3.91e-185	546	97.7
+CRV15_RS18725	sp|Q9Z3Q7|RHBF_RHIME	sp|Q9Z3Q7|RHBF_RHIME Rhizobactin siderophore biosynthesis protein RhbF OS=Rhizobium meliloti (strain 1021) OX=266834 GN=rhbF PE=3 SV=1	31.9	5.45e-99	317	96.4
+CRV15_RS18725	sp|Q47318|IUCC_ECOLX	sp|Q47318|IUCC_ECOLX Aerobactin synthase OS=Escherichia coli OX=562 GN=iucC PE=1 SV=1	29.1	8.08e-70	239	91.7
+CRV15_RS18730	sp|B6EP94|BIBC_ALISL	sp|B6EP94|BIBC_ALISL Bisucaberin biosynthesis protein C OS=Aliivibrio salmonicida (strain LFI1238) OX=316275 GN=bibC PE=1 SV=1	30.1	3.50e-18	84.7	94.0
+CRV15_RS18730	sp|Q9Z3Q9|RHBD_RHIME	sp|Q9Z3Q9|RHBD_RHIME Rhizobactin siderophore biosynthesis protein RhbD OS=Rhizobium meliloti (strain 1021) OX=266834 GN=rhbD PE=3 SV=1	29.3	2.90e-11	62.8	90.2
+CRV15_RS18730	sp|Q1BBA4|MBTK_MYCSS	sp|Q1BBA4|MBTK_MYCSS Lysine N-acyltransferase MbtK OS=Mycobacterium sp. (strain MCS) OX=164756 GN=mbtK PE=3 SV=1	24.6	6.85e-10	59.7	92.4
+CRV15_RS18730	sp|P0DXD7|FBSK_ACIBT	sp|P0DXD7|FBSK_ACIBT N-hydroxyputrescine acetyltransferase OS=Acinetobacter baumannii (strain ATCC 17978 / DSM 105126 / CIP 53.77 / LMG 1025 / NCDC KC755 / 5377) OX=400667 GN=fbsK PE=1 SV=1	26.1	4.18e-08	54.3	84.8
+CRV15_RS18730	sp|Q47317|IUCB_ECOLX	sp|Q47317|IUCB_ECOLX N(6)-hydroxylysine O-acetyltransferase OS=Escherichia coli OX=562 GN=iucB PE=1 SV=1	24.0	6.68e-07	51.6	90.2
+CRV15_RS18735	sp|Q8ECU3|PUTNH_SHEON	sp|Q8ECU3|PUTNH_SHEON Putrescine N-hydroxylase OS=Shewanella oneidensis (strain ATCC 700550 / JCM 31522 / CIP 106686 / LMG 19005 / NCIMB 14063 / MR-1) OX=211586 GN=pubA PE=1 SV=1	52.1	2.20e-154	449	98.1
+CRV15_RS18735	sp|P0DXB2|PUTNH_ACIBT	sp|P0DXB2|PUTNH_ACIBT Putrescine N-hydroxylase OS=Acinetobacter baumannii (strain ATCC 17978 / DSM 105126 / CIP 53.77 / LMG 1025 / NCDC KC755 / 5377) OX=400667 GN=fbsI PE=1 SV=1	50.0	9.50e-151	437	98.1
+CRV15_RS18735	sp|Q44740|ALCA_BORBR	sp|Q44740|ALCA_BORBR Alcaligin biosynthesis enzyme OS=Bordetella bronchiseptica (strain ATCC BAA-588 / NCTC 13252 / RB50) OX=257310 GN=alcA PE=3 SV=2	45.8	4.46e-132	390	98.6
+CRV15_RS18735	sp|P65200|ALCA_BORPA	sp|P65200|ALCA_BORPA Alcaligin biosynthesis enzyme OS=Bordetella parapertussis (strain 12822 / ATCC BAA-587 / NCTC 13253) OX=257311 GN=alcA PE=3 SV=1	45.8	4.46e-132	390	98.6
+CRV15_RS18735	sp|P65199|ALCA_BORPE	sp|P65199|ALCA_BORPE Alcaligin biosynthesis enzyme OS=Bordetella pertussis (strain Tohama I / ATCC BAA-589 / NCTC 13251) OX=257313 GN=alcA PE=3 SV=1	45.8	4.46e-132	390	98.6
+CRV15_RS18740	sp|Q43908|DDC_ACIBA	sp|Q43908|DDC_ACIBA L-2,4-diaminobutyrate decarboxylase OS=Acinetobacter baumannii OX=470 GN=ddc PE=1 SV=1	38.1	2.31e-103	321	97.7
+CRV15_RS18740	sp|Q9Z3R1|RHBB_RHIME	sp|Q9Z3R1|RHBB_RHIME L-2,4-diaminobutyrate decarboxylase OS=Rhizobium meliloti (strain 1021) OX=266834 GN=rhbB PE=3 SV=1	41.0	7.33e-101	314	95.4
+CRV15_RS18740	sp|P71362|DDC_HAEIN	sp|P71362|DDC_HAEIN L-2,4-diaminobutyrate decarboxylase OS=Haemophilus influenzae (strain ATCC 51907 / DSM 11121 / KW20 / Rd) OX=71421 GN=ddc PE=1 SV=1	37.9	2.57e-99	310	95.2
+CRV15_RS18740	sp|A0A0A2IDH4|CNSB_PENEN	sp|A0A0A2IDH4|CNSB_PENEN L-tryptophan decarboxylase cnsB OS=Penicillium expansum OX=27334 GN=cnsB PE=1 SV=1	33.6	9.20e-61	208	84.0
+CRV15_RS18740	sp|A7B1V0|TRPDC_MEDG7	sp|A7B1V0|TRPDC_MEDG7 Tryptophan decarboxylase OS=Mediterraneibacter gnavus (strain ATCC 29149 / DSM 114966 / JCM 6515 / VPI C7-9) OX=411470 GN=RUMGNA_01526 PE=1 SV=1	29.7	1.32e-54	193	90.2
+CRV15_RS18745	sp|A5F660|VIUB_VIBC3	sp|A5F660|VIUB_VIBC3 Ferric vibriobactin reductase ViuB OS=Vibrio cholerae serotype O1 (strain ATCC 39541 / Classical Ogawa 395 / O395) OX=345073 GN=viuB PE=1 SV=1	30.5	2.66e-25	104	89.3
+CRV15_RS18745	sp|P0C6Q2|VIUB_VIBCH	sp|P0C6Q2|VIUB_VIBCH Ferric vibriobactin reductase ViuB OS=Vibrio cholerae serotype O1 (strain ATCC 39315 / El Tor Inaba N16961) OX=243277 GN=viuB PE=3 SV=1	30.5	2.66e-25	104	89.3
+CRV15_RS18745	sp|V5XKC3|VUUB_VIBVL	sp|V5XKC3|VUUB_VIBVL Ferric vulnibactin reductase VuuB OS=Vibrio vulnificus OX=672 GN=vuuB PE=1 SV=1	27.7	2.53e-19	88.6	92.7
+CRV15_RS18745	sp|Q56743|VUUB_VIBVU	sp|Q56743|VUUB_VIBVU Ferric vulnibactin reductase VuuB OS=Vibrio vulnificus (strain CMCP6) OX=216895 GN=vuuB PE=3 SV=2	27.7	2.53e-19	88.6	92.7
+CRV15_RS18745	sp|A0R6H8|IRTA_MYCS2	sp|A0R6H8|IRTA_MYCS2 Mycobactin import ATP-binding/permease protein IrtA OS=Mycolicibacterium smegmatis (strain ATCC 700084 / mc(2)155) OX=246196 GN=irtA PE=1 SV=1	36.4	5.05e-19	90.5	66.4
+ACFY3T_RS26110	sp|P45743|DHBB_BACSU	sp|P45743|DHBB_BACSU Isochorismatase OS=Bacillus subtilis (strain 168) OX=224308 GN=dhbB PE=1 SV=1	57.1	1.38e-78	241	90.8
+ACFY3T_RS26110	sp|Q51790|PHZD_PSEFL	sp|Q51790|PHZD_PSEFL Phenazine biosynthesis protein PhzD OS=Pseudomonas fluorescens OX=294 GN=phzD PE=1 SV=1	49.5	2.87e-64	201	93.5
+ACFY3T_RS26110	sp|A5F3F4|VIBB_VIBC3	sp|A5F3F4|VIBB_VIBC3 Vibriobactin-specific isochorismatase OS=Vibrio cholerae serotype O1 (strain ATCC 39541 / Classical Ogawa 395 / O395) OX=345073 GN=vibB PE=3 SV=1	46.8	2.26e-62	199	99.5
+ACFY3T_RS26110	sp|P0C6D3|VIBB_VIBCH	sp|P0C6D3|VIBB_VIBCH Vibriobactin-specific isochorismatase OS=Vibrio cholerae serotype O1 (strain ATCC 39315 / El Tor Inaba N16961) OX=243277 GN=vibB PE=1 SV=1	46.8	2.26e-62	199	99.5
+ACFY3T_RS26110	sp|Q51518|PHZA_PSECL	sp|Q51518|PHZA_PSECL Probable isochorismatase OS=Pseudomonas chlororaphis OX=333 GN=phzA PE=3 SV=1	48.0	2.68e-62	196	93.5
+ACFY3T_RS26115	sp|P40871|DHBE_BACSU	sp|P40871|DHBE_BACSU 2,3-dihydroxybenzoate-AMP ligase OS=Bacillus subtilis (strain 168) OX=224308 GN=dhbE PE=1 SV=2	70.0	2.11e-266	739	97.0
+ACFY3T_RS26115	sp|A0A0H2ZF83|PCHD_PSEAB	sp|A0A0H2ZF83|PCHD_PSEAB Pyochelin synthase PchD OS=Pseudomonas aeruginosa (strain UCBPP-PA14) OX=208963 GN=pchD PE=1 SV=1	57.8	3.08e-205	585	97.6
+ACFY3T_RS26115	sp|Q9HWG3|PCHD_PSEAE	sp|Q9HWG3|PCHD_PSEAE Pyochelin synthase PchD OS=Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1) OX=208964 GN=pchD PE=1 SV=1	57.6	1.77e-204	583	97.6
+ACFY3T_RS26115	sp|O07899|VIBE_VIBCH	sp|O07899|VIBE_VIBCH Vibriobactin-specific 2,3-dihydroxybenzoate-AMP ligase OS=Vibrio cholerae serotype O1 (strain ATCC 39315 / El Tor Inaba N16961) OX=243277 GN=vibE PE=3 SV=1	52.7	3.77e-185	533	96.3
+ACFY3T_RS26115	sp|Q7X279|SDGA_STRSQ	sp|Q7X279|SDGA_STRSQ Salicylyl-CoA synthase / salicylate adenylyltransferase OS=Streptomyces sp. OX=1931 GN=sdgA PE=1 SV=1	52.3	1.37e-177	514	96.1
+ACFY3T_RS26120	sp|P45744|DHBC_BACSU	sp|P45744|DHBC_BACSU Isochorismate synthase DhbC OS=Bacillus subtilis (strain 168) OX=224308 GN=dhbC PE=1 SV=2	54.0	4.64e-132	388	96.4
+ACFY3T_RS26120	sp|P9WFW8|MENF_MYCTO	sp|P9WFW8|MENF_MYCTO Putative isochorismate synthase MenF OS=Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh) OX=83331 GN=menF PE=3 SV=1	43.9	5.50e-86	269	92.0
+ACFY3T_RS26120	sp|P9WFW9|MENF_MYCTU	sp|P9WFW9|MENF_MYCTU Putative isochorismate synthase MenF OS=Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv) OX=83332 GN=menF PE=1 SV=1	43.9	5.50e-86	269	92.0
+ACFY3T_RS26120	sp|O07898|VIBC_VIBCH	sp|O07898|VIBC_VIBCH Vibriobactin-specific isochorismate synthase OS=Vibrio cholerae serotype O1 (strain ATCC 39315 / El Tor Inaba N16961) OX=243277 GN=vibC PE=3 SV=1	40.1	9.26e-78	249	92.3
+ACFY3T_RS26120	sp|P23300|AMOA_AERHY	sp|P23300|AMOA_AERHY Putative isochorismate synthase OS=Aeromonas hydrophila OX=644 GN=amoA PE=3 SV=1	35.8	6.96e-67	221	91.8
+ACFY3T_RS26125	sp|P39071|DHBA_BACSU	sp|P39071|DHBA_BACSU 2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase OS=Bacillus subtilis (strain 168) OX=224308 GN=dhbA PE=1 SV=3	61.0	6.44e-101	297	99.2
+ACFY3T_RS26125	sp|P15047|ENTA_ECOLI	sp|P15047|ENTA_ECOLI 2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase OS=Escherichia coli (strain K12) OX=83333 GN=entA PE=1 SV=1	49.4	8.42e-66	207	95.3
+ACFY3T_RS26125	sp|Q56632|VIBA_VIBCH	sp|Q56632|VIBA_VIBCH Vibriobactin-specific 2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase OS=Vibrio cholerae serotype O1 (strain ATCC 39315 / El Tor Inaba N16961) OX=243277 GN=vibA PE=3 SV=1	43.4	6.37e-55	180	95.0
+ACFY3T_RS26125	sp|A0QYC2|DTHD_MYCS2	sp|A0QYC2|DTHD_MYCS2 D-threitol dehydrogenase OS=Mycolicibacterium smegmatis (strain ATCC 700084 / mc(2)155) OX=246196 GN=dthD PE=1 SV=1	40.7	5.18e-44	152	96.9
+ACFY3T_RS26125	sp|P0AEK2|FABG_ECOLI	sp|P0AEK2|FABG_ECOLI 3-oxoacyl-[acyl-carrier-protein] reductase FabG OS=Escherichia coli (strain K12) OX=83333 GN=fabG PE=1 SV=1	35.8	7.84e-39	138	95.3
+ACFY3T_RS26190	sp|P46105|ACT22_STRCO	sp|P46105|ACT22_STRCO Probable actinorhodin transporter OS=Streptomyces coelicolor (strain ATCC BAA-471 / A3(2) / M145) OX=100226 GN=actII-2 PE=3 SV=1	35.7	2.20e-64	221	89.1
+ACFY3T_RS26190	sp|P42670|PUR8_STRAD	sp|P42670|PUR8_STRAD Puromycin resistance protein pur8 OS=Streptomyces alboniger OX=132473 GN=pur8 PE=3 SV=1	34.1	4.31e-44	165	88.7
+ACFY3T_RS26190	sp|P39886|TCMA_STRGA	sp|P39886|TCMA_STRGA Tetracenomycin C resistance and export protein OS=Streptomyces glaucescens OX=1907 GN=tcmA PE=3 SV=1	30.5	7.51e-44	165	85.6
+ACFY3T_RS26190	sp|P9WG90|STP_MYCTO	sp|P9WG90|STP_MYCTO Multidrug resistance protein Stp OS=Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh) OX=83331 GN=stp PE=3 SV=1	30.4	2.21e-36	144	85.6
+ACFY3T_RS26190	sp|P9WG91|STP_MYCTU	sp|P9WG91|STP_MYCTU Multidrug resistance protein Stp OS=Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv) OX=83332 GN=stp PE=1 SV=1	30.4	2.21e-36	144	85.6
+ACFY3T_RS26210	sp|Q9HTH9|CDHB_PSEAE	sp|Q9HTH9|CDHB_PSEAE Betainyl-CoA thioesterase OS=Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1) OX=208964 GN=cdhB PE=1 SV=1	40.0	1.33e-30	110	97.9
+ACFY3T_RS26210	sp|Q7D3B2|LCDHT_AGRFC	sp|Q7D3B2|LCDHT_AGRFC L-carnitine dehydrogenase/betainyl-CoA thioesterase OS=Agrobacterium fabrum (strain C58 / ATCC 33970) OX=176299 GN=Atu5344 PE=3 SV=2	44.1	2.20e-24	100	89.7
+ACFY3T_RS26210	sp|Q92NF5|LCDHT_RHIME	sp|Q92NF5|LCDHT_RHIME L-carnitine dehydrogenase/betainyl-CoA thioesterase OS=Rhizobium meliloti (strain 1021) OX=266834 GN=bcoE-bcoF PE=1 SV=1	37.1	8.54e-21	90.5	93.2
+ACFY3T_RS26210	sp|D7UNT2|LCDHT_RHISP	sp|D7UNT2|LCDHT_RHISP L-carnitine dehydrogenase/betainyl-CoA thioesterase OS=Rhizobium sp. OX=391 GN=Rs-cdh PE=1 SV=1	35.7	2.11e-17	80.9	93.2
+ACFY3T_RS26210	sp|Q5LTH8|LCDHT_RUEPO	sp|Q5LTH8|LCDHT_RUEPO L-carnitine dehydrogenase/betainyl-CoA thioesterase OS=Ruegeria pomeroyi (strain ATCC 700808 / DSM 15171 / DSS-3) OX=246200 GN=SPO1436 PE=3 SV=1	34.5	3.59e-14	71.6	90.4
+ACFY3T_RS09855	sp|Q1BBA4|MBTK_MYCSS	sp|Q1BBA4|MBTK_MYCSS Lysine N-acyltransferase MbtK OS=Mycobacterium sp. (strain MCS) OX=164756 GN=mbtK PE=3 SV=1	34.4	3.23e-29	117	40.3
+ACFY3T_RS09855	sp|Q73ZP9|MBTK_MYCPA	sp|Q73ZP9|MBTK_MYCPA Lysine N-acyltransferase MbtK OS=Mycolicibacterium paratuberculosis (strain ATCC BAA-968 / K-10) OX=262316 GN=mbtK PE=3 SV=2	35.2	3.42e-28	114	40.7
+ACFY3T_RS09855	sp|P64820|MBTK_MYCBO	sp|P64820|MBTK_MYCBO Lysine N-acyltransferase MbtK OS=Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97) OX=233413 GN=mbtK PE=3 SV=1	34.7	1.32e-27	112	39.4
+ACFY3T_RS09855	sp|P9WK14|MBTK_MYCTO	sp|P9WK14|MBTK_MYCTO Lysine N-acyltransferase MbtK OS=Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh) OX=83331 GN=mbtK PE=3 SV=1	34.7	1.32e-27	112	39.4
+ACFY3T_RS09855	sp|P9WK15|MBTK_MYCTU	sp|P9WK15|MBTK_MYCTU Lysine N-acyltransferase MbtK OS=Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv) OX=83332 GN=mbtK PE=1 SV=1	34.7	1.32e-27	112	39.4
+ACFY3T_RS09865	sp|P59965|MBTH_MYCBO	sp|P59965|MBTH_MYCBO Protein MbtH OS=Mycobacterium bovis (strain ATCC BAA-935 / AF2122/97) OX=233413 GN=mbtH PE=3 SV=1	54.2	1.47e-24	89.4	95.2
+ACFY3T_RS09865	sp|P9WIP4|MBTH_MYCTO	sp|P9WIP4|MBTH_MYCTO Protein MbtH OS=Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh) OX=83331 GN=mbtH PE=3 SV=1	54.2	1.47e-24	89.4	95.2
+ACFY3T_RS09865	sp|P9WIP5|MBTH_MYCTU	sp|P9WIP5|MBTH_MYCTU Protein MbtH OS=Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv) OX=83332 GN=mbtH PE=1 SV=1	54.2	1.47e-24	89.4	95.2
+ACFY3T_RS09865	sp|C0H3Q6|YBDZ_BACSU	sp|C0H3Q6|YBDZ_BACSU Uncharacterized protein YbdZ OS=Bacillus subtilis (strain 168) OX=224308 GN=ybdZ PE=4 SV=1	51.7	1.91e-22	84.0	96.8
+ACFY3T_RS09865	sp|P18393|YBDZ_ECOLI	sp|P18393|YBDZ_ECOLI Enterobactin biosynthesis protein YbdZ OS=Escherichia coli (strain K12) OX=83333 GN=ybdZ PE=1 SV=1	41.7	3.01e-15	65.9	96.8
+ACFY3T_RS09870	sp|P9WG89|EMRB_MYCTU	sp|P9WG89|EMRB_MYCTU Multidrug resistance protein B homolog OS=Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv) OX=83332 GN=emrB PE=3 SV=1	30.2	6.98e-54	191	88.5
+ACFY3T_RS09870	sp|P31474|HSRA_ECOLI	sp|P31474|HSRA_ECOLI Probable transport protein HsrA OS=Escherichia coli (strain K12) OX=83333 GN=hsrA PE=1 SV=1	33.4	1.41e-53	189	87.4
+ACFY3T_RS09870	sp|P9WG88|EMRB_MYCTO	sp|P9WG88|EMRB_MYCTO Multidrug resistance protein B homolog OS=Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh) OX=83331 GN=emrB PE=3 SV=1	30.0	1.36e-52	188	88.5
+ACFY3T_RS09870	sp|A6TBH6|MDTD_KLEP7	sp|A6TBH6|MDTD_KLEP7 Putative multidrug resistance protein MdtD OS=Klebsiella pneumoniae subsp. pneumoniae (strain ATCC 700721 / MGH 78578) OX=272620 GN=mdtD PE=3 SV=1	32.0	1.86e-52	186	87.0
+ACFY3T_RS09870	sp|B5XPB7|MDTD_KLEV3	sp|B5XPB7|MDTD_KLEV3 Putative multidrug resistance protein MdtD OS=Klebsiella variicola (strain 342) OX=507522 GN=mdtD PE=3 SV=1	32.8	5.04e-52	185	87.0
+ACFY3T_RS09875	sp|A5F660|VIUB_VIBC3	sp|A5F660|VIUB_VIBC3 Ferric vibriobactin reductase ViuB OS=Vibrio cholerae serotype O1 (strain ATCC 39541 / Classical Ogawa 395 / O395) OX=345073 GN=viuB PE=1 SV=1	38.7	3.19e-51	171	97.3
+ACFY3T_RS09875	sp|P0C6Q2|VIUB_VIBCH	sp|P0C6Q2|VIUB_VIBCH Ferric vibriobactin reductase ViuB OS=Vibrio cholerae serotype O1 (strain ATCC 39315 / El Tor Inaba N16961) OX=243277 GN=viuB PE=3 SV=1	38.7	3.19e-51	171	97.3
+ACFY3T_RS09875	sp|Q56743|VUUB_VIBVU	sp|Q56743|VUUB_VIBVU Ferric vulnibactin reductase VuuB OS=Vibrio vulnificus (strain CMCP6) OX=216895 GN=vuuB PE=3 SV=2	37.9	3.15e-48	163	97.3
+ACFY3T_RS09875	sp|V5XKC3|VUUB_VIBVL	sp|V5XKC3|VUUB_VIBVL Ferric vulnibactin reductase VuuB OS=Vibrio vulnificus OX=672 GN=vuuB PE=1 SV=1	37.5	6.26e-48	162	97.3
+ACFY3T_RS09875	sp|P9WL30|Y2895_MYCTO	sp|P9WL30|Y2895_MYCTO Uncharacterized protein MT2963 OS=Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh) OX=83331 GN=MT2963 PE=4 SV=1	35.4	1.33e-39	141	96.5
+ACFY3T_RS09880	sp|O51940|PVDA_BURCE	sp|O51940|PVDA_BURCE L-ornithine N(5)-monooxygenase OS=Burkholderia cepacia OX=292 GN=pvdA PE=3 SV=1	41.5	2.02e-80	258	96.8
+ACFY3T_RS09880	sp|Q51548|PVDA_PSEAE	sp|Q51548|PVDA_PSEAE L-ornithine N(5)-monooxygenase OS=Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1) OX=208964 GN=pvdA PE=1 SV=2	36.7	4.83e-74	241	95.7
+ACFY3T_RS09880	sp|G5EB76|SIDA_ASPN4	sp|G5EB76|SIDA_ASPN4 L-ornithine N(5)-monooxygenase OS=Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) OX=227321 GN=sidA PE=3 SV=1	35.9	1.42e-73	242	96.6
+ACFY3T_RS09880	sp|D4AU57|SIDA_TRIM1	sp|D4AU57|SIDA_TRIM1 L-ornithine N(5)-monooxygenase OS=Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371) OX=663331 GN=sidA PE=2 SV=1	35.5	1.53e-73	242	94.5
+ACFY3T_RS09880	sp|G1XSR6|AO414_ARTOA	sp|G1XSR6|AO414_ARTOA L-ornithine N(5)-oxygenase OS=Arthrobotrys oligospora (strain ATCC 24927 / CBS 115.81 / DSM 1491) OX=756982 GN=Ao414 PE=3 SV=1	38.9	2.19e-72	238	94.1
+LBWT_RS30450	sp|Q8YZR0|SCHT_NOSS1	sp|Q8YZR0|SCHT_NOSS1 Schizokinen transporter SchT OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=schT PE=1 SV=1	44.9	5.11e-213	629	94.1
+LBWT_RS30450	sp|Q6U607|IUTA_KLEPN	sp|Q6U607|IUTA_KLEPN Ferric aerobactin receptor OS=Klebsiella pneumoniae OX=573 GN=iutA PE=1 SV=1	27.3	2.23e-66	239	79.1
+LBWT_RS30450	sp|P14542|IUTA_ECOLX	sp|P14542|IUTA_ECOLX Ferric aerobactin receptor OS=Escherichia coli OX=562 GN=iutA PE=1 SV=2	26.8	7.05e-62	226	79.1
+LBWT_RS30450	sp|Q9Z3Q5|RHTA_RHIME	sp|Q9Z3Q5|RHTA_RHIME Rhizobactin receptor OS=Rhizobium meliloti (strain 1021) OX=266834 GN=rhtA PE=3 SV=1	25.7	2.22e-61	225	81.5
+LBWT_RS30450	sp|Q8YQ14|IACT_NOSS1	sp|Q8YQ14|IACT_NOSS1 Iron and copper transporter IacT OS=Nostoc sp. (strain PCC 7120 / SAG 25.82 / UTEX 2576) OX=103690 GN=iacT PE=1 SV=1	25.3	1.98e-27	123	80.4
+LBWT_RS30460	sp|Q70LM8|LGRE_BREPA	sp|Q70LM8|LGRE_BREPA Linear gramicidin dehydrogenase LgrE OS=Brevibacillus parabrevis OX=54914 GN=lgrE PE=1 SV=1	49.6	3.67e-84	254	96.8
+LBWT_RS30460	sp|P14686|GRST_ANEMI	sp|P14686|GRST_ANEMI Gramicidin S biosynthesis protein GrsT OS=Aneurinibacillus migulanus OX=47500 GN=grsT PE=3 SV=1	48.8	4.15e-79	241	97.2
+LBWT_RS30460	sp|Q9ZGI1|PIKA5_STRVZ	sp|Q9ZGI1|PIKA5_STRVZ Thioesterase PikA5 OS=Streptomyces venezuelae OX=54571 GN=pikAV PE=1 SV=1	39.6	1.74e-51	172	89.6
+LBWT_RS30460	sp|P33586|PABT_STRGR	sp|P33586|PABT_STRGR Probable cadicidin biosynthesis thioesterase OS=Streptomyces griseus OX=1911 PE=3 SV=1	36.5	1.65e-44	156	96.0
+LBWT_RS30460	sp|Q9I1H3|AMBE_PSEAE	sp|Q9I1H3|AMBE_PSEAE AMB antimetabolite synthetase AmbE OS=Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1) OX=208964 GN=ambE PE=1 SV=1	35.8	9.95e-37	140	95.2
+LBWT_RS30520	sp|Q5XBB2|MEFA_STRP6	sp|Q5XBB2|MEFA_STRP6 Macrolide efflux protein A OS=Streptococcus pyogenes serotype M6 (strain ATCC BAA-946 / MGAS10394) OX=286636 GN=mefA PE=3 SV=1	26.1	2.18e-18	90.1	83.4
+LBWT_RS30520	sp|P95827|MEFA_STRPY	sp|P95827|MEFA_STRPY Macrolide efflux protein A OS=Streptococcus pyogenes OX=1314 GN=mefA PE=3 SV=1	26.1	2.18e-18	90.1	83.4
+LBWT_RS30520	sp|P86889|MEFA_ENTFL	sp|P86889|MEFA_ENTFL Macrolide efflux protein A (Fragment) OS=Enterococcus faecalis OX=1351 GN=mefA PE=1 SV=1	27.3	5.39e-12	70.1	65.7
+LBWT_RS30520	sp|O31561|YFIS_BACSU	sp|O31561|YFIS_BACSU Uncharacterized MFS-type transporter YfiS OS=Bacillus subtilis (strain 168) OX=224308 GN=yfiS PE=3 SV=1	24.3	8.93e-10	63.9	63.7
+LBWT_RS30550	sp|O34832|YFME_BACSU	sp|O34832|YFME_BACSU Fe(3+)-citrate import system permease protein YfmE OS=Bacillus subtilis (strain 168) OX=224308 GN=yfmE PE=3 SV=1	42.6	7.30e-86	265	94.5
+LBWT_RS30550	sp|O31569|YFHA_BACSU	sp|O31569|YFHA_BACSU Probable siderophore transport system permease protein YfhA OS=Bacillus subtilis (strain 168) OX=224308 GN=yfhA PE=1 SV=1	42.4	5.78e-82	255	95.9
+LBWT_RS30550	sp|P49937|FHUG_BACSU	sp|P49937|FHUG_BACSU Iron(3+)-hydroxamate import system permease protein FhuG OS=Bacillus subtilis (strain 168) OX=224308 GN=fhuG PE=3 SV=1	41.0	3.03e-77	243	94.5
+LBWT_RS30550	sp|Q47086|CBRC_DICD3	sp|Q47086|CBRC_DICD3 Achromobactin transport system permease protein CbrC OS=Dickeya dadantii (strain 3937) OX=198628 GN=cbrC PE=3 SV=2	40.6	3.56e-76	241	94.2
+LBWT_RS30550	sp|O34933|YFMD_BACSU	sp|O34933|YFMD_BACSU Fe(3+)-citrate import system permease protein YfmD OS=Bacillus subtilis (strain 168) OX=224308 GN=yfmD PE=3 SV=1	38.9	3.51e-69	222	96.8
+ASPSYDRAFT_152363	sp|Q4WF51|MIRD_ASPFU	sp|Q4WF51|MIRD_ASPFU MFS siderochrome iron transporter D OS=Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) OX=330879 GN=mirD PE=2 SV=2	72.4	8.31e-278	772	96.4
+ASPSYDRAFT_152363	sp|Q870L2|MIRB_ASPN4	sp|Q870L2|MIRB_ASPN4 Siderophore iron transporter mirB OS=Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) OX=227321 GN=mirB PE=3 SV=1	50.4	4.90e-179	521	94.1
+ASPSYDRAFT_152363	sp|Q4WF31|MIRB_ASPFU	sp|Q4WF31|MIRB_ASPFU MFS siderochrome iron transporter B OS=Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) OX=330879 GN=mirB PE=1 SV=1	45.9	2.31e-157	466	93.9
+ASPSYDRAFT_152363	sp|B2KWH6|MFS2_AJECA	sp|B2KWH6|MFS2_AJECA MFS siderochrome iron transporter 1 OS=Ajellomyces capsulatus OX=5037 GN=MFS2 PE=2 SV=1	43.9	5.78e-149	444	94.8
+ASPSYDRAFT_152363	sp|I1RAK8|MIR1_GIBZE	sp|I1RAK8|MIR1_GIBZE MFS siderochrome iron transporter 1 OS=Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) OX=229533 GN=MIR1 PE=2 SV=1	43.9	3.59e-144	432	93.9
+ASPSYDRAFT_58204	sp|Q4WF56|SIDJ_ASPFU	sp|Q4WF56|SIDJ_ASPFU Fusarinine C esterase sidJ OS=Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) OX=330879 GN=sidJ PE=1 SV=1	66.5	7.56e-158	449	98.6
+ASPSYDRAFT_58204	sp|Q5AY37|EST93_ASPN4	sp|Q5AY37|EST93_ASPN4 Esterase AN6793 OS=Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) OX=227321 GN=AN6793 PE=3 SV=1	46.9	3.11e-97	296	97.4
+ASPSYDRAFT_58204	sp|Q9C0Y8|YKM6_SCHPO	sp|Q9C0Y8|YKM6_SCHPO UPF0613 protein PB24D3.06c OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=SPAPB24D3.06c PE=3 SV=1	32.1	7.42e-37	138	98.0
+ASPSYDRAFT_145445	sp|Q4WR82|SIDC_ASPFU	sp|Q4WR82|SIDC_ASPFU Nonribosomal peptide synthetase sidC OS=Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) OX=330879 GN=NRPS2 PE=2 SV=1	54.3	0.0	1440	96.4
+ASPSYDRAFT_145445	sp|Q4PEM9|FER3_MYCMD	sp|Q4PEM9|FER3_MYCMD Siderophore peptide synthetase fer3 OS=Mycosarcoma maydis OX=5270 GN=fer3 PE=2 SV=1	36.2	6.88e-203	669	85.6
+ASPSYDRAFT_145445	sp|Q52US9|FSO1_OMPOL	sp|Q52US9|FSO1_OMPOL Nonribosomal peptide synthetase fso1 OS=Omphalotus olearius OX=72120 GN=fso1 PE=2 SV=1	35.2	4.20e-199	658	87.2
+ASPSYDRAFT_145445	sp|K7NCX6|SIDN_EPIFE	sp|K7NCX6|SIDN_EPIFE Nonribosomal peptide synthetase sidN OS=Epichloe festucae (strain E2368) OX=696363 GN=sidN PE=2 SV=1	33.0	7.41e-188	625	96.3
+ASPSYDRAFT_145445	sp|K7NCV2|SIDN_EPIFF	sp|K7NCV2|SIDN_EPIFF Nonribosomal peptide synthetase sidN OS=Epichloe festucae (strain Fl1) OX=877507 GN=sidN PE=2 SV=1	32.9	2.46e-187	623	96.3
+ASPSYDRAFT_171722	sp|W6Q804|COPB_PENRF	sp|W6Q804|COPB_PENRF Acyl-CoA N-acyltransferase copB OS=Penicillium roqueforti (strain FM164) OX=1365484 GN=copB PE=3 SV=1	65.8	4.33e-224	624	98.7
+ASPSYDRAFT_171722	sp|B2KWI2|SID3_AJECA	sp|B2KWI2|SID3_AJECA Hydroxyornithine transacylase SID3 OS=Ajellomyces capsulatus OX=5037 GN=SID3 PE=2 SV=1	53.6	5.11e-157	454	94.2
+ASPSYDRAFT_171722	sp|Q4WF55|SIDF_ASPFU	sp|Q4WF55|SIDF_ASPFU N(5)-hydroxyornithine:cis-anhydromevalonyl coenzyme A-N(5)-transacylase sidF OS=Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) OX=330879 GN=sidF PE=1 SV=1	48.7	1.09e-146	429	95.3
+ASPSYDRAFT_171722	sp|J4W0D1|SIDF_BEAB2	sp|J4W0D1|SIDF_BEAB2 N(5)-hydroxyornithine:cis-anhydromevalonyl coenzyme A-N(5)-transacylase SIDF OS=Beauveria bassiana (strain ARSEF 2860) OX=655819 GN=SIDF PE=3 SV=1	46.5	3.20e-131	389	93.5
+ASPSYDRAFT_171722	sp|A0A084API4|SAT14_STACB	sp|A0A084API4|SAT14_STACB Putative O-acetyltransferase SAT14 OS=Stachybotrys chartarum (strain CBS 109288 / IBT 7711) OX=1280523 GN=SAT14 PE=3 SV=1	46.2	3.96e-124	371	93.5
+Avin_25550	sp|P48632|FPVA_PSEAE	sp|P48632|FPVA_PSEAE Ferripyoverdine receptor OS=Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1) OX=208964 GN=fpvA PE=1 SV=2	49.8	3.11e-268	766	100
+Avin_25550	sp|P25184|PUPA_PSEPU	sp|P25184|PUPA_PSEPU Ferric-pyoverdine 358 receptor OS=Pseudomonas putida OX=303 GN=pupA PE=1 SV=1	38.4	9.54e-175	526	99.9
+Avin_25550	sp|P38047|PUPB_PSEPU	sp|P38047|PUPB_PSEPU Ferric-pyoverdine BN7/BN8 receptor OS=Pseudomonas putida OX=303 GN=pupB PE=1 SV=1	39.0	1.62e-166	505	94.3
+Avin_25550	sp|Q08017|PBUA_PSEU4	sp|Q08017|PBUA_PSEU4 Ferric-pyoverdine M114 receptor PbuA OS=Pseudomonas sp. (strain M114) OX=74569 GN=pbuA PE=3 SV=1	34.7	2.91e-134	422	99.8
+Avin_25550	sp|P16869|FHUE_ECOLI	sp|P16869|FHUE_ECOLI Hydroxamate siderophore receptor FhuE OS=Escherichia coli (strain K12) OX=83333 GN=fhuE PE=1 SV=2	34.1	2.68e-123	390	82.2
+Avin_25560	sp|Q70LM5|LGRC_BREPA	sp|Q70LM5|LGRC_BREPA Linear gramicidin synthase subunit C OS=Brevibacillus parabrevis OX=54914 GN=lgrC PE=3 SV=1	44.2	0.0	1937	90.1
+Avin_25560	sp|Q70LM4|LGRD_BREPA	sp|Q70LM4|LGRD_BREPA Linear gramicidin synthase subunit D OS=Brevibacillus parabrevis OX=54914 GN=lgrD PE=1 SV=1	42.5	0.0	1878	89.9
+Avin_25560	sp|Q70LM6|LGRB_BREPA	sp|Q70LM6|LGRB_BREPA Linear gramicidin synthase subunit B OS=Brevibacillus parabrevis OX=54914 GN=lgrB PE=1 SV=1	42.3	0.0	1821	89.2
+Avin_25560	sp|O68008|BACC_BACLI	sp|O68008|BACC_BACLI Bacitracin synthase 3 OS=Bacillus licheniformis OX=1402 GN=bacC PE=1 SV=1	35.4	0.0	1549	94.3
+Avin_25560	sp|Q0VZ70|CHSAD_CHOCO	sp|Q0VZ70|CHSAD_CHOCO Chondramide synthase cmdD OS=Chondromyces crocatus OX=52 GN=cmdD PE=1 SV=1	34.3	0.0	1527	93.3
+Avin_25600	sp|Q51548|PVDA_PSEAE	sp|Q51548|PVDA_PSEAE L-ornithine N(5)-monooxygenase OS=Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1) OX=208964 GN=pvdA PE=1 SV=2	68.9	2.95e-210	590	93.8
+Avin_25600	sp|O51940|PVDA_BURCE	sp|O51940|PVDA_BURCE L-ornithine N(5)-monooxygenase OS=Burkholderia cepacia OX=292 GN=pvdA PE=3 SV=1	47.4	1.22e-119	359	87.2
+Avin_25600	sp|G1XSR6|AO414_ARTOA	sp|G1XSR6|AO414_ARTOA L-ornithine N(5)-oxygenase OS=Arthrobotrys oligospora (strain ATCC 24927 / CBS 115.81 / DSM 1491) OX=756982 GN=Ao414 PE=3 SV=1	40.6	1.02e-99	310	91.8
+Avin_25600	sp|D4AU57|SIDA_TRIM1	sp|D4AU57|SIDA_TRIM1 L-ornithine N(5)-monooxygenase OS=Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371) OX=663331 GN=sidA PE=2 SV=1	39.5	4.46e-96	301	94.3
+Avin_25600	sp|E9QYP0|SIDA_ASPFU	sp|E9QYP0|SIDA_ASPFU L-ornithine N(5)-monooxygenase OS=Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) OX=330879 GN=sidA PE=1 SV=1	38.5	1.96e-94	296	93.2
+CRV15_RS07545	sp|Q05582|CAS2_STRCL	sp|Q05582|CAS2_STRCL Clavaminate synthase 2 OS=Streptomyces clavuligerus OX=1901 GN=cs2 PE=1 SV=3	99.4	1.60e-240	656	100
+CRV15_RS07545	sp|Q05581|CAS1_STRCL	sp|Q05581|CAS1_STRCL Clavaminate synthase 1 OS=Streptomyces clavuligerus OX=1901 GN=cs1 PE=1 SV=3	82.2	1.09e-192	535	98.2
+CRV15_RS07545	sp|Q9Z4Z5|ASNO_STRCO	sp|Q9Z4Z5|ASNO_STRCO L-asparagine oxygenase OS=Streptomyces coelicolor (strain ATCC BAA-471 / A3(2) / M145) OX=100226 GN=asnO PE=1 SV=1	33.9	1.29e-40	147	85.5
+CRV15_RS07545	sp|Q643C1|MPPO_STRHY	sp|Q643C1|MPPO_STRHY Enduracididine beta-hydroxylase OS=Streptomyces hygroscopicus OX=1912 GN=mppO PE=1 SV=1	32.0	7.65e-33	127	83.7
+CRV15_RS07545	sp|C7QJ42|LYS3O_CATAD	sp|C7QJ42|LYS3O_CATAD L-lysine 3-hydroxylase OS=Catenulispora acidiphila (strain DSM 44928 / JCM 14897 / NBRC 102108 / NRRL B-24433 / ID139908) OX=479433 GN=Caci_0231 PE=1 SV=1	33.8	2.03e-29	118	84.3
+LBWT_RS30465	sp|Q70LM4|LGRD_BREPA	sp|Q70LM4|LGRD_BREPA Linear gramicidin synthase subunit D OS=Brevibacillus parabrevis OX=54914 GN=lgrD PE=1 SV=1	36.4	8.24e-184	607	77.6
+LBWT_RS30465	sp|P45745|DHBF_BACSU	sp|P45745|DHBF_BACSU Dimodular nonribosomal peptide synthase OS=Bacillus subtilis (strain 168) OX=224308 GN=dhbF PE=1 SV=4	32.1	2.83e-181	595	94.8
+LBWT_RS30465	sp|Q0VZ70|CHSAD_CHOCO	sp|Q0VZ70|CHSAD_CHOCO Chondramide synthase cmdD OS=Chondromyces crocatus OX=52 GN=cmdD PE=1 SV=1	32.0	3.52e-180	597	97.4
+LBWT_RS30465	sp|Q70LM5|LGRC_BREPA	sp|Q70LM5|LGRC_BREPA Linear gramicidin synthase subunit C OS=Brevibacillus parabrevis OX=54914 GN=lgrC PE=3 SV=1	35.9	3.55e-179	594	77.4
+LBWT_RS30465	sp|Q70LM6|LGRB_BREPA	sp|Q70LM6|LGRB_BREPA Linear gramicidin synthase subunit B OS=Brevibacillus parabrevis OX=54914 GN=lgrB PE=1 SV=1	36.2	4.88e-178	590	78.7
+LBWT_RS30530	sp|O31567|YFIY_BACSU	sp|O31567|YFIY_BACSU Probable siderophore-binding lipoprotein YfiY OS=Bacillus subtilis (strain 168) OX=224308 GN=yfiY PE=1 SV=1	25.0	4.65e-21	95.5	94.8
+LBWT_RS30530	sp|C0SP94|YHFQ_BACSU	sp|C0SP94|YHFQ_BACSU Putative ABC transporter substrate-binding lipoprotein YhfQ OS=Bacillus subtilis (strain 168) OX=224308 GN=yhfQ PE=1 SV=1	25.4	1.01e-16	83.2	84.7
+LBWT_RS30530	sp|O34348|YFMC_BACSU	sp|O34348|YFMC_BACSU Fe(3+)-citrate-binding protein YfmC OS=Bacillus subtilis (strain 168) OX=224308 GN=yfmC PE=2 SV=1	23.7	2.34e-11	67.4	98.6
+LBWT_RS30530	sp|Q81L65|FPUA_BACAN	sp|Q81L65|FPUA_BACAN Petrobactin-binding protein FpuA OS=Bacillus anthracis OX=1392 GN=fpuA PE=1 SV=1	31.5	1.21e-08	59.3	38.3
+LBWT_RS30530	sp|P15028|FECB_ECOLI	sp|P15028|FECB_ECOLI Fe(3+) dicitrate-binding periplasmic protein FecB OS=Escherichia coli (strain K12) OX=83333 GN=fecB PE=1 SV=3	23.6	1.42e-08	58.9	84.1

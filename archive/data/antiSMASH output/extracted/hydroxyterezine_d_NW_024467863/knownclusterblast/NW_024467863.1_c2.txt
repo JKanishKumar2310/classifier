@@ -1,0 +1,46 @@
+ClusterBlast scores for NW_024467863.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ASPSYDRAFT_58189	1592593	1594717	+	transcriptional regulator medA	
+ASPSYDRAFT_151090	1595853	1598219	+	tryptophan synthase TRP5	
+ASPSYDRAFT_68763	1598867	1600950	-	H(+)-transporting V1 sector ATPase subunit B	
+ASPSYDRAFT_45430	1601394	1602421	-	universal stress protein family domain protein	
+ASPSYDRAFT_990020	1602480	1603672	-	uncharacterized protein	
+ASPSYDRAFT_45434	1604984	1605948	-	DnaJ domain protein	
+ASPSYDRAFT_58196	1606392	1608531	+	Zn(II)2Cys6 transcription factor	
+ASPSYDRAFT_150919	1612680	1614089	-	GNAT family N-acetyltransferase	
+ASPSYDRAFT_89729	1614373	1615244	+	enoyl-CoA hydratase/isomerase family protein	
+ASPSYDRAFT_31633	1615733	1622038	+	nonribosomal peptide synthase SidD	
+ASPSYDRAFT_202907	1622224	1623860	-	uncharacterized protein	
+ASPSYDRAFT_45439	1624316	1628339	-	ABC transporter ATP-binding protein	
+ASPSYDRAFT_152363	1629133	1631030	+	putative MFS siderophore iron transporter	
+ASPSYDRAFT_58204	1631218	1632809	-	putative siderophore biosynthesis lipase/esterase	
+ASPSYDRAFT_992503	1633614	1634450	+	OB-fold domain-containing protein	
+ASPSYDRAFT_151393	1634809	1636915	-	uncharacterized protein	
+ASPSYDRAFT_89737	1637579	1638752	-	uncharacterized protein	
+ASPSYDRAFT_993408	1640303	1640825	-	uncharacterized protein	
+ASPSYDRAFT_58207	1645184	1647631	+	serine/threonine-protein kinase	
+ASPSYDRAFT_89740	1648792	1650060	+	exosome non-catalytic core subunit RRP42	
+ASPSYDRAFT_150794	1650438	1651271	-	uncharacterized protein	
+ASPSYDRAFT_992341	1651558	1651966	-	uncharacterized protein	
+
+
+Significant hits: 
+1. BGC0002710.2	metachelin C/metachelin A/metachelin A-CE/metachelin B/dimerumic acid 11-mannoside/dimerumic acid
+
+
+Details:
+
+>>
+1. BGC0002710.2
+Source: metachelin C/metachelin A/metachelin A-CE/metachelin B/dimerumic acid 11-mannoside/dimerumic acid
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1702.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_150919	MAA_05336	46	390	98.4304932735426	2.57e-132
+ASPSYDRAFT_45439	MAA_05338	53	1312	100.0	0.0
+

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>CBF90103.1</td>
+              <td>conserved_hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000101.5">BGC0000101.5</a></td>
+              <td>PKS:Iterative type I</td>
+              <td>82.0</td>
+              <td>101.2</td>
+              <td>729.0</td>
+              <td>1.55e-265</td>
+          </tr>
+    
+          <tr>
+              <td>QCL09100.1</td>
+              <td>DmxR9</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002063.3">BGC0002063.3</a></td>
+              <td>PKS:Iterative type I</td>
+              <td>75.0</td>
+              <td>100.0</td>
+              <td>692.0</td>
+              <td>7.73e-251</td>
+          </tr>
+    
+          <tr>
+              <td>CAP93754.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001882.3">BGC0001882.3</a></td>
+              <td>PKS</td>
+              <td>58.0</td>
+              <td>102.6</td>
+              <td>513.0</td>
+              <td>1.54e-180</td>
+          </tr>
+    
+          <tr>
+              <td>CCE31570.1</td>
+              <td>related_to_maackiain_detoxification_protein_1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001886.2">BGC0001886.2</a></td>
+              <td>PKS</td>
+              <td>54.0</td>
+              <td>102.8</td>
+              <td>498.0</td>
+              <td>2.53e-174</td>
+          </tr>
+    
+          <tr>
+              <td>QCF41199.1</td>
+              <td>CcxH</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002726.2">BGC0002726.2</a></td>
+              <td>PKS</td>
+              <td>53.0</td>
+              <td>102.4</td>
+              <td>480.0</td>
+              <td>2.79e-167</td>
+          </tr>
+    
+          <tr>
+              <td>PKX92299.1</td>
+              <td>FAD_binding_domain_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001988.3">BGC0001988.3</a></td>
+              <td>PKS</td>
+              <td>51.0</td>
+              <td>105.0</td>
+              <td>464.0</td>
+              <td>3.88e-161</td>
+          </tr>
+    
+          <tr>
+              <td>CCE67072.1</td>
+              <td>monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001242.3">BGC0001242.3</a></td>
+              <td>PKS</td>
+              <td>50.0</td>
+              <td>101.2</td>
+              <td>427.0</td>
+              <td>1.16e-146</td>
+          </tr>
+    
+          <tr>
+              <td>CAP96443.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000420.5">BGC0000420.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>30.0</td>
+              <td>79.1</td>
+              <td>134.0</td>
+              <td>9.75e-35</td>
+          </tr>
+    
+          <tr>
+              <td>XP_020057668.1</td>
+              <td>uncharacterized_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001718.4">BGC0001718.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>27.0</td>
+              <td>77.0</td>
+              <td>127.0</td>
+              <td>2.74e-32</td>
+          </tr>
+    
+          <tr>
+              <td>QIQ51367.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002199.2">BGC0002199.2</a></td>
+              <td>other:other</td>
+              <td>30.0</td>
+              <td>80.3</td>
+              <td>126.0</td>
+              <td>7.94e-32</td>
+          </tr>
+    
+          <tr>
+              <td>BBB04328.1</td>
+              <td>flavin_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001717.4">BGC0001717.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>29.0</td>
+              <td>75.4</td>
+              <td>124.0</td>
+              <td>4.73e-31</td>
+          </tr>
+    
+          <tr>
+              <td>EAL89047.1</td>
+              <td>MAK1-like_monooxygenase,_putative</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000355.5">BGC0000355.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>27.0</td>
+              <td>97.2</td>
+              <td>112.0</td>
+              <td>5.37e-27</td>
+          </tr>
+    
+          <tr>
+              <td>AUM60057.1</td>
+              <td>FAD-dependent_oxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001706.3">BGC0001706.3</a></td>
+              <td>terpene</td>
+              <td>27.0</td>
+              <td>79.6</td>
+              <td>112.0</td>
+              <td>6.2e-27</td>
+          </tr>
+    
+          <tr>
+              <td>ADY16690.1</td>
+              <td>TqaE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001142.4">BGC0001142.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>29.0</td>
+              <td>78.7</td>
+              <td>110.0</td>
+              <td>3.96e-26</td>
+          </tr>
+    
+          <tr>
+              <td>AGC83580.1</td>
+              <td>FAD_monooxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000818.5">BGC0000818.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>25.0</td>
+              <td>78.4</td>
+              <td>101.0</td>
+              <td>3.47e-23</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>AGC45616.1</td>
+              <td>iron-chelator_utilization_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001394.5">BGC0001394.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>44.0</td>
+              <td>99.2</td>
+              <td>207.0</td>
+              <td>4.21e-66</td>
+          </tr>
+    
+          <tr>
+              <td>ABF89135.1</td>
+              <td>iron-chelator_utilization_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002492.3">BGC0002492.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>46.0</td>
+              <td>97.3</td>
+              <td>204.0</td>
+              <td>3.18e-65</td>
+          </tr>
+    
+          <tr>
+              <td>ADG27367.1</td>
+              <td>siderophore-interacting_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000296.5">BGC0000296.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>42.0</td>
+              <td>99.2</td>
+              <td>201.0</td>
+              <td>1.14e-63</td>
+          </tr>
+    
+          <tr>
+              <td>ADG27348.1</td>
+              <td>siderophore-interacting_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000296.5">BGC0000296.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>41.0</td>
+              <td>99.2</td>
+              <td>195.0</td>
+              <td>2.57e-61</td>
+          </tr>
+    
+          <tr>
+              <td>QKS42876.1</td>
+              <td>siderophore_interacting_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002305.2">BGC0002305.2</a></td>
+              <td>other:other</td>
+              <td>39.0</td>
+              <td>100.0</td>
+              <td>185.0</td>
+              <td>1.43e-57</td>
+          </tr>
+    
+          <tr>
+              <td>ctg1_orf1269</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001752.4">BGC0001752.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>39.0</td>
+              <td>99.2</td>
+              <td>182.0</td>
+              <td>1.43e-56</td>
+          </tr>
+    
+          <tr>
+              <td>ACU36659.1</td>
+              <td>Siderophore-interacting_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000392.5">BGC0000392.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>41.0</td>
+              <td>96.9</td>
+              <td>181.0</td>
+              <td>1.47e-55</td>
+          </tr>
+    
+          <tr>
+              <td>KJY85280.1</td>
+              <td>Vibriobactin_utilization_protein_ViuB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002491.3">BGC0002491.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>40.0</td>
+              <td>96.5</td>
+              <td>178.0</td>
+              <td>8.09e-55</td>
+          </tr>
+    
+          <tr>
+              <td>AAF95354.1</td>
+              <td>vibriobactin_utilization_protein_ViuB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000945.3">BGC0000945.3</a></td>
+              <td>other:other</td>
+              <td>39.0</td>
+              <td>98.4</td>
+              <td>171.0</td>
+              <td>3.83e-52</td>
+          </tr>
+    
+          <tr>
+              <td>AAO07760.1</td>
+              <td>Vulnibactin_utilization_protein_VuuB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000460.5">BGC0000460.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>38.0</td>
+              <td>98.4</td>
+              <td>163.0</td>
+              <td>3.78e-49</td>
+          </tr>
+    
+          <tr>
+              <td>AAY93357.2</td>
+              <td>siderophore-interacting_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000413.5">BGC0000413.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>35.0</td>
+              <td>108.2</td>
+              <td>146.0</td>
+              <td>6.81e-42</td>
+          </tr>
+    
+          <tr>
+              <td>WP_005009566.1</td>
+              <td>siderophore-interacting_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002473.3">BGC0002473.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>34.0</td>
+              <td>98.4</td>
+              <td>142.0</td>
+              <td>8.01e-41</td>
+          </tr>
+    
+          <tr>
+              <td>desaF</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001453.5">BGC0001453.5</a></td>
+              <td>other:other</td>
+              <td>36.0</td>
+              <td>73.2</td>
+              <td>114.0</td>
+              <td>6.12e-31</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

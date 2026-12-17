@@ -1,0 +1,39 @@
+<?xml version="1.0" standalone="yes"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="180" height="180" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" zoomAndPan="magnify" preserveAspectRatio="xMidYMid" contentScriptType="application/ecmascript" id="7283e3b2-f841-11f1-8aa9-6f54694c03bf">
+<g>
+	<title>C10H7NO4</title>
+	<desc content="structured text">C10H7NO4</desc>
+	<!-- C10H7NO4 -->
+	<rect x="0.5" y="0.5" width="179" height="179" stroke="#000000" stroke-width="1" fill="none"/>
+	<text x="141.039" y="23.957" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">O</text>
+	<text x="168" y="39.5225" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">O</text>
+	<text x="150.026" y="101.786" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">O</text>
+	<text x="86.5509" y="54.6961" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">O</text>
+	<text x="123.065" y="55.088" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">N</text>
+	<text x="117.493" y="45.4377" fill="#000000" font-family="Helvetica" font-size="8.8pt" text-anchor="middle" font-weight="bold">H</text>
+	<line x1="142.339" y1="26.307" x2="148.62" y2="37.1846" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="146.09" y1="26.307" x2="151.433" y2="35.5604" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="150.026" y1="36.3725" x2="162.485" y2="36.3725" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="150.026" y1="36.3725" x2="141.039" y2="51.938" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="141.039" y1="51.938" x2="150.026" y2="67.5034" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="139.574" y1="55.8969" x2="145.865" y2="66.7927" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="150.026" y1="67.5034" x2="141.039" y2="83.0707" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="139.633" y1="83.8828" x2="144.511" y2="92.3316" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="142.446" y1="82.2586" x2="147.282" y2="90.6362" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="141.039" y1="83.0707" x2="123.065" y2="83.0707" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="123.065" y1="83.0707" x2="113.954" y2="99.427" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="118.861" y1="83.9435" x2="112.483" y2="95.3929" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="113.954" y1="99.427" x2="95.2323" y2="99.5708" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="95.2323" y1="99.5708" x2="85.8715" y2="83.3565" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="96.6413" y1="95.5146" x2="90.0887" y2="84.1646" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="85.8715" y1="83.3565" x2="95.3582" y2="67.2158" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="95.3582" y1="67.2158" x2="89.6422" y2="57.0461" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="95.3582" y1="67.2158" x2="114.078" y2="67.5034" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="98.1162" y1="70.5068" x2="111.22" y2="70.7081" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="123.065" y1="83.0707" x2="114.078" y2="67.5034" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="114.078" y1="67.5034" x2="119.89" y2="57.438" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="141.039" y1="51.938" x2="127.936" y2="51.938" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+	<line x1="12" y1="159.193" x2="30.2076" y2="159.193" stroke="#000000" stroke-width="1.15956" stroke-linecap="round" />
+</g>
+</svg>

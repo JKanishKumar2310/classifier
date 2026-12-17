@@ -1,0 +1,36 @@
+ClusterBlast scores for NW_024467860.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ASPSYDRAFT_55597	3002733	3005010	+	transcription factor domain-containing protein	
+ASPSYDRAFT_28464	3005315	3006397	-	HNH endonuclease signature motif containing protein	
+ASPSYDRAFT_86500	3007267	3007849	-	uncharacterized protein	
+ASPSYDRAFT_55598	3008665	3009313	+	U4/U6-U5 snRNP complex subunit SNU23	
+ASPSYDRAFT_28467	3009598	3012340	-	uncharacterized protein	
+ASPSYDRAFT_86503	3012698	3014320	+	phosphatidate cytidylyltransferase	
+ASPSYDRAFT_142925	3014691	3016097	+	histidinol-phosphate transaminase	
+ASPSYDRAFT_86505	3016342	3017941	-	uncharacterized protein	
+ASPSYDRAFT_671660	3018157	3018652	+	uncharacterized protein	
+ASPSYDRAFT_144320	3018872	3021574	-	glycoside hydrolase family 3 protein	
+ASPSYDRAFT_41563	3022249	3023581	+	uncharacterized protein	
+ASPSYDRAFT_41564	3023821	3026794	+	glycoside hydrolase family 78 protein	
+ASPSYDRAFT_144506	3027460	3029376	-	uncharacterized protein	
+ASPSYDRAFT_86510	3029863	3030650	-	uncharacterized protein	
+ASPSYDRAFT_86511	3031170	3039516	+	type I polyketide synthase	
+ASPSYDRAFT_172070	3039813	3040657	-	DNA-directed RNA polymerase core subunit RPB5	
+ASPSYDRAFT_41569	3041039	3042712	+	putative nuclear segregation protein (Bfr1)	
+ASPSYDRAFT_671763	3043672	3044070	+	uncharacterized protein	
+ASPSYDRAFT_55611	3044561	3045242	-	uncharacterized protein	
+ASPSYDRAFT_143909	3045604	3049064	-	glycoside hydrolase family 35 protein	
+ASPSYDRAFT_672100	3049923	3052732	-	tRNA (cytosine-C5-)-methyltransferase	
+ASPSYDRAFT_55614	3053591	3055064	-	GNAT family N-acetyltransferase	
+ASPSYDRAFT_41575	3056105	3056613	+	PLAC8 family protein	
+ASPSYDRAFT_142944	3057289	3058984	-	putative integral membrane protein Pth11-like	
+ASPSYDRAFT_28486	3061583	3064675	-	ATP-binding protein	
+ASPSYDRAFT_142978	3065210	3067091	+	uncharacterized protein	
+ASPSYDRAFT_145638	3067229	3069257	-	GMC family oxidoreductase	
+
+
+Significant hits: 
+
+
+Details:

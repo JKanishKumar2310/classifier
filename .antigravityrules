@@ -1,0 +1,20 @@
+# Memory Bank Rules
+
+I am an AI coding agent. My active context can reset between sessions. I rely on the `memory-bank/` folder to keep project context. I MUST read all files in `memory-bank/` at the start of every task.
+
+## Memory Bank Structure (Core Files)
+- `memory-bank/projectbrief.md` — purpose, scope, and goals. Source of truth.
+- `memory-bank/productContext.md` — why the project exists, problems it solves, and user goals.
+- `memory-bank/systemPatterns.md` — architecture, design decisions, component relationships, and key paths.
+- `memory-bank/techContext.md` — languages, libraries, environment, dependencies, and constraints.
+- `memory-bank/activeContext.md` — current focus, recent changes, active decisions, and next steps.
+- `memory-bank/progress.md` — what works, what is left, known issues, and project status.
+
+## Documentation Updates
+Update the memory bank when:
+1. New project patterns are found.
+2. A significant change or task is completed.
+3. The user says "update memory bank" (review ALL files).
+4. Context needs clarification before the session ends.
+
+Keep all files short, accurate, and current. Use paths that exist in the project.

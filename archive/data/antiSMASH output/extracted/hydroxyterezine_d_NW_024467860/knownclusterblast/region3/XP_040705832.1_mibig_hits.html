@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>CBF90109.1</td>
+              <td>toxin_biosynthesis_regulatory_protein_AflJ,_putative_(AFU_orthologue;_AFUA_4G14550)</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000101.5">BGC0000101.5</a></td>
+              <td>PKS:Iterative type I</td>
+              <td>71.0</td>
+              <td>41.0</td>
+              <td>588.0</td>
+              <td>9.22e-201</td>
+          </tr>
+    
+          <tr>
+              <td>QBG38879.1</td>
+              <td>transcriptional_coactivator</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002062.2">BGC0002062.2</a></td>
+              <td>PKS</td>
+              <td>46.0</td>
+              <td>40.3</td>
+              <td>333.0</td>
+              <td>2.27e-103</td>
+          </tr>
+    
+          <tr>
+              <td>EAL89340.1</td>
+              <td>toxin_biosynthesis_regulatory_protein_AflJ,_putative</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001403.3">BGC0001403.3</a></td>
+              <td>PKS</td>
+              <td>44.0</td>
+              <td>40.3</td>
+              <td>299.0</td>
+              <td>7.87e-91</td>
+          </tr>
+    
+          <tr>
+              <td>CAP93744.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001882.3">BGC0001882.3</a></td>
+              <td>PKS</td>
+              <td>41.0</td>
+              <td>40.9</td>
+              <td>287.0</td>
+              <td>5.46e-86</td>
+          </tr>
+    
+          <tr>
+              <td>AAS90004.1</td>
+              <td>AflJ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000007.3">BGC0000007.3</a></td>
+              <td>PKS</td>
+              <td>39.0</td>
+              <td>39.4</td>
+              <td>280.0</td>
+              <td>4.8e-84</td>
+          </tr>
+    
+          <tr>
+              <td>ADM34151.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001084.5">BGC0001084.5</a></td>
+              <td>NRPS:Type I+terpene:Hemiterpene+other:other</td>
+              <td>39.0</td>
+              <td>40.5</td>
+              <td>276.0</td>
+              <td>2.28e-82</td>
+          </tr>
+    
+          <tr>
+              <td>AAS90096.1</td>
+              <td>AflJ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000006.3">BGC0000006.3</a></td>
+              <td>PKS</td>
+              <td>38.0</td>
+              <td>39.4</td>
+              <td>273.0</td>
+              <td>1.6e-81</td>
+          </tr>
+    
+          <tr>
+              <td>AAS90027.1</td>
+              <td>AflJ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000008.3">BGC0000008.3</a></td>
+              <td>PKS</td>
+              <td>38.0</td>
+              <td>39.4</td>
+              <td>273.0</td>
+              <td>2.2e-81</td>
+          </tr>
+    
+          <tr>
+              <td>EAU31625.1</td>
+              <td>predicted_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002592.2">BGC0002592.2</a></td>
+              <td>PKS</td>
+              <td>43.0</td>
+              <td>34.7</td>
+              <td>271.0</td>
+              <td>2.61e-81</td>
+          </tr>
+    
+          <tr>
+              <td>BAE71319.1</td>
+              <td>possible_transcriptional_modulator</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000004.3">BGC0000004.3</a></td>
+              <td>PKS</td>
+              <td>38.0</td>
+              <td>39.4</td>
+              <td>273.0</td>
+              <td>3.04e-81</td>
+          </tr>
+    
+          <tr>
+              <td>AAS90072.1</td>
+              <td>AflJ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000010.3">BGC0000010.3</a></td>
+              <td>PKS</td>
+              <td>38.0</td>
+              <td>39.4</td>
+              <td>269.0</td>
+              <td>6.95e-80</td>
+          </tr>
+    
+          <tr>
+              <td>AAS90052.1</td>
+              <td>AflJ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000009.3">BGC0000009.3</a></td>
+              <td>PKS</td>
+              <td>39.0</td>
+              <td>39.4</td>
+              <td>267.0</td>
+              <td>3.77e-79</td>
+          </tr>
+    
+          <tr>
+              <td>PKX92302.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001988.3">BGC0001988.3</a></td>
+              <td>PKS</td>
+              <td>39.0</td>
+              <td>41.7</td>
+              <td>264.0</td>
+              <td>4.21e-78</td>
+          </tr>
+    
+          <tr>
+              <td>KAF7526525.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002244.3">BGC0002244.3</a></td>
+              <td>PKS</td>
+              <td>38.0</td>
+              <td>39.9</td>
+              <td>256.0</td>
+              <td>4.82e-75</td>
+          </tr>
+    
+          <tr>
+              <td>ACH72906.1</td>
+              <td>AflS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000011.3">BGC0000011.3</a></td>
+              <td>PKS</td>
+              <td>40.0</td>
+              <td>34.6</td>
+              <td>236.0</td>
+              <td>1.49e-68</td>
+          </tr>
+    
+          <tr>
+              <td>CCE31579.1</td>
+              <td>o-methyltransferase_that_catalyse_the_methylation_of_nor-rubrofusarin_resulting_in_formation_of_rubrofusarin</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001886.2">BGC0001886.2</a></td>
+              <td>PKS</td>
+              <td>38.0</td>
+              <td>36.5</td>
+              <td>238.0</td>
+              <td>2.48e-68</td>
+          </tr>
+    
+          <tr>
+              <td>QCF41205.1</td>
+              <td>CcxN</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002726.2">BGC0002726.2</a></td>
+              <td>PKS</td>
+              <td>41.0</td>
+              <td>33.7</td>
+              <td>238.0</td>
+              <td>1.02e-67</td>
+          </tr>
+    
+          <tr>
+              <td>AGO59050.1</td>
+              <td>PtaR1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000121.3">BGC0000121.3</a></td>
+              <td>PKS:Type I</td>
+              <td>39.0</td>
+              <td>37.4</td>
+              <td>231.0</td>
+              <td>1.4e-66</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

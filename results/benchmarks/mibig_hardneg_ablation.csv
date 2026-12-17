@@ -1,0 +1,9 @@
+training_set,n_train,model,eval_set,n_eval,n_pos_eval,AUROC,PR_AUC,MCC,FPR
+Baseline_COCONUT_only,1250,LogisticRegression,NPBDetect_test_unseen,690,18,0.9963,0.9332,0.6666,0.0268
+Baseline_COCONUT_only,1250,LogisticRegression,Temporal_2025_test,742,371,0.9892,0.9897,0.9202,0.0162
+Baseline_COCONUT_only,1250,XGBoost,NPBDetect_test_unseen,690,18,0.9856,0.7721,0.5271,0.0476
+Baseline_COCONUT_only,1250,XGBoost,Temporal_2025_test,742,371,0.991,0.9892,0.9329,0.0216
+Augmented_COCONUT_plus_NPBDetect_train,2648,LogisticRegression,NPBDetect_test_unseen,690,18,0.9969,0.9337,0.8538,0.003
+Augmented_COCONUT_plus_NPBDetect_train,2648,LogisticRegression,Temporal_2025_test,742,371,0.9864,0.9871,0.8782,0.0108
+Augmented_COCONUT_plus_NPBDetect_train,2648,XGBoost,NPBDetect_test_unseen,690,18,0.9946,0.87,0.6948,0.0089
+Augmented_COCONUT_plus_NPBDetect_train,2648,XGBoost,Temporal_2025_test,742,371,0.9903,0.9885,0.9005,0.0108

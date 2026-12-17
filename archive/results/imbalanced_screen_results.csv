@@ -1,0 +1,4 @@
+model,n_train_leakfree,n_total,n_pos,AUROC,PR_AUC,EF1%,EF5%,Precision@50,Precision@100,OOD_rate
+LogisticRegression,800,5100,100,0.9862,0.8555,50.0,17.8,0.98,0.81,0.7916
+RandomForest,800,5100,100,0.968,0.787,47.0,17.0,0.92,0.79,0.7916
+XGBoost,800,5100,100,0.9732,0.8086,47.0,17.2,0.92,0.78,0.7916

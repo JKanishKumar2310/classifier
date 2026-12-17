@@ -1,0 +1,9 @@
+{
+  "total_coconut_lines": 406593,
+  "valid_parsed": 406590,
+  "xgb_prob_ge_0.5": 3895,
+  "compounds_with_chelating_motifs_or_hit": 15612,
+  "in_domain_hits_xgb_ge_0.80_tc_ge_0.35": 743,
+  "high_conf_hits_xgb_ge_0.85_tc_ge_0.35_with_motifs": 388,
+  "elapsed_seconds": 88.28
+}

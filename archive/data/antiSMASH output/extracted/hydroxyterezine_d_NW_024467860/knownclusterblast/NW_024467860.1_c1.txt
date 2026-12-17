@@ -1,0 +1,41 @@
+ClusterBlast scores for NW_024467860.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ASPSYDRAFT_194546	60936	62784	-	GMC family oxidoreductase	
+ASPSYDRAFT_75736	64054	64408	-	uncharacterized protein	
+ASPSYDRAFT_145938	65338	66916	-	uncharacterized protein	
+ASPSYDRAFT_194553	67398	68244	-	uncharacterized protein	
+ASPSYDRAFT_169807	68708	70580	+	GMC family oxidoreductase	
+ASPSYDRAFT_85401	70770	72141	+	pepsin-like aspartic protease	
+ASPSYDRAFT_75741	72344	73880	-	putative nucleoside transporter	
+ASPSYDRAFT_40240	75531	76544	+	uncharacterized protein	
+ASPSYDRAFT_54696	77320	78318	-	putative carbonyl reductase	
+ASPSYDRAFT_584482	78569	80156	-	uncharacterized protein	
+ASPSYDRAFT_584488	81058	81559	-	uncharacterized protein	
+ASPSYDRAFT_194568	83263	85067	-	uncharacterized protein	
+ASPSYDRAFT_128649	85555	87046	+	aromatic ring-hydroxylating oxygenase subunit alpha	
+ASPSYDRAFT_54700	87998	89894	+	uncharacterized protein	
+ASPSYDRAFT_85411	90030	93309	-	uncharacterized protein	
+ASPSYDRAFT_54701	93930	95622	+	homeobox domain-containing protein	
+ASPSYDRAFT_143854	95794	97330	-	uncharacterized protein	
+ASPSYDRAFT_27382	98395	99262	-	F-box protein	
+ASPSYDRAFT_145918	99512	100358	+	uncharacterized protein	
+ASPSYDRAFT_142871	100391	101855	-	putative MFS transporter	
+ASPSYDRAFT_142977	102609	103869	+	uncharacterized protein	
+ASPSYDRAFT_85418	104154	104355	-	uncharacterized protein	
+ASPSYDRAFT_145592	104816	105982	+	magnesium transporter CorA family protein	
+ASPSYDRAFT_1166073	106286	106934	+	2-hydroxychromene-2-carboxylate isomerase	
+ASPSYDRAFT_75752	106966	108227	-	uncharacterized protein	
+ASPSYDRAFT_40250	108872	110644	+	putative MFS transporter	
+ASPSYDRAFT_40251	110935	112900	+	NAD-dependent malic enzyme	
+ASPSYDRAFT_40252	114001	114922	+	uncharacterized protein	
+ASPSYDRAFT_40253	115410	116530	+	uncharacterized protein	
+ASPSYDRAFT_144049	116608	117867	-	SMP-30/gluconolactonase/LRE family protein	
+ASPSYDRAFT_40255	118568	120129	-	uncharacterized protein	
+ASPSYDRAFT_1166112	120495	123109	-	putative alpha-L-rhamnosidase C	
+
+
+Significant hits: 
+
+
+Details:

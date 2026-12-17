@@ -1,0 +1,28 @@
+ClusterBlast scores for NZ_JBIAZY010000019.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ACFY3T_RS26205	20555	21518	+	3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein	
+ACFY3T_RS26210	21514	21955	+	thioesterase family protein	
+ACFY3T_RS26215	22086	22257	+	Rv3202a family protein	
+ACFY3T_RS26220	22266	23664	-	FAD-binding oxidoreductase	
+ACFY3T_RS26225	23832	24738	-	NAD-dependent epimerase/dehydratase family protein	
+ACFY3T_RS26230	24965	25169	-	cold-shock protein	
+ACFY3T_RS26235	25401	26571	-	Glu/Leu/Phe/Val family dehydrogenase	
+ACFY3T_RS26240	27104	27923	+	hypothetical protein	
+ACFY3T_RS26245	28161	29766	+	amidohydrolase	
+ACFY3T_RS26250	29906	32105	+	terpene synthase family protein	
+ACFY3T_RS26255	32209	33418	-	metal-dependent hydrolase family protein	
+ACFY3T_RS26260	33414	33870	-	GAF domain-containing protein	
+ACFY3T_RS26265	33866	35246	-	MFS transporter	
+ACFY3T_RS26270	35383	36262	+	MurR/RpiR family transcriptional regulator	
+ACFY3T_RS26275	36319	37012	-	hypothetical protein	
+ACFY3T_RS26280	37287	37677	+	VOC family protein	
+ACFY3T_RS26285	37685	38477	-	serine hydrolase	
+ACFY3T_RS26290	38507	39878	-	SLC13 family permease	
+ACFY3T_RS26295	39874	41347	-	amino acid permease	
+
+
+Significant hits: 
+
+
+Details:

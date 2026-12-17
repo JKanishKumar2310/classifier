@@ -1,0 +1,80 @@
+start,end,strand,locus_tag,gene,product,role,candidate,accession
+935,1537,-,CRV15_RS18690,orn,oligoribonuclease,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+1547,2746,-,CRV15_RS18695,,helix-turn-helix domain-containing protein,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+3133,3603,-,CRV15_RS18700,,DHH family phosphoesterase,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+4473,4994,+,CRV15_RS18705,,universal stress protein,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+5166,6983,-,CRV15_RS18710,glmS,glutamine--fructose-6-phosphate transaminase (isomerizing),OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+7125,7412,-,CRV15_RS18715,,hypothetical protein,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+7508,8395,-,CRV15_RS18720,,DUF4429 domain-containing protein,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+8538,10358,-,CRV15_RS18725,,IucA/IucC family protein,CORE_NIS_SYNTHETASE (IucA/IucC),Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+10409,10963,-,CRV15_RS18730,,GNAT family N-acetyltransferase,CORE_HYDROXAMATE_TAILORING,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+10960,12231,-,CRV15_RS18735,,lysine N(6)-hydroxylase/L-ornithine N(5)-oxygenase family protein,CORE_HYDROXAMATE_TAILORING,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+12218,13660,-,CRV15_RS18740,,pyridoxal phosphate-dependent decarboxylase family protein,CORE_HYDROXAMATE_TAILORING,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+14008,14877,-,CRV15_RS18745,,siderophore-interacting protein,TRANSPORT_OR_REDUCTION (ABC/Fhu/SIP),Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+15109,16275,-,CRV15_RS18750,,acyl-CoA dehydrogenase family protein,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+16282,17259,-,CRV15_RS18755,,hydroxymethylglutaryl-CoA lyase,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+17252,19204,-,CRV15_RS18760,,ATP-binding protein,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+19269,20885,-,CRV15_RS18765,,carboxyl transferase domain-containing protein,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+20978,21589,+,CRV15_RS18770,,SACE_7040 family transcriptional regulator,REGULATOR,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+21708,22487,+,CRV15_RS18775,,phosphatase,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+22682,23869,+,CRV15_RS18780,,cytochrome P450,OTHER,Clavamate B / A (Nocardamine-crosstalk locus),NZ_CP027858.1
+383,1114,-,CRV15_RS00010,,alpha/beta fold hydrolase,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+1647,2102,+,CRV15_RS00015,,GNAT family N-acetyltransferase,CORE_HYDROXAMATE_TAILORING,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+2400,3047,+,CRV15_RS00020,,LysE family translocator,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+3120,4250,-,CRV15_RS00025,,cation diffusion facilitator family transporter,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+4361,5065,-,CRV15_RS00030,,lipoprotein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+5126,6259,-,CRV15_RS00035,,alpha/beta hydrolase family protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+6663,8156,-,CRV15_RS00040,,aminotransferase class V-fold PLP-dependent enzyme,CORE_HYDROXAMATE_TAILORING,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+8537,9955,-,CRV15_RS00045,,cytochrome P450,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+10365,12512,+,CRV15_RS00050,,carbon starvation CstA family protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+12509,12721,+,CRV15_RS00055,,YbdD/YjiX family protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+12825,13277,-,CRV15_RS00060,,lamin tail domain-containing protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+13507,14442,-,CRV15_RS00065,tgmB,ATP-grasp ribosomal peptide maturase,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+14456,14647,-,CRV15_RS00070,tgmA,putative ATP-grasp-modified RiPP,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+15505,16797,-,CRV15_RS00080,,type III PLP-dependent enzyme,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+16794,18545,-,CRV15_RS00085,,IucA/IucC family protein,CORE_NIS_SYNTHETASE (IucA/IucC),S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+18542,20362,-,CRV15_RS00090,,IucA/IucC family protein,CORE_NIS_SYNTHETASE (IucA/IucC),S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+20359,21552,-,CRV15_RS00095,,ATP-grasp domain-containing protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+21956,22816,+,CRV15_RS00100,,(2Fe-2S)-binding protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+22840,24030,+,CRV15_RS00105,,cation:proton antiporter,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+24201,24431,+,CRV15_RS00110,,DUF6296 family protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+24492,25247,+,CRV15_RS00115,,DUF2470 domain-containing protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+25267,25716,-,CRV15_RS00120,,SPW repeat protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+26049,26885,+,CRV15_RS00125,,hypothetical protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+26948,28159,-,CRV15_RS00130,,MFS transporter,EXPORT_MFS_TRANSPORTER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+28591,29103,+,CRV15_RS00135,,SRPBCC family protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+29154,31199,+,CRV15_RS00140,,ATP-binding protein,OTHER,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+31581,32000,-,CRV15_RS00145,,LysR family transcriptional regulator,REGULATOR,S. clavuligerus Tandem IucA/IucC Locus 1,NZ_CP027858.1
+1,546,-,CRV15_RS05090,,ADP-ribosylglycohydrolase family protein,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+560,1219,-,CRV15_RS05095,,histidine phosphatase family protein,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+1358,1963,-,CRV15_RS05100,,YdbC family protein,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+2190,2717,+,CRV15_RS05105,,TerD family protein,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+2845,5730,-,CRV15_RS05110,,vitamin B12-dependent ribonucleotide reductase,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+5953,6471,-,CRV15_RS05115,nrdR,transcriptional regulator NrdR,REGULATOR,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+7299,8093,+,CRV15_RS05120,lexA,transcriptional repressor LexA,REGULATOR,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+8232,10202,-,CRV15_RS05125,,ATP-dependent DNA helicase,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+10288,11103,-,CRV15_RS05130,,GNAT family N-acetyltransferase,CORE_HYDROXAMATE_TAILORING,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+11133,13184,-,CRV15_RS05135,,IucA/IucC family protein,CORE_NIS_SYNTHETASE (IucA/IucC),S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+13615,15081,-,CRV15_RS05140,,diaminobutyrate--2-oxoglutarate transaminase family protein,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+15818,16993,+,CRV15_RS05145,,trypsin-like serine peptidase,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+17258,18748,-,CRV15_RS05150,hflX,GTPase HflX,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+19032,20666,-,CRV15_RS05155,,M1 family metallopeptidase,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+20732,22948,-,CRV15_RS05160,,RelA/SpoT family protein,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+23092,24057,-,CRV15_RS05170,dapF,diaminopimelate epimerase,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+24224,24679,-,CRV15_RS05175,,hypothetical protein,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+24813,25751,-,CRV15_RS05180,miaA,tRNA (adenosine(37)-N6)-dimethylallyltransferase MiaA,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+25928,26221,+,CRV15_RS05185,,hypothetical protein,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+26243,26494,+,CRV15_RS05190,,antitoxin,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+26746,27001,-,CRV15_RS05195,,class III extradiol dioxygenase subunit B-like domain-containing protein,OTHER,S. clavuligerus IucA/IucC Locus 2,NZ_CP027858.1
+1,2424,-,Avin_25550,,TonB-dependent siderophore receptor/ferripyoverdine receptor,TRANSPORT_TONB_RECEPTOR,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+3171,11807,-,Avin_25560,,"Non-ribosomal peptide synthase, PvdD-like protein",CORE_NRPS,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+11819,27460,-,Avin_25570,,"Non-ribosomal peptide synthase, PvdD/PvdJ-like protein",CORE_NRPS,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+27462,41705,-,Avin_25580,,"Non-ribosomal peptide synthase, PvdJ(2)-like protein",CORE_NRPS,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+42099,42221,+,Avin_25590,,hypothetical protein,OTHER,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+42344,43705,+,Avin_25600,,L-ornithine N5-oxygenase-PvdA-like protein,CORE_HYDROXAMATE_TAILORING,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+44471,45454,-,Avin_25610,,pyoverdine biosynthesis regulatory protein-TauD/TfdA family protein,REGULATOR,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+45466,46212,-,Avin_25620,,Thioesterase,CORE_NRPS,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+46224,46466,-,Avin_25630,,MbtH-like protein,CORE_NRPS,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+46543,47937,-,Avin_25640,,Diaminobutyrate-2-oxoglutarate aminotransferase,CORE_HYDROXAMATE_TAILORING,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+47972,60928,-,Avin_25650,,Non-ribosomal peptide synthase:Amino acid adenylation,CORE_NRPS,Azotobactin D (BGC0002433 Positive Control),CP001157.1
+61342,61821,+,Avin_25660,,"RNA polymerase sigma factor, ECF subfamily, PvdS-like protein",REGULATOR,Azotobactin D (BGC0002433 Positive Control),CP001157.1

@@ -1,0 +1,207 @@
+ClusterBlast scores for NW_024467860.1
+
+Table of genes, locations, strands and annotations of query cluster:
+ASPSYDRAFT_129239	1775719	1777419	+	uncharacterized protein	
+ASPSYDRAFT_55239	1777759	1779262	-	uncharacterized protein	
+ASPSYDRAFT_55240	1779774	1780648	-	uncharacterized protein	
+ASPSYDRAFT_638836	1780978	1781403	+	uncharacterized protein	
+ASPSYDRAFT_41018	1781608	1782739	+	uncharacterized protein	
+ASPSYDRAFT_76235	1783333	1785176	-	alpha/beta hydrolase	
+ASPSYDRAFT_86052	1785479	1787138	+	uncharacterized protein	
+ASPSYDRAFT_28007	1787206	1789467	-	uncharacterized protein	
+ASPSYDRAFT_55242	1789863	1791320	-	uncharacterized protein	
+ASPSYDRAFT_86055	1792134	1793222	+	uncharacterized protein	
+ASPSYDRAFT_102599	1793454	1794116	-	uncharacterized protein	
+ASPSYDRAFT_86057	1794626	1795898	+	geranylgeranyl pyrophosphate synthase spyE	
+ASPSYDRAFT_171230	1797064	1798155	+	prenyltransferase spyF	
+ASPSYDRAFT_41029	1798259	1799987	-	cytochrome P450	
+ASPSYDRAFT_76241	1800379	1802257	+	FAD-dependent monooxygenase spyC	
+ASPSYDRAFT_86061	1802559	1804392	-	cytochrome P450	
+ASPSYDRAFT_1167597	1804951	1810444	+	non-reducing polyketide synthase spyA	
+ASPSYDRAFT_55250	1810667	1811177	-	EMC6 family protein	
+ASPSYDRAFT_639570	1811857	1813747	-	RNA-binding protein VTS1	
+ASPSYDRAFT_86065	1814873	1818309	+	tetratricopeptide repeat protein	
+ASPSYDRAFT_41036	1819319	1821589	-	patatin-like phospholipase domain-containing protein	
+ASPSYDRAFT_639916	1824380	1824967	-	uncharacterized protein	
+ASPSYDRAFT_28019	1827248	1829765	+	leucine-rich repeat domain-containing protein	
+ASPSYDRAFT_171253	1831980	1833249	+	type 1 serine/threonine-protein phosphatase catalytic subunit GLC7	
+ASPSYDRAFT_143455	1834966	1836098	-	Arf family GTPase SAR1	
+ASPSYDRAFT_640521	1836800	1838981	-	uncharacterized protein	
+
+
+Significant hits: 
+1. BGC0002603.2	chevalone E
+2. BGC0002614.2	subglutinol A/sesquicillin A/colletotrichin/metarhizin A
+3. BGC0002604.2	sartorypyrone A
+4. BGC0002759.2	brevione E/isobrevione E
+5. BGC0002429.3	higginsianin B/higginsianin A/higginsianin C/13-epi-higginsianin C/higginsianin D/higginsianin E
+6. BGC0002149.2	14-(N,N-dimethylleucyloxy)paspalinine/14-(leucyloxy)paspalinine/14-hydroxypaspalinine
+7. BGC0001776.3	shearinine D
+8. BGC0001082.4	Paxilline/21,22-diprenylated paxilline
+9. BGC0002427.2	subglutinol A/subglutinol B
+10. BGC0000129.3	pyripyropene A
+
+
+Details:
+
+>>
+1. BGC0002603.2
+Source: chevalone E
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 7
+Cumulative BLAST score: 7058.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_102599	BBG28477.1	92	379	100.0	3.09e-135
+ASPSYDRAFT_86057	BBG28476.1	86	615	101.94986072423397	8.29e-224
+ASPSYDRAFT_171230	BBG28475.1	91	600	100.62500000000001	1.21e-219
+ASPSYDRAFT_41029	BBG28474.1	87	875	100.0	0.0
+ASPSYDRAFT_76241	BBG28473.1	86	795	98.72340425531915	4.52e-291
+ASPSYDRAFT_86061	BBG28472.1	93	976	101.30353817504655	0.0
+ASPSYDRAFT_1167597	BBG28471.1	80	2818	100.0	0.0
+
+
+
+>>
+2. BGC0002614.2
+Source: subglutinol A/sesquicillin A/colletotrichin/metarhizin A
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 7
+Cumulative BLAST score: 4223.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_102599	BCP96886.1	53	227	98.99497487437185	2.06e-75
+ASPSYDRAFT_86057	BCP96882.1	66	424	100.0	1.78e-148
+ASPSYDRAFT_171230	BCP96885.1	64	411	97.5	8.44e-145
+ASPSYDRAFT_41029	BCP96884.1	58	558	97.99599198396794	2.36e-197
+ASPSYDRAFT_76241	BCP96881.1	57	527	93.82978723404256	1.06e-185
+ASPSYDRAFT_86061	BCP96878.1	55	576	96.2756052141527	1.9e-203
+ASPSYDRAFT_1167597	BCP96883.1	47	1500	103.97790055248619	0.0
+
+
+
+>>
+3. BGC0002604.2
+Source: sartorypyrone A
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1383.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_86057	BBG67004.1	71	421	86.0724233983287	1.51e-147
+ASPSYDRAFT_171230	BBG67003.1	63	405	96.875	5.45e-142
+ASPSYDRAFT_76241	BBG67006.1	63	557	92.12765957446808	1.26e-197
+
+
+
+>>
+4. BGC0002759.2
+Source: brevione E/isobrevione E
+Type: terpene:Sesquiterpene+PKS:Iterative type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1279.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_86057	BDO47153.1	64	375	84.67966573816156	3e-129
+ASPSYDRAFT_171230	BDO47152.1	61	378	95.3125	1.3e-131
+ASPSYDRAFT_76241	BDO47155.1	58	526	97.02127659574468	1.51e-185
+
+
+
+>>
+5. BGC0002429.3
+Source: higginsianin B/higginsianin A/higginsianin C/13-epi-higginsianin C/higginsianin D/higginsianin E
+Type: PKS:Type I+terpene:Diterpene
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 760.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_638836	CH63R_05479	47	80	78.86178861788618	2.44e-18
+ASPSYDRAFT_86057	CH63R_05480	61	351	79.38718662952647	2.06e-120
+ASPSYDRAFT_171230	CH63R_05478	51	329	96.875	1.26e-112
+
+
+
+>>
+6. BGC0002149.2
+Source: 14-(N,N-dimethylleucyloxy)paspalinine/14-(leucyloxy)paspalinine/14-hydroxypaspalinine
+Type: NRPS:Type I+terpene:Diterpene
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 744.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_86057	UOH28373.1	55	332	85.51532033426183	4.05e-112
+ASPSYDRAFT_76241	UOH28371.1	49	412	91.06382978723404	2.2e-140
+
+
+
+>>
+7. BGC0001776.3
+Source: shearinine D
+Type: terpene
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 727.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_86057	AGZ20472.2	54	313	83.28690807799443	5.61e-105
+ASPSYDRAFT_76241	AGZ20480.1	48	414	92.34042553191489	3.83e-141
+
+
+
+>>
+8. BGC0001082.4
+Source: Paxilline/21,22-diprenylated paxilline
+Type: terpene:Hemiterpene
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 716.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_86057	AAK11531.1	52	312	86.35097493036211	1.41e-104
+ASPSYDRAFT_76241	AAK11530.1	46	404	92.12765957446808	2.43e-137
+
+
+
+>>
+9. BGC0002427.2
+Source: subglutinol A/subglutinol B
+Type: terpene+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 654.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_86057	MAA_07498	57	337	85.51532033426183	6.86e-115
+ASPSYDRAFT_76241	MAA_07499	50	317	66.38297872340425	2.58e-105
+
+
+
+>>
+10. BGC0000129.3
+Source: pyripyropene A
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 718.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+ASPSYDRAFT_171230	AFUA_6G13980	49	290	95.625	2.83e-97
+ASPSYDRAFT_76241	AFUA_6G13970	50	428	97.23404255319149	4.99e-147
+

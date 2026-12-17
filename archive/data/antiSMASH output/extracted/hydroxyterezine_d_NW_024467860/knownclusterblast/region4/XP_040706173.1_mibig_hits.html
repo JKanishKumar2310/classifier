@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>BBG28477.1</td>
+              <td>terpene_cyclase_Cle7</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002603.2">BGC0002603.2</a></td>
+              <td>PKS</td>
+              <td>92.0</td>
+              <td>100.0</td>
+              <td>379.0</td>
+              <td>3.09e-135</td>
+          </tr>
+    
+          <tr>
+              <td>BCP96886.1</td>
+              <td>terpene_cyclase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002614.2">BGC0002614.2</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>53.0</td>
+              <td>99.0</td>
+              <td>227.0</td>
+              <td>2.06e-75</td>
+          </tr>
+    
+          <tr>
+              <td>EAL89232.1</td>
+              <td>integral_membrane_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000129.3">BGC0000129.3</a></td>
+              <td>PKS</td>
+              <td>34.0</td>
+              <td>99.5</td>
+              <td>140.0</td>
+              <td>3.42e-41</td>
+          </tr>
+    
+          <tr>
+              <td>AGZ20474.1</td>
+              <td>putative_integral_membrane_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001776.3">BGC0001776.3</a></td>
+              <td>terpene</td>
+              <td>36.0</td>
+              <td>99.0</td>
+              <td>139.0</td>
+              <td>1.02e-40</td>
+          </tr>
+    
+          <tr>
+              <td>ADO29934.1</td>
+              <td>PaxB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001082.4">BGC0001082.4</a></td>
+              <td>terpene:Hemiterpene</td>
+              <td>34.0</td>
+              <td>99.0</td>
+              <td>134.0</td>
+              <td>6.35e-39</td>
+          </tr>
+    
+          <tr>
+              <td>PKX88476.1</td>
+              <td>integral_membrane_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001708.3">BGC0001708.3</a></td>
+              <td>PKS+terpene</td>
+              <td>33.0</td>
+              <td>102.0</td>
+              <td>123.0</td>
+              <td>9.59e-35</td>
+          </tr>
+    
+          <tr>
+              <td>BAP81856.1</td>
+              <td>AndB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002612.3">BGC0002612.3</a></td>
+              <td>terpene</td>
+              <td>39.0</td>
+              <td>87.9</td>
+              <td>118.0</td>
+              <td>9.81e-33</td>
+          </tr>
+    
+          <tr>
+              <td>BBG28486.1</td>
+              <td>terpene_cyclase_CdmG</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001926.3">BGC0001926.3</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>96.0</td>
+              <td>116.0</td>
+              <td>4.24e-32</td>
+          </tr>
+    
+          <tr>
+              <td>BCD52380.1</td>
+              <td>terpene_cyclase_SptB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002537.2">BGC0002537.2</a></td>
+              <td>PKS+terpene</td>
+              <td>38.0</td>
+              <td>87.9</td>
+              <td>115.0</td>
+              <td>7.65e-32</td>
+          </tr>
+    
+          <tr>
+              <td>AUM60064.1</td>
+              <td>indole_diterpene_cyclase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001706.3">BGC0001706.3</a></td>
+              <td>terpene</td>
+              <td>31.0</td>
+              <td>99.5</td>
+              <td>113.0</td>
+              <td>9.86e-31</td>
+          </tr>
+    
+          <tr>
+              <td>BAW27604.1</td>
+              <td>putative_terpene_cyclase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001547.3">BGC0001547.3</a></td>
+              <td>terpene</td>
+              <td>30.0</td>
+              <td>79.4</td>
+              <td>87.0</td>
+              <td>6.78e-21</td>
+          </tr>
+    
+          <tr>
+              <td>BBF25318.1</td>
+              <td>Pyr4-like_terpene_cyclase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001923.3">BGC0001923.3</a></td>
+              <td>terpene+PKS</td>
+              <td>29.0</td>
+              <td>102.0</td>
+              <td>86.0</td>
+              <td>4.21e-20</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

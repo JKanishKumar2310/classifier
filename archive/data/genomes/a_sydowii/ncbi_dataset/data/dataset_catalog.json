@@ -1,0 +1,21 @@
+{
+"apiVersion": "V2",
+"assemblies": [
+{
+  "files": [
+    {
+      "filePath": "assembly_data_report.jsonl",
+      "fileType": "DATA_REPORT",
+      "uncompressedLengthBytes": "4244"
+    }
+  ]
+},{
+  "accession": "GCF_001890705.1",
+  "files": [
+    {
+      "filePath": "GCF_001890705.1/genomic.gbff",
+      "fileType": "GENBANK_FLAT_FILE",
+      "uncompressedLengthBytes": "65474613"
+    }
+  ]
+}]}

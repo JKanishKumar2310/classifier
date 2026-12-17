@@ -1,0 +1,5 @@
+Model,n_unseen_total,n_unseen_pos,n_unseen_neg,AUROC_all,PRAUC_all,MCC_all,HardNeg_FPR_at_0.5,InDomain_count,AUROC_in_domain,HardNeg_FPR_in_domain
+LogisticRegression,2109,36,2073,0.96,0.6713,0.4481,0.0357,492,0.9882,0.0451
+RandomForest,2109,36,2073,0.9177,0.678,0.5234,0.0212,492,0.9907,0.015
+XGBoost,2109,36,2073,0.922,0.5878,0.3772,0.0497,492,0.9916,0.03
+XGBoost_Calibrated,2109,36,2073,0.9324,0.5942,0.4006,0.0589,492,0.9906,0.0408
